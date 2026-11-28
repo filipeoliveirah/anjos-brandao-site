@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
-    "check:api": "tsc --noEmit --target ES2022 --module ESNext --moduleResolution bundler --skipLibCheck --types node api/send-lead.ts",
+    "check:api": "tsc --noEmit --target ES2022 --module ESNext --moduleResolution bundler --skipLibCheck --types node api/send-lead.ts api/news-sitemap.ts",
     "dev": "vite --port 5174",
     "build": "tsc && vite build && node scripts/generate-blog.mjs",
     "preview": "vite preview",

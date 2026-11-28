@@ -10,6 +10,7 @@ import { PostDetail } from '../../types/blog'
 import { urlForImage } from '../../lib/sanity'
 import { extractHeadingsFromPortableText } from '../../utils/toc'
 import styles from './BlogPostTemplate.module.css'
+import { isNewsArticle } from '../../data/newsArticles'
 
 interface BlogPostTemplateProps {
   post: PostDetail
@@ -44,10 +45,10 @@ export default function BlogPostTemplate({ post }: BlogPostTemplateProps) {
 
   const authorPath = authorPagePath(post.author?.slug)
 
-  // Schema.org BlogPosting
+  // Schema.org: notícia datada vira NewsArticle; guia permanente continua BlogPosting
   const schemaArticle = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': isNewsArticle(post._id) ? 'NewsArticle' : 'BlogPosting',
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': canonicalUrl,

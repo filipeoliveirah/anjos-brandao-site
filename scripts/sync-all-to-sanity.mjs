@@ -105,6 +105,15 @@ function ensureKeys(body) {
   })
 }
 
+// Assinatura do conteúdo visível (sem as chaves aleatórias do Portable Text). Serve para gravar
+// modifiedAt só quando o texto muda de fato; um novo sync sem mudança mantém a data anterior.
+function contentSignature(doc) {
+  const body = (doc.body || []).map((block) => block._type === 'callout'
+    ? ['callout', block.type, block.title, block.text]
+    : [block.style, block.listItem || '', (block.children || []).map((c) => c.text).join(''), (block.markDefs || []).map((m) => m.href || '').join(' ')])
+  return JSON.stringify([doc.title, doc.excerpt, body])
+}
+
 async function runSync() {
   console.log(`🚀 [Sanity Sync] Conectando ao projeto ${projectId} (${dataset})...`)
 
@@ -215,6 +224,8 @@ async function runSync() {
 
   // 4. Sincronizar todos os 7 artigos ricos
   console.log('📝 Sincronizando artigos expandidos (1000+ palavras) no Sanity...')
+  const existing = new Map((await client.fetch('*[_type == "post"]{_id, title, excerpt, body, modifiedAt}')).map((doc) => [doc._id, doc]))
+  const syncTime = new Date().toISOString()
   for (const post of RICH_POSTS) {
     const postCategories = post.categoryIndexes.map((idx, cIdx) => ({
       _key: `cat_ref_${cIdx}`,
@@ -255,6 +266,14 @@ async function runSync() {
         metaDescription: post.seo?.metaDescription,
         keywords: post.seo?.keywords || [],
       },
+    }
+
+    const previous = existing.get(post._id)
+    if (previous && contentSignature(previous) !== contentSignature(formattedDoc)) {
+      formattedDoc.modifiedAt = syncTime
+      console.log(`✏️ Conteúdo alterado, modifiedAt = ${syncTime}: ${post._id}`)
+    } else if (previous?.modifiedAt) {
+      formattedDoc.modifiedAt = previous.modifiedAt
     }
 
     console.log(`📄 Enviando para o Sanity: "${post.title}" (ID: ${post._id})...`)
