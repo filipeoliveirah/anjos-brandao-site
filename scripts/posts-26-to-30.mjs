@@ -73,7 +73,7 @@ export const POST_26 = {
     ]),
   ],
   seo: {
-    metaTitle: 'EIA/RIMA e Audiência Pública no INEMA: Guia para a LP',
+    metaTitle: 'EIA/RIMA e audiência pública no INEMA: guia para a LP',
     metaDescription: 'Entenda quando o INEMA exige EIA/RIMA, como funciona a audiência pública e o que trava a Licença Prévia de grandes empreendimentos na Bahia. Fale conosco.',
     keywords: [
       'eia/rima no inema',
@@ -110,7 +110,7 @@ export const POST_27 = {
       { text: ' é a obrigação ambiental mais esquecida por empresas que já têm a licença estadual em dia. A licença do INEMA autoriza a operação; o cadastro federal, a Taxa de Controle e Fiscalização Ambiental (TCFA) e o Relatório Anual de Atividades Potencialmente Poluidoras (RAPP) são obrigações paralelas, com calendário próprio e penalidades próprias. Uma empresa pode estar com a LO válida e, ao mesmo tempo, impedida de participar de licitação ou obter financiamento porque o Certificado de Regularidade do IBAMA está vencido.' },
     ]),
     pLink([
-      { text: 'A base legal é o art. 17 da Lei nº 6.938/1981, que instituiu o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais (CTF/APP), e o art. 17-B, incluído pela Lei nº 10.165/2000, que criou a TCFA. A Instrução Normativa IBAMA nº 13/2021 regula o cadastro e o RAPP é disciplinado pela Instrução Normativa IBAMA nº 6/2014. As infrações estão no Decreto nº 6.514/2008.' },
+      { text: 'A base legal é o art. 17 da Lei nº 6.938/1981, que instituiu o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais (CTF/APP), e o art. 17-B, incluído pela Lei nº 10.165/2000, que criou a TCFA. A Instrução Normativa IBAMA nº 13/2021 regula o cadastro e o RAPP é disciplinado pela Instrução Normativa IBAMA nº 22/2021. As infrações estão no Decreto nº 6.514/2008.' },
     ]),
     callout('info', 'Quem precisa se inscrever no CTF/APP', 'Toda pessoa física ou jurídica que exerce atividade listada no Anexo VIII da Lei nº 6.938/1981: indústria de transformação, extração mineral, transporte e armazenamento de produtos perigosos, geração de energia, serviços de saúde com resíduos infectantes, comércio de combustíveis, construção civil de grande porte, entre outras. A inscrição é feita no sistema do IBAMA e precede a emissão de qualquer licença, porque o INEMA e os municípios exigem o Certificado de Regularidade no protocolo.'),
     h2('A TCFA: cálculo, prazos e pagamento'),
@@ -159,7 +159,7 @@ export const POST_27 = {
     ]),
   ],
   seo: {
-    metaTitle: 'TCFA, CTF e RAPP do IBAMA: Guia de Obrigações Federais',
+    metaTitle: 'TCFA, CTF e RAPP do IBAMA: guia de obrigações federais',
     metaDescription: 'Guia do Cadastro Técnico Federal, da Taxa de Controle e Fiscalização Ambiental e do Relatório Anual do IBAMA. Prazos, multas e Certificado de Regularidade.',
     keywords: [
       'cadastro técnico federal do ibama',
@@ -230,7 +230,7 @@ export const POST_28 = {
     ]),
     h2('Renovação da licença e condicionantes típicas'),
     pLink([
-      { text: 'A Licença de Operação de posto ou base de abastecimento é renovada com teste de estanqueidade recente, laudo de monitoramento dos poços de observação (quando exigidos), comprovante de destinação de resíduos e certificado de manutenção do SAO. A renovação deve ser protocolada com 120 dias de antecedência, como detalhado no artigo sobre ' },
+      { text: 'A Licença de Operação de posto ou base de abastecimento é renovada com teste de estanqueidade recente, laudo de monitoramento dos poços de observação (quando exigidos), comprovante de destinação de resíduos e certificado de manutenção do SAO (separador de água e óleo). A renovação deve ser protocolada com 120 dias de antecedência, como detalhado no artigo sobre ' },
       { text: 'renovação de Licença de Operação', link: '/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema' },
       { text: '. Postos também recolhem a TCFA federal e entregam o RAPP, por constarem no Anexo VIII da Lei nº 6.938/1981.' },
     ]),
@@ -242,7 +242,7 @@ export const POST_28 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Licenciamento de Postos e Tanques na Bahia: CONAMA 273',
+    metaTitle: 'Licenciamento de postos e tanques na Bahia: CONAMA 273',
     metaDescription: 'Guia do licenciamento de postos, bases de abastecimento de canteiro e tanques aéreos na Bahia pela CONAMA 273. Testes, laudos e investigação de passivo.',
     keywords: [
       'licenciamento de postos de combustível na bahia',
@@ -263,7 +263,7 @@ export const POST_29 = {
   _id: 'post-29',
   title: 'Emissões atmosféricas e ruído: monitoramento de chaminés, poeira e NBR 10151 como condicionante de LO na Bahia',
   slug: 'emissoes-atmosfericas-ruido-monitoramento-conama-491-nbr-10151',
-  excerpt: 'Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 491, NBR 10151, amostragem de chaminé e controle de poeira.',
+  excerpt: 'Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 506, NBR 10151, amostragem de chaminé e controle de poeira.',
   publishedAt: '2026-10-29T10:00:00Z',
   estimatedReadTime: 11,
   featured: false,
@@ -279,7 +279,7 @@ export const POST_29 = {
       { text: ' e de ruído é a condicionante de Licença de Operação que mais gera auto de infração em indústrias, cimenteiras, usinas de asfalto, centrais de concreto, mineradoras e termelétricas na Bahia. Diferente dos resíduos, que deixam rastro documental, a emissão só existe no momento da medição; sem laudo válido no prazo, o INEMA presume o descumprimento. Este guia reúne as normas aplicáveis, o que a condicionante costuma exigir e os erros de amostragem que invalidam o relatório.' },
     ]),
     pLink([
-      { text: 'As referências são a Resolução CONAMA nº 382/2006 (limites de emissão para fontes fixas novas), a Resolução CONAMA nº 436/2011 (fontes fixas existentes), a Resolução CONAMA nº 491/2018 (padrões de qualidade do ar, que substituiu a CONAMA 003/1990), a Resolução CONAMA nº 001/1990 para ruído, que remete à ABNT NBR 10151, e a Resolução CONAMA nº 418/2009 para fumaça preta de veículos a diesel. Na Bahia, o Decreto Estadual nº 14.024/2012 incorpora esses limites e o INEMA exige a Declaração Anual de Carga Poluidora no SEIA.' },
+      { text: 'As referências são a Resolução CONAMA nº 382/2006 (limites de emissão para fontes fixas novas), a Resolução CONAMA nº 436/2011 (fontes fixas existentes), a Resolução CONAMA nº 506/2024 (padrões nacionais de qualidade do ar, que revogou a maior parte da Resolução CONAMA nº 491/2018, sucessora da CONAMA 003/1990), a Resolução CONAMA nº 001/1990 para ruído, que remete à ABNT NBR 10151, e a Resolução CONAMA nº 418/2009 para a opacidade da fumaça de veículos a diesel. Na Bahia, o Decreto Estadual nº 14.024/2012 incorpora esses limites e o INEMA exige a Declaração Anual de Carga Poluidora no SEIA.' },
     ]),
     callout('info', 'Fonte fixa, fonte fugitiva e qualidade do ar', 'Fonte fixa é a chaminé, o duto ou o exaustor com ponto definido de lançamento, medida em concentração (mg/Nm³). Fonte fugitiva é a poeira de vias, pilhas, britadores e transferência de correias, controlada por aspersão, enclausuramento e cobertura. Qualidade do ar é o que se mede no entorno, em estações de PTS, PM10 e PM2,5, e responde ao conjunto das fontes. A condicionante de LO costuma exigir os três.'),
     h2('Amostragem em chaminé: o que invalida o laudo'),
@@ -310,7 +310,7 @@ export const POST_29 = {
     callout('alert', 'Periodicidade e validade dos laudos', 'A condicionante de LO define a periodicidade: trimestral ou semestral para chaminés, mensal ou contínua para qualidade do ar em área sensível, semestral para ruído. Laudo fora do prazo, sem acreditação do laboratório ou sem ART é tratado como ausente. O conjunto é consolidado na Declaração Anual de Carga Poluidora no SEIA e cruzado com o RAPP do IBAMA.'),
     h2('Fumaça preta e frota a diesel'),
     pLink([
-      { text: 'Frotas de caminhões, máquinas de terraplenagem e geradores a diesel também são fontes de emissão sujeitas a controle. A Resolução CONAMA nº 418/2009 obriga os programas de inspeção e a medição de opacidade ou de fumaça preta pela Escala de Ringelmann, com limite de padrão 2 em operação. O INEMA costuma incluir na LI de grandes obras a exigência de inspeção semestral da frota com relatório por equipamento, e a fiscalização em canteiro aplica o cartão de Ringelmann na hora. Manutenção de bicos injetores, filtro de ar e regulagem de bomba são as medidas de menor custo; a substituição de equipamentos antigos por motores com padrão de emissão mais recente resolve o problema de forma definitiva e conta ponto nas auditorias de governança.' },
+      { text: 'Frotas de caminhões, máquinas de terraplenagem e geradores a diesel também são fontes de emissão sujeitas a controle. A Resolução CONAMA nº 418/2009 fixa os limites de opacidade da fumaça de veículos a diesel, medida com opacímetro nos programas de inspeção. Em grandes obras, a licença pode exigir inspeção periódica da frota, com relatório por equipamento. Manutenção de bicos injetores, filtro de ar e regulagem de bomba são as medidas de menor custo; a substituição de equipamentos antigos por motores com padrão de emissão mais recente reduz a fumaça na origem.' },
     ]),
     pLink([
       { text: 'Para geradores de canteiro e de indústria, além da emissão há o ruído: um grupo gerador sem enclausuramento acústico produz entre 95 e 105 dB(A) a um metro, e excede o limite noturno de área residencial a mais de 100 metros de distância. Container acústico, atenuador no escape e posicionamento na face oposta à vizinhança são medidas de projeto, e o plano de monitoramento deve prever medição específica com o gerador em carga.' },
@@ -318,7 +318,7 @@ export const POST_29 = {
     h2('Da medição à gestão'),
     pLink([
       { text: 'Medir não resolve emissão. Quando o laudo aponta excedente, o INEMA exige plano de ação com prazo: troca de filtro, ajuste de queima, retrofit de ciclone para filtro de manga, barreira acústica ou mudança de turno. Empresas que tratam o laudo como mero protocolo descobrem o problema na renovação da LO, quando já não há tempo para intervir, como discutido no artigo sobre ' },
-      { text: 'auditoria ambiental compulsória do CEPRAM', link: '/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao' },
+      { text: 'renovação da Licença de Operação', link: '/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema' },
       { text: '.' },
     ]),
     h3('O que a Anjos Brandão entrega'),
@@ -329,13 +329,13 @@ export const POST_29 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Emissões Atmosféricas e Ruído: Condicionantes de LO na Bahia',
-    metaDescription: 'Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 491, NBR 10151, amostragem de chaminé e controle de poeira.',
+    metaTitle: 'Emissões atmosféricas e ruído: condicionantes de LO na Bahia',
+    metaDescription: 'Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 506, NBR 10151, amostragem de chaminé e controle de poeira.',
     keywords: [
       'monitoramento de emissões atmosféricas',
       'medição de ruído nbr 10151',
       'amostragem isocinética de chaminé',
-      'conama 491 qualidade do ar',
+      'conama 506 qualidade do ar',
       'controle de poeira mineração bahia',
       'condicionante de licença de operação inema',
       'consultoria ambiental bahia',
@@ -417,7 +417,7 @@ export const POST_30 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Licenciamento Municipal e APP Urbana em Salvador e RMS',
+    metaTitle: 'Licenciamento municipal e APP urbana em Salvador e RMS',
     metaDescription: 'Quando o licenciamento é da prefeitura e não do INEMA, como funciona a SEDUR em Salvador e o que vale para APP em área urbana consolidada na Bahia.',
     keywords: [
       'licenciamento ambiental municipal na bahia',

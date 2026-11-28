@@ -89,7 +89,7 @@ export const POST_31 = {
     ]),
   ],
   seo: {
-    metaTitle: 'CEFIR e CAR na Bahia: Condição para ASV e Crédito Rural',
+    metaTitle: 'CEFIR e CAR na Bahia: condição para ASV e crédito rural',
     metaDescription: 'O INEMA só autoriza supressão, e o banco só libera crédito rural, para imóvel inscrito no CEFIR. Entenda Reserva Legal, APP, PRA e retificação.',
     keywords: [
       'car na bahia',
@@ -184,7 +184,7 @@ export const POST_32 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Efluentes na Bahia: CONAMA 430/2011, Outorga e Monitoramento',
+    metaTitle: 'Efluentes na Bahia: CONAMA 430/2011, outorga e monitoramento',
     metaDescription: 'Padrões de lançamento da CONAMA 430/2011, outorga de diluição no INEMA, automonitoramento e declaração de carga poluidora para empresas na Bahia.',
     keywords: [
       'lançamento de efluentes',
@@ -203,7 +203,7 @@ export const POST_32 = {
 // ==========================================
 export const POST_33 = {
   _id: 'post-33',
-  title: 'Inventário de gases de efeito estufa: o que a Lei 15.042/2024 e a Resolução CVM 193 exigem das empresas na Bahia',
+  title: 'Inventário de gases de efeito estufa: o que a Lei 15.042/2024 exige das empresas na Bahia',
   slug: 'inventario-gases-efeito-estufa-sbce-lei-15042-cvm-193-bahia',
   excerpt: 'A Lei 15.042/2024 obriga quem emite mais de 10 mil tCO2e por ano a monitorar e relatar emissões. Veja as obrigações e o impacto em fornecedores na Bahia.',
   publishedAt: '2026-11-10T10:00:00Z',
@@ -218,7 +218,7 @@ export const POST_33 = {
     pLink([
       { text: 'O ' },
       { text: 'inventário de gases de efeito estufa', strong: true },
-      { text: ' passou a ser obrigação legal para os maiores emissores do país com a Lei nº 15.042/2024, que instituiu o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE). Ao mesmo tempo, a Resolução CVM nº 193/2023 tornou obrigatório, para companhias abertas, o relatório de informações financeiras relacionadas à sustentabilidade, que inclui as emissões da cadeia de fornecedores. O efeito chega a empresas de médio porte na Bahia por dois caminhos: pela lei, quando a instalação ultrapassa os limites de emissão, e pelo contrato, quando um cliente listado em bolsa passa a exigir dados de emissões de quem lhe fornece produtos e serviços.' },
+      { text: ' passou a ser obrigação legal para os maiores emissores do país com a Lei nº 15.042/2024, que instituiu o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE). Ao mesmo tempo, a Resolução CVM nº 193/2023 criou, para companhias abertas, o relatório de informações financeiras relacionadas à sustentabilidade, que inclui as emissões da cadeia de fornecedores. Desde a Resolução CVM nº 244/2026, esse relatório é voluntário, mas as companhias que o publicam pedem dados de emissões a quem lhes fornece. O efeito chega a empresas de médio porte na Bahia por dois caminhos: pela lei, quando a instalação ultrapassa os limites de emissão, e pelo contrato, quando um cliente listado em bolsa passa a exigir dados de emissões de quem lhe fornece produtos e serviços.' },
     ]),
     pLink([
       { text: 'A Lei nº 15.042/2024 regulamenta o mercado regulado de carbono previsto na Política Nacional sobre Mudança do Clima, a Lei nº 12.187/2009. Na Bahia, a Lei Estadual nº 12.050/2011 instituiu a Política sobre Mudança do Clima do estado. A metodologia de cálculo segue a ABNT NBR ISO 14064-1 e as especificações do Programa Brasileiro GHG Protocol, e a verificação por terceira parte segue a ABNT NBR ISO 14064-3.' },
@@ -244,9 +244,9 @@ export const POST_33 = {
       { text: 'SINIR e da DMR', link: '/blog/logistica-reversa-dmr-sinir-residuos-bahia' },
       { text: ' devem bater com o inventário.' },
     ]),
-    h2('Resolução CVM 193 e a pressão sobre fornecedores'),
+    h2('Resolução CVM 193 e os pedidos de dados a fornecedores'),
     pLink([
-      { text: 'A Resolução CVM nº 193/2023 adotou no Brasil as normas do ISSB, internalizadas pelos pronunciamentos CBPS 01 e CBPS 02, que tratam de informações de sustentabilidade e de clima. A divulgação foi voluntária a partir dos exercícios iniciados em 2024 e passou a ser obrigatória para companhias abertas a partir dos exercícios iniciados em 1º de janeiro de 2026, com asseguração por auditor independente. O CBPS 02 exige a divulgação das emissões de escopos 1, 2 e 3, o que leva as companhias a pedir dados de emissão a transportadoras, empreiteiras, fornecedores de insumos e prestadores de serviços ambientais.' },
+      { text: 'A Resolução CVM nº 193/2023 adotou no Brasil as normas do ISSB, internalizadas pelos pronunciamentos CBPS 01 e CBPS 02, que tratam de informações de sustentabilidade e de clima. A divulgação seria obrigatória para companhias abertas a partir dos exercícios iniciados em 1º de janeiro de 2026, mas a Resolução CVM nº 244, de 29 de maio de 2026, revogou essa obrigatoriedade: o relatório continua voluntário, e a companhia que o adotar deve mantê-lo por pelo menos três exercícios consecutivos. O CBPS 02 exige a divulgação das emissões de escopos 1, 2 e 3, o que leva as companhias que publicam o relatório a pedir dados de emissão a transportadoras, empreiteiras, fornecedores de insumos e prestadores de serviços ambientais.' },
     ]),
     pLink([
       { text: 'Na Bahia, isso alcança fornecedores do Polo de Camaçari, de mineradoras, de geradoras de energia e de concessionárias. Questionários de homologação de fornecedores já incluem perguntas sobre inventário de emissões, metas de redução e verificação externa, e a resposta passa a contar na pontuação comercial. A integração dessas exigências com a gestão de riscos está no artigo sobre ' },
@@ -258,8 +258,8 @@ export const POST_33 = {
       { text: 'Os dois controles usam, porém, os mesmos dados de operação, e faz sentido organizá-los juntos. O programa de ' },
       { text: 'monitoramento de emissões atmosféricas e ruído', link: '/blog/emissoes-atmosfericas-ruido-monitoramento-conama-491-nbr-10151' },
       { text: ' fornece medições de combustão e consumo de combustível que alimentam o escopo 1, e a ' },
-      { text: 'auditoria ambiental compulsória', link: '/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao' },
-      { text: ' pode verificar a consistência dos registros.' },
+      { text: 'renovação da Licença de Operação', link: '/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema' },
+      { text: ' é um bom momento para conferir a consistência dos registros.' },
     ]),
     h2('Como estruturar o primeiro inventário'),
     bullet('Definir limites organizacionais e operacionais: quais CNPJs, plantas, filiais e fontes entram no inventário.'),
@@ -277,7 +277,7 @@ export const POST_33 = {
   ],
   seo: {
     metaTitle: 'Inventário de GEE: SBCE (Lei 15.042/2024) e CVM 193',
-    metaDescription: 'A Lei 15.042/2024 obriga grandes emissores a relatar emissões, e a CVM 193 leva a exigência a fornecedores. Veja escopos, limites e primeiros passos.',
+    metaDescription: 'A Lei 15.042/2024 obriga grandes emissores a relatar emissões, e o relatório da CVM 193 leva o pedido a fornecedores. Veja escopos, limites e passos.',
     keywords: [
       'inventário de gases de efeito estufa',
       'sbce lei 15.042/2024',

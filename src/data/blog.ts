@@ -147,7 +147,7 @@ export const INITIAL_CATEGORIES: Category[] = [
 export const INITIAL_POSTS: PostDetail[] = [
   {
     _id: 'post-40',
-    title: "SEIA Fora do Ar de 7 de Dezembro a 4 de Janeiro: Prazos Suspensos, Licenças Prorrogadas e o que Protocolar Antes no INEMA",
+    title: "SEIA fora do ar de 7 de dezembro a 4 de janeiro: prazos suspensos, licenças prorrogadas e o que protocolar antes no INEMA",
     slug: "seia-suspenso-novo-seia-prazos-licencas-inema",
     excerpt: "O INEMA suspende o SEIA e os prazos por 27 dias a partir de 7 de dezembro para implantar o Novo SEIA. Veja o que muda e o que protocolar antes da parada.",
     publishedAt: '2026-11-24T13:22:08.000Z',
@@ -211,7 +211,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "A Portaria INEMA nº 35.647/2026 em resumo",
+                "title": "O que diz a Portaria INEMA nº 35.647/2026",
                 "text": "Art. 1º: suspensão dos prazos administrativos por 27 dias corridos, a partir de 7 de dezembro de 2026, incluídos os prazos de renovação de licença, licenciamento, outorga, autorizações e respostas a notificações. Retomada em 4 de janeiro de 2027, pelo período remanescente, considerado o tempo transcorrido até 6 de dezembro. A suspensão não alcança condicionantes de caráter permanente nem notificações que determinem medidas emergenciais ou imediatas. Art. 2º: licenças, outorgas e autorizações que expirarem durante a suspensão ficam prorrogadas até 4 de janeiro de 2027. Casos excepcionais são decididos pela Diretoria Geral do INEMA."
           },
           {
@@ -220,7 +220,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Fica Indisponível Durante a Parada"
+                            "text": "O que fica indisponível durante a parada"
                       }
                 ]
           },
@@ -278,7 +278,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que a Suspensão de Prazos Alcança"
+                            "text": "O que a suspensão de prazos alcança"
                       }
                 ]
           },
@@ -338,7 +338,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Renovação de Licença: a Regra dos 120 Dias Continua Valendo"
+                            "text": "Renovação de licença: a regra dos 120 dias continua valendo"
                       }
                 ]
           },
@@ -402,7 +402,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Resolver Antes de 7 de Dezembro"
+                            "text": "O que resolver antes de 7 de dezembro"
                       }
                 ]
           },
@@ -520,7 +520,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Condicionantes Continuam Obrigatórias"
+                            "text": "Condicionantes continuam obrigatórias"
                       }
                 ]
           },
@@ -550,7 +550,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Depois de 4 de Janeiro: Conferir a Migração"
+                            "text": "Depois de 4 de janeiro: conferir a migração"
                       }
                 ]
           },
@@ -644,7 +644,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Anjos Brandão Organiza o Seu Calendário Antes da Parada"
+                            "text": "A Anjos Brandão organiza o seu calendário antes da parada"
                       }
                 ]
           },
@@ -675,17 +675,181 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " e revise hoje os prazos da sua empresa."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.ba.gov.br/inema/sites/site-inema/files/2026-11/doe_2026-11-10_pag_27.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria INEMA nº 35.647/2026, parada do SEIA e suspensão de prazos",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial do Estado da Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "SEIA Fora do Ar de 7/12 a 4/1: Prazos e Licenças no INEMA",
+      metaTitle: "SEIA fora do ar de 7/12 a 4/1: prazos e licenças no INEMA",
       metaDescription: "A Portaria INEMA 35.647/2026 suspende prazos por 27 dias e prorroga licenças até 4/1/2027. Veja o que protocolar no SEIA antes de 7 de dezembro.",
       keywords: ["seia inema suspensão","novo seia bahia","portaria inema 35.647","prazos licenciamento inema dezembro","renovação de licença ambiental bahia","cefir sicar migração","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-41',
-    title: "Pesquisa Mineral Exige Licença Ambiental: a Liminar de Itarantim e o que o Alvará da ANM Não Autoriza",
+    title: "Pesquisa mineral exige licença ambiental: a liminar de Itarantim e o que o alvará da ANM não autoriza",
     slug: "pesquisa-mineral-licenca-ambiental-inema-itarantim",
     excerpt: "A Justiça suspendeu pesquisa de terras raras sem licença ambiental em serras de Itarantim, na Bahia. Veja o que o alvará da ANM autoriza e o que exige licença.",
     publishedAt: '2026-11-24T13:21:08.000Z',
@@ -747,7 +911,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Caso de Itarantim"
+                            "text": "O caso de Itarantim"
                       }
                 ]
           },
@@ -777,7 +941,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que o Alvará de Pesquisa da ANM Autoriza"
+                            "text": "O que o alvará de pesquisa da ANM autoriza"
                       }
                 ]
           },
@@ -817,7 +981,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Guia de Utilização: autorização da ANM para extração de substâncias minerais antes da concessão de lavra, em caráter excepcional, observada a legislação ambiental, nos termos do art. 22, § 2º, do Código de Mineração."
+                            "text": "Guia de utilização: autorização da ANM para extração de substâncias minerais antes da concessão de lavra, em caráter excepcional, observada a legislação ambiental, nos termos do art. 22, § 2º, do Código de Mineração."
                       }
                 ]
           },
@@ -847,7 +1011,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quando a Pesquisa Mineral Exige Licença Ambiental"
+                            "text": "Quando a pesquisa mineral exige licença ambiental"
                       }
                 ]
           },
@@ -905,7 +1069,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Unidade de Conservação Municipal Também Restringe a Mineração"
+                            "text": "Unidade de conservação municipal também restringe a mineração"
                       }
                 ]
           },
@@ -953,7 +1117,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Terras Raras na Bahia e o Aumento dos Pedidos de Pesquisa"
+                            "text": "Terras raras na Bahia e o aumento dos pedidos de pesquisa"
                       }
                 ]
           },
@@ -973,7 +1137,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Conferir Antes da Campanha de Campo"
+                            "text": "O que conferir antes da campanha de campo"
                       }
                 ]
           },
@@ -1083,7 +1247,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Pesquisa Mineral com Licença e Sem Surpresa no Campo"
+                            "text": "Pesquisa mineral com licença e sem surpresa no campo"
                       }
                 ]
           },
@@ -1114,19 +1278,231 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes de mobilizar a sonda."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.mpba.mp.br/noticia/84759"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Empresas devem parar exploração de minerais raros no sudoeste da Bahia (20/11/2026)",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Ministério Público do Estado da Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0227.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto-Lei nº 227/1967, Código de Mineração",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=237"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 237/1997, licenciamento ambiental",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.985/2000, Sistema Nacional de Unidades de Conservação (SNUC)",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Pesquisa Mineral Exige Licença Ambiental: Caso Itarantim",
+      metaTitle: "Pesquisa mineral exige licença ambiental: caso Itarantim",
       metaDescription: "A Justiça suspendeu pesquisa de terras raras sem licença em Itarantim (BA). Veja o que o alvará da ANM autoriza e quando a pesquisa exige licença do INEMA.",
       keywords: ["pesquisa mineral licença ambiental","alvará de pesquisa anm licença","terras raras itarantim","licenciamento mineração inema","guia de utilização licenciamento","monumento natural mineração","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-42',
-    title: "Unidade de Conservação no Licenciamento: o Órgão Gestor Agora se Manifesta, e a Zona de Amortecimento Continua Valendo",
+    title: "Unidade de conservação no licenciamento: o órgão gestor agora se manifesta, e a zona de amortecimento continua valendo",
     slug: "unidade-conservacao-zona-amortecimento-licenciamento",
-    excerpt: "Com a Lei Geral do Licenciamento, o órgão gestor da unidade de conservação deixou de autorizar a licença e passou a se manifestar. Veja o que mudou e o que continua.",
+    excerpt: "Com a Lei Geral do Licenciamento, o órgão gestor da unidade de conservação deixou de autorizar a licença e passou a se manifestar. Veja o que mudou.",
     publishedAt: '2026-11-24T13:20:08.000Z',
     estimatedReadTime: 9,
     featured: false,
@@ -1204,7 +1580,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Unidade de Conservação e Zona de Amortecimento: os Conceitos"
+                            "text": "Unidade de conservação e zona de amortecimento: os conceitos"
                       }
                 ]
           },
@@ -1244,7 +1620,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Mudou: de Autorização para Manifestação"
+                            "text": "O que mudou: de autorização para manifestação"
                       }
                 ]
           },
@@ -1254,7 +1630,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A redação original do art. 36, § 3º, da Lei do SNUC dizia que, quando o empreendimento afetasse unidade de conservação específica ou sua zona de amortecimento, o licenciamento só poderia ser concedido mediante autorização do órgão responsável por sua administração. A Resolução CONAMA nº 428/2010 regulamentava esse procedimento. O art. 61 da Lei nº 15.190/2025 deu nova redação ao parágrafo, que passou a tratar apenas da compensação: a unidade afetada, mesmo que não seja de proteção integral, deve ser uma das beneficiárias da compensação ambiental."
+                            "text": "A redação original do art. 36, § 3º, da Lei do SNUC dizia que, quando o empreendimento afetasse unidade de conservação específica ou sua zona de amortecimento, o licenciamento só poderia ser concedido mediante autorização do órgão responsável por sua administração. A Resolução CONAMA nº 428/2010, ainda sem revogação expressa, regulamenta esse procedimento. O art. 61 da Lei nº 15.190/2025 deu nova redação ao parágrafo, que passou a tratar apenas da compensação: a unidade afetada, mesmo que não seja de proteção integral, deve ser uma das beneficiárias da compensação ambiental."
                       }
                 ]
           },
@@ -1342,7 +1718,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Não Mudou"
+                            "text": "O que não mudou"
                       }
                 ]
           },
@@ -1412,7 +1788,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Unidades de Conservação na Bahia"
+                            "text": "Unidades de conservação na Bahia"
                       }
                 ]
           },
@@ -1432,7 +1808,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Verificar Antes de Pedir a Licença"
+                            "text": "O que verificar antes de pedir a licença"
                       }
                 ]
           },
@@ -1568,7 +1944,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Diagnóstico Territorial Antes do Projeto"
+                            "text": "Diagnóstico territorial antes do projeto"
                       }
                 ]
           },
@@ -1599,17 +1975,181 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes de definir o local do empreendimento."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.190/2025, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.985/2000, Sistema Nacional de Unidades de Conservação (SNUC)",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=622"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 428/2010, licenciamento que afeta unidade de conservação",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15300.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.300/2025, licenciamento ambiental especial",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Unidade de Conservação no Licenciamento: Lei 15.190/2025",
+      metaTitle: "Unidade de conservação no licenciamento: Lei 15.190/2025",
       metaDescription: "A Lei Geral do Licenciamento trocou a autorização do órgão gestor da UC por manifestação não vinculante. Veja prazos, zona de amortecimento e o que continua.",
       keywords: ["unidade de conservação licenciamento","zona de amortecimento licenciamento","lei 15.190 unidade de conservação","autorização órgão gestor uc","snuc art 36 compensação","monumento natural bahia","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-37',
-    title: "Chuvas Extremas e Plano de Emergência na Indústria: o Protocolo Lançado na COP31 e as Obrigações na Bahia",
+    title: "Chuvas extremas e plano de emergência na indústria: o protocolo lançado na COP31 e as obrigações na Bahia",
     slug: "plano-emergencia-chuvas-extremas-industria-cop31-bahia",
     excerpt: "SESI e Ministério da Saúde lançaram na COP31 um protocolo para chuvas e tempestades na indústria. Veja o que a NR-1 e a licença ambiental já exigem na Bahia.",
     publishedAt: '2026-11-16T14:11:46.000Z',
@@ -1662,7 +2202,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "O protocolo em resumo",
+                "title": "Os pontos principais do protocolo",
                 "text": "Lançamento: 9 de novembro de 2026, no Implementation Hub, espaço da indústria brasileira na COP31. Autores: SESI, Conselho Nacional do SESI e Ministério da Saúde. Estrutura: três capítulos, sobre diagnóstico dos riscos climáticos, preparação do setor industrial para emergências e principais agravos à saúde. Recomendação central: criar um Comitê de Inteligência Climática que reúna operações, recursos humanos, medicina do trabalho, sustentabilidade e liderança."
           },
           {
@@ -1671,7 +2211,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que o Protocolo do SESI e do Ministério da Saúde Recomenda"
+                            "text": "O que o protocolo do SESI e do Ministério da Saúde recomenda"
                       }
                 ]
           },
@@ -1731,7 +2271,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que a Legislação Já Exige: NR-1 e Resposta a Emergências"
+                            "text": "O que a legislação já exige: NR-1 e resposta a emergências"
                       }
                 ]
           },
@@ -1772,7 +2312,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licença Ambiental e Chuva: os Pontos que Geram Autuação"
+                            "text": "Licença ambiental e chuva: os pontos que geram autuação"
                       }
                 ]
           },
@@ -1908,7 +2448,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Emergência: o que Revisar Antes do Próximo Temporal"
+                            "text": "Plano de emergência: o que revisar antes do próximo temporal"
                       }
                 ]
           },
@@ -2016,7 +2556,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Adaptação Climática Como Item de Governança"
+                            "text": "Adaptação climática como item de governança"
                       }
                 ]
           },
@@ -2101,17 +2641,253 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes do próximo aviso do INMET."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://noticias.portaldaindustria.com.br/noticias/sustentabilidade/sesi-e-cn-sesi-apresentam-protocolo-de-emergencias-climaticas-para-empresas/"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "SESI e CN-SESI apresentam protocolo de emergências climáticas para empresas",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Agência de Notícias da Indústria (CNI))."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12608.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.608/2012, Política Nacional de Proteção e Defesa Civil",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14904.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 14.904/2024, planos de adaptação à mudança do clima",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=271"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 273/2000, postos de combustíveis",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_8",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_8"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Chuvas Extremas e Plano de Emergência na Indústria",
+      metaTitle: "Chuvas extremas e plano de emergência na indústria",
       metaDescription: "Protocolo do SESI e do Ministério da Saúde lançado na COP31 orienta a indústria para chuvas e tempestades. Veja o que NR-1 e licença ambiental exigem na Bahia.",
       keywords: ["plano de emergência chuvas indústria","protocolo emergências climáticas sesi","cop31 adaptação climática","nr-1 resposta a emergências","drenagem pluvial licença ambiental","bacia de contenção nbr 17505","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-38',
-    title: "Loteamento Sem Registro Não Pode Vender Lotes: a Lei 6.766/1979 e o Licenciamento na Bahia",
+    title: "Loteamento sem registro não pode vender lotes: a Lei 6.766/1979 e o licenciamento na Bahia",
     slug: "loteamento-sem-licenca-venda-lotes-lei-6766-bahia",
     excerpt: "Reportagem sobre pré-venda de 400 lotes na Chapada Diamantina expõe a regra: sem aprovação, licença e registro, loteamento não pode vender nem reservar lotes.",
     publishedAt: '2026-11-16T14:10:46.000Z',
@@ -2173,7 +2949,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Diz a Lei 6.766/1979 Sobre a Venda de Lotes"
+                            "text": "O que diz a Lei 6.766/1979 sobre a venda de lotes"
                       }
                 ]
           },
@@ -2220,7 +2996,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Área Rural Não Vira Loteamento Urbano por Contrato"
+                            "text": "Área rural não vira loteamento urbano por contrato"
                       }
                 ]
           },
@@ -2250,7 +3026,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licenciamento Ambiental de Loteamentos na Bahia"
+                            "text": "Licenciamento ambiental de loteamentos na Bahia"
                       }
                 ]
           },
@@ -2348,7 +3124,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Riscos para o Loteador, o Corretor e o Comprador"
+                            "text": "Riscos para o loteador, o corretor e o comprador"
                       }
                 ]
           },
@@ -2426,7 +3202,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Conferir Antes de Vender ou Comprar um Lote"
+                            "text": "O que conferir antes de vender ou comprar um lote"
                       }
                 ]
           },
@@ -2555,17 +3331,253 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes de assinar qualquer reserva."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6766.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.766/1979, parcelamento do solo urbano",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l5868.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 5.868/1972, Sistema Nacional de Cadastro Rural",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=237"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 237/1997, licenciamento ambiental",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_8",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 13.465/2017, regularização fundiária rural e urbana",
+                            "marks": [
+                                  "fonte_8"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Loteamento Sem Registro Não Pode Vender Lotes: Lei 6.766",
+      metaTitle: "Loteamento sem registro não pode vender lotes: Lei 6.766",
       metaDescription: "Sem aprovação, licença ambiental e registro, o loteamento não pode vender nem reservar lotes. Veja a Lei 6.766/1979, o licenciamento na Bahia e o que conferir.",
       keywords: ["loteamento sem licença","lei 6.766/1979 venda de lotes","licenciamento ambiental loteamento bahia","loteamento irregular chapada diamantina","registro de loteamento cartório","parcelamento do solo rural","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-39',
-    title: "Supressão de Mata Atlântica na Bahia: Estágio Sucessional, Autorização e Compensação pela Lei 11.428/2006",
+    title: "Supressão de Mata Atlântica na Bahia: estágio sucessional, autorização e compensação pela Lei 11.428/2006",
     slug: "supressao-mata-atlantica-lei-11428-estagio-sucessional-bahia",
     excerpt: "Na Mata Atlântica, o estágio de regeneração define se a supressão é permitida. Veja a Lei 11.428/2006, a CONAMA 5/1994 da Bahia e a compensação obrigatória.",
     publishedAt: '2026-11-16T14:09:46.000Z',
@@ -2627,7 +3639,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estágios de Regeneração: a Classificação que Decide o Projeto"
+                            "text": "Estágios de regeneração: a classificação que decide o projeto"
                       }
                 ]
           },
@@ -2675,7 +3687,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quando a Supressão é Permitida"
+                            "text": "Quando a supressão é permitida"
                       }
                 ]
           },
@@ -2751,7 +3763,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Mata Atlântica em Área Urbana e em Loteamentos"
+                            "text": "Mata Atlântica em área urbana e em loteamentos"
                       }
                 ]
           },
@@ -2815,7 +3827,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quem Autoriza e Quando o IBAMA Participa"
+                            "text": "Quem autoriza e quando o IBAMA participa"
                       }
                 ]
           },
@@ -2835,7 +3847,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Compensação Obrigatória e Medidas Associadas"
+                            "text": "Compensação obrigatória e medidas associadas"
                       }
                 ]
           },
@@ -2928,7 +3940,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Roteiro Para Pedir a Supressão Sem Retrabalho"
+                            "text": "Roteiro para pedir a supressão sem retrabalho"
                       }
                 ]
           },
@@ -3039,6 +4051,218 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes de fechar o projeto."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6660.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.660/2008, regulamento da Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=146"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 5/1994, estágios da vegetação de Mata Atlântica na Bahia",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=519"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 388/2007, convalidação das resoluções da Mata Atlântica",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.190/2025, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
@@ -3049,7 +4273,7 @@ export const INITIAL_POSTS: PostDetail[] = [
   },
   {
     _id: 'post-34',
-    title: "COP31 em Antalya e a Portaria 3.199/2026: o Calendário do Mercado Regulado de Carbono para Empresas na Bahia",
+    title: "COP31 em Antalya e a Portaria 3.199/2026: o calendário do mercado regulado de carbono para empresas na Bahia",
     slug: "cop31-antalya-sbce-portaria-3199-mercado-carbono-bahia",
     excerpt: "A COP31 começou em 9 de novembro e o SBCE já tem calendário: o primeiro grupo de setores entrega plano de monitoramento em 2027. Veja o que muda na Bahia.",
     publishedAt: '2026-11-10T20:04:45.000Z',
@@ -3102,7 +4326,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Este artigo resume o que a COP31 discute, o que a portaria determina e o que uma indústria, uma mineradora ou um fornecedor de grande empresa na Bahia deve fazer nos próximos meses. As obrigações de inventário, os escopos de emissão e a pressão da Resolução CVM nº 193/2023 sobre fornecedores estão detalhados no artigo sobre "
+                            "text": "Este artigo resume o que a COP31 discute, o que a portaria determina e o que uma indústria, uma mineradora ou um fornecedor de grande empresa na Bahia deve fazer nos próximos meses. As obrigações de inventário, os escopos de emissão e o efeito da Resolução CVM nº 193/2023 sobre fornecedores estão detalhados no artigo sobre "
                       },
                       {
                             "_type": "span",
@@ -3129,7 +4353,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que a COP31 Discute e o que Vem da COP30"
+                            "text": "O que a COP31 discute e o que vem da COP30"
                       }
                 ]
           },
@@ -3159,7 +4383,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Portaria SEMC/MF nº 3.199/2026: o Calendário do SBCE"
+                            "text": "Portaria SEMC/MF nº 3.199/2026: o calendário do SBCE"
                       }
                 ]
           },
@@ -3236,7 +4460,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Muda para Empresas na Bahia"
+                            "text": "O que muda para empresas na Bahia"
                       }
                 ]
           },
@@ -3300,7 +4524,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Comunicação Ambiental Durante a COP: o que se Pode Afirmar"
+                            "text": "Comunicação ambiental durante a COP: o que se pode afirmar"
                       }
                 ]
           },
@@ -3388,7 +4612,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Ação para os Próximos 12 Meses"
+                            "text": "Plano de ação para os próximos 12 meses"
                       }
                 ]
           },
@@ -3489,17 +4713,133 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " e comece pelo diagnóstico."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol193.html"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CVM nº 193/2023, relatório de informações financeiras de sustentabilidade",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Comissão de Valores Mobiliários)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/10/2026&jornal=600&pagina=1"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria SEMC/MF nº 3.199/2026, etapas de implementação do SBCE",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial da União)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15042.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.042/2024, Sistema Brasileiro de Comércio de Emissões (SBCE)",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-12050-de-07-de-janeiro-de-2011"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 12.050/2011, Política sobre Mudança do Clima da Bahia",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "COP31 e SBCE: Calendário da Portaria 3.199/2026 na Bahia",
+      metaTitle: "COP31 e SBCE: calendário da Portaria 3.199/2026 na Bahia",
       metaDescription: "A COP31 começou em Antalya e a Portaria SEMC/MF 3.199/2026 fixou o calendário do SBCE a partir de 2027. Veja o que empresas na Bahia devem preparar.",
       keywords: ["cop31","portaria 3.199/2026 sbce","mercado regulado de carbono","plano de monitoramento de emissões","lei 15.042/2024","inventário de emissões bahia","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-35',
-    title: "Queima Controlada Suspensa na Bahia até 31 de Dezembro: o que a Portaria INEMA nº 35.277/2026 Proíbe e Como Evitar Autuação",
+    title: "Queima controlada suspensa na Bahia até 31 de dezembro: o que a Portaria INEMA nº 35.277/2026 proíbe e como evitar autuação",
     slug: "queima-controlada-suspensa-bahia-portaria-inema-35277-dqc",
     excerpt: "O INEMA suspendeu a Declaração de Queima Controlada até 31/12/2026. Veja o que a portaria proíbe, as multas por hectare e como proteger o imóvel e a obra.",
     publishedAt: '2026-11-10T20:03:45.000Z',
@@ -3561,7 +4901,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que é a Declaração de Queima Controlada na Bahia"
+                            "text": "O que é a declaração de queima controlada na Bahia"
                       }
                 ]
           },
@@ -3591,7 +4931,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Multas e Responsabilidade pelo Uso Irregular do Fogo"
+                            "text": "Multas e responsabilidade pelo uso irregular do fogo"
                       }
                 ]
           },
@@ -3638,7 +4978,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Empreendimentos em Obra e Supressão de Vegetação"
+                            "text": "Empreendimentos em obra e supressão de vegetação"
                       }
                 ]
           },
@@ -3770,7 +5110,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Imóvel Rural: CEFIR, Embargo e Crédito"
+                            "text": "Imóvel rural: CEFIR, embargo e crédito"
                       }
                 ]
           },
@@ -3895,17 +5235,181 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes do próximo período seco."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14944.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 14.944/2024, Política Nacional de Manejo Integrado do Fogo",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.305/2010, Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Queima Controlada Suspensa na Bahia: Portaria INEMA 35.277",
+      metaTitle: "Queima controlada suspensa na Bahia: Portaria INEMA 35.277",
       metaDescription: "O INEMA suspendeu a Declaração de Queima Controlada até 31/12/2026. Entenda a portaria, a multa de R$ 1.000 por hectare e como prevenir autuação.",
       keywords: ["queima controlada na bahia","portaria inema 35.277","declaração de queima controlada","uso de fogo sem autorização multa","bahia sem fogo","prevenção de incêndio florestal em obras","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-36',
-    title: "Lei Geral do Licenciamento Ambiental em Vigor e em Julgamento no STF: o que Vale Hoje para Empresas na Bahia",
+    title: "Lei Geral do Licenciamento Ambiental em vigor e em julgamento no STF: o que vale hoje para empresas na Bahia",
     slug: "lei-geral-licenciamento-15190-stf-adi-empresas-bahia",
     excerpt: "A Lei 15.190/2025 está em vigor e nenhum dispositivo foi suspenso, mas o STF julga cinco ações contra ela. Veja o que vale hoje e como licenciar com segurança.",
     publishedAt: '2026-11-10T20:02:45.000Z',
@@ -3967,7 +5471,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que a Lei Geral do Licenciamento Ambiental Mudou"
+                            "text": "O que a Lei Geral do Licenciamento Ambiental mudou"
                       }
                 ]
           },
@@ -4065,7 +5569,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que Está em Discussão no STF"
+                            "text": "O que está em discussão no STF"
                       }
                 ]
           },
@@ -4101,7 +5605,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como os Estados Estão Aplicando a Lei"
+                            "text": "Como os estados estão aplicando a lei"
                       }
                 ]
           },
@@ -4155,7 +5659,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Aplicar a Lei Geral do Licenciamento Ambiental Enquanto o STF Não Decide"
+                            "text": "Como aplicar a Lei Geral do Licenciamento Ambiental enquanto o STF não decide"
                       }
                 ]
           },
@@ -4310,17 +5814,253 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " e revise a estratégia antes do julgamento."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.190/2025, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15300.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.300/2025, licenciamento ambiental especial",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=745"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 1/1986, estudo de impacto ambiental (EIA/RIMA)",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7474918"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "ADI 7.919, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Supremo Tribunal Federal)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7666066"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "ADI 8.007, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Supremo Tribunal Federal)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_8",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_8"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Lei Geral do Licenciamento 15.190/2025 e o STF: o que Vale",
+      metaTitle: "Lei Geral do Licenciamento 15.190/2025 e o STF: o que vale",
       metaDescription: "A Lei 15.190/2025 está em vigor e o STF julga cinco ações contra ela. Veja LAC, LAU, LOC e LAE, o que está em jogo e como licenciar na Bahia com segurança.",
       keywords: ["lei geral do licenciamento ambiental","lei 15.190/2025 stf","licença por adesão e compromisso","adi 7919","licenciamento ambiental bahia 2026","licença ambiental única","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-31',
-    title: "CEFIR e CAR na Bahia: o Cadastro do Imóvel Rural é Condição para a ASV, o Crédito Rural e a Regularização",
+    title: "CEFIR e CAR na Bahia: o cadastro do imóvel rural é condição para a ASV, o crédito rural e a regularização",
     slug: "cefir-car-bahia-imovel-rural-asv-reserva-legal",
     excerpt: "O INEMA só autoriza supressão de vegetação, e o banco só libera crédito rural, para imóvel inscrito no CEFIR. Veja o que o cadastro exige na Bahia.",
     publishedAt: '2026-11-10T18:40:09.000Z',
@@ -4400,7 +6140,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por que o CAR na Bahia Condiciona a ASV"
+                            "text": "Por que o CAR na Bahia condiciona a ASV"
                       }
                 ]
           },
@@ -4508,7 +6248,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Reserva Legal: Percentual, Localização e Compensação"
+                            "text": "Reserva Legal: percentual, localização e compensação"
                       }
                 ]
           },
@@ -4567,7 +6307,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Áreas Consolidadas e o Marco de 22 de Julho de 2008"
+                            "text": "Áreas consolidadas e o marco de 22 de julho de 2008"
                       }
                 ]
           },
@@ -4614,7 +6354,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Crédito Rural, Compra e Venda e Arrendamento"
+                            "text": "Crédito rural, compra e venda e arrendamento"
                       }
                 ]
           },
@@ -4678,7 +6418,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Organizar a Regularização do Imóvel"
+                            "text": "Como organizar a regularização do imóvel"
                       }
                 ]
           },
@@ -4769,17 +6509,181 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes de protocolar e evite que o cadastro trave o cronograma."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13887.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 13.887/2019, prazo de inscrição no CAR",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14595.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 14.595/2023, prazos do Programa de Regularização Ambiental",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "CEFIR e CAR na Bahia: Condição para ASV e Crédito Rural",
+      metaTitle: "CEFIR e CAR na Bahia: condição para ASV e crédito rural",
       metaDescription: "O INEMA só autoriza supressão, e o banco só libera crédito rural, para imóvel inscrito no CEFIR. Entenda Reserva Legal, APP, PRA e retificação.",
       keywords: ["car na bahia","cefir inema","cadastro ambiental rural bahia","reserva legal bahia","asv e car","programa de regularização ambiental bahia","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-32',
-    title: "Lançamento de Efluentes na Bahia: Padrões da CONAMA 430/2011, Outorga de Diluição e Automonitoramento",
+    title: "Lançamento de efluentes na Bahia: padrões da CONAMA 430/2011, outorga de diluição e automonitoramento",
     slug: "lancamento-efluentes-conama-430-outorga-inema-bahia",
     excerpt: "Todo lançamento de efluente em rio, mar ou rede pública tem padrão, licença e monitoramento obrigatórios. Veja o que a CONAMA 430/2011 e o INEMA exigem.",
     publishedAt: '2026-11-10T18:39:09.000Z',
@@ -4841,7 +6745,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Padrão de Lançamento e Padrão do Corpo Receptor"
+                            "text": "Padrão de lançamento e padrão do corpo receptor"
                       }
                 ]
           },
@@ -4871,7 +6775,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Esgoto Sanitário, Rede Pública e Fossas"
+                            "text": "Esgoto sanitário, rede pública e fossas"
                       }
                 ]
           },
@@ -4901,7 +6805,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Outorga de Lançamento no INEMA"
+                            "text": "Outorga de lançamento no INEMA"
                       }
                 ]
           },
@@ -4939,7 +6843,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Automonitoramento e Declaração de Carga Poluidora"
+                            "text": "Automonitoramento e declaração de carga poluidora"
                       }
                 ]
           },
@@ -5088,7 +6992,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Obras e Atividades Temporárias"
+                            "text": "Obras e atividades temporárias"
                       }
                 ]
           },
@@ -5157,17 +7061,205 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " e revise o sistema antes da próxima fiscalização."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=450"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 357/2005, classificação dos corpos de água",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9433.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.433/1997, Política Nacional de Recursos Hídricos",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-11612-de-08-de-outubro-de-2009"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 11.612/2009, Política Estadual de Recursos Hídricos",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Efluentes na Bahia: CONAMA 430/2011, Outorga e Monitoramento",
+      metaTitle: "Efluentes na Bahia: CONAMA 430/2011, outorga e monitoramento",
       metaDescription: "Padrões de lançamento da CONAMA 430/2011, outorga de diluição no INEMA, automonitoramento e declaração de carga poluidora para empresas na Bahia.",
       keywords: ["lançamento de efluentes","conama 430/2011","outorga de lançamento de efluentes bahia","automonitoramento de efluentes","declaração de carga poluidora","tratamento de efluentes industriais bahia","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-33',
-    title: "Inventário de Gases de Efeito Estufa: o que a Lei 15.042/2024 e a Resolução CVM 193 Exigem das Empresas na Bahia",
+    title: "Inventário de gases de efeito estufa: o que a Lei 15.042/2024 exige das empresas na Bahia",
     slug: "inventario-gases-efeito-estufa-sbce-lei-15042-cvm-193-bahia",
     excerpt: "A Lei 15.042/2024 obriga quem emite mais de 10 mil tCO2e por ano a monitorar e relatar emissões. Veja as obrigações e o impacto em fornecedores na Bahia.",
     publishedAt: '2026-11-10T18:38:09.000Z',
@@ -5203,7 +7295,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " passou a ser obrigação legal para os maiores emissores do país com a Lei nº 15.042/2024, que instituiu o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE). Ao mesmo tempo, a Resolução CVM nº 193/2023 tornou obrigatório, para companhias abertas, o relatório de informações financeiras relacionadas à sustentabilidade, que inclui as emissões da cadeia de fornecedores. O efeito chega a empresas de médio porte na Bahia por dois caminhos: pela lei, quando a instalação ultrapassa os limites de emissão, e pelo contrato, quando um cliente listado em bolsa passa a exigir dados de emissões de quem lhe fornece produtos e serviços."
+                            "text": " passou a ser obrigação legal para os maiores emissores do país com a Lei nº 15.042/2024, que instituiu o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE). Ao mesmo tempo, a Resolução CVM nº 193/2023 criou, para companhias abertas, o relatório de informações financeiras relacionadas à sustentabilidade, que inclui as emissões da cadeia de fornecedores. Desde a Resolução CVM nº 244/2026, esse relatório é voluntário, mas as companhias que o publicam pedem dados de emissões a quem lhes fornece. O efeito chega a empresas de médio porte na Bahia por dois caminhos: pela lei, quando a instalação ultrapassa os limites de emissão, e pelo contrato, quando um cliente listado em bolsa passa a exigir dados de emissões de quem lhe fornece produtos e serviços."
                       }
                 ]
           },
@@ -5229,7 +7321,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Implantação em Fases e o que Já Deve Ser Feito"
+                            "text": "Implantação em fases e o que já deve ser feito"
                       }
                 ]
           },
@@ -5270,7 +7362,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Escopos 1, 2 e 3: o que Entra no Inventário"
+                            "text": "Escopos 1, 2 e 3: o que entra no inventário"
                       }
                 ]
           },
@@ -5354,7 +7446,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resolução CVM 193 e a Pressão sobre Fornecedores"
+                            "text": "Resolução CVM 193 e os pedidos de dados a fornecedores"
                       }
                 ]
           },
@@ -5364,7 +7456,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Resolução CVM nº 193/2023 adotou no Brasil as normas do ISSB, internalizadas pelos pronunciamentos CBPS 01 e CBPS 02, que tratam de informações de sustentabilidade e de clima. A divulgação foi voluntária a partir dos exercícios iniciados em 2024 e passou a ser obrigatória para companhias abertas a partir dos exercícios iniciados em 1º de janeiro de 2026, com asseguração por auditor independente. O CBPS 02 exige a divulgação das emissões de escopos 1, 2 e 3, o que leva as companhias a pedir dados de emissão a transportadoras, empreiteiras, fornecedores de insumos e prestadores de serviços ambientais."
+                            "text": "A Resolução CVM nº 193/2023 adotou no Brasil as normas do ISSB, internalizadas pelos pronunciamentos CBPS 01 e CBPS 02, que tratam de informações de sustentabilidade e de clima. A divulgação seria obrigatória para companhias abertas a partir dos exercícios iniciados em 1º de janeiro de 2026, mas a Resolução CVM nº 244, de 29 de maio de 2026, revogou essa obrigatoriedade: o relatório continua voluntário, e a companhia que o adotar deve mantê-lo por pelo menos três exercícios consecutivos. O CBPS 02 exige a divulgação das emissões de escopos 1, 2 e 3, o que leva as companhias que publicam o relatório a pedir dados de emissão a transportadoras, empreiteiras, fornecedores de insumos e prestadores de serviços ambientais."
                       }
                 ]
           },
@@ -5414,7 +7506,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       {
                             "_key": "link_1",
                             "_type": "link",
-                            "href": "/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao"
+                            "href": "/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema"
                       }
                 ],
                 "children": [
@@ -5435,14 +7527,14 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": "auditoria ambiental compulsória",
+                            "text": "renovação da Licença de Operação",
                             "marks": [
                                   "link_1"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " pode verificar a consistência dos registros."
+                            "text": " é um bom momento para conferir a consistência dos registros."
                       }
                 ]
           },
@@ -5452,7 +7544,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Estruturar o Primeiro Inventário"
+                            "text": "Como estruturar o primeiro inventário"
                       }
                 ]
           },
@@ -5553,17 +7645,157 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " e comece pelo diagnóstico."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15042.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.042/2024, Sistema Brasileiro de Comércio de Emissões (SBCE)",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol193.html"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CVM nº 193/2023, relatório de informações financeiras de sustentabilidade",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Comissão de Valores Mobiliários)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol244.html"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CVM nº 244/2026, fim da obrigatoriedade do relatório de sustentabilidade",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Comissão de Valores Mobiliários)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12187.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.187/2009, Política Nacional sobre Mudança do Clima",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-12050-de-07-de-janeiro-de-2011"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 12.050/2011, Política sobre Mudança do Clima da Bahia",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
           }
     ],
     seo: {
       metaTitle: "Inventário de GEE: SBCE (Lei 15.042/2024) e CVM 193",
-      metaDescription: "A Lei 15.042/2024 obriga grandes emissores a relatar emissões, e a CVM 193 leva a exigência a fornecedores. Veja escopos, limites e primeiros passos.",
+      metaDescription: "A Lei 15.042/2024 obriga grandes emissores a relatar emissões, e o relatório da CVM 193 leva o pedido a fornecedores. Veja escopos, limites e passos.",
       keywords: ["inventário de gases de efeito estufa","sbce lei 15.042/2024","mercado regulado de carbono brasil","resolução cvm 193","escopo 3 fornecedores","ghg protocol bahia","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-26',
-    title: "EIA/RIMA e Audiência Pública no INEMA: Quando São Exigidos e Como Evitar Atrasos na LP",
+    title: "EIA/RIMA e audiência pública no INEMA: quando são exigidos e como evitar atrasos na LP",
     slug: "eia-rima-audiencia-publica-inema-bahia-licenca-previa",
     excerpt: "Entenda quando o INEMA exige EIA/RIMA, como funciona a audiência pública e o que trava a Licença Prévia de grandes empreendimentos na Bahia. Fale conosco.",
     publishedAt: '2026-11-10T18:37:09.000Z',
@@ -5643,7 +7875,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Diferença entre EIA/RIMA, RCA e RAP"
+                            "text": "A diferença entre EIA/RIMA, RCA e RAP"
                       }
                 ]
           },
@@ -5697,7 +7929,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Termo de Referência do INEMA"
+                            "text": "O termo de referência do INEMA"
                       }
                 ]
           },
@@ -5757,7 +7989,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Funciona a Audiência Pública"
+                            "text": "Como funciona a audiência pública"
                       }
                 ]
           },
@@ -5804,7 +8036,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Prazos, Compensação e Condicionantes"
+                            "text": "Prazos, compensação e condicionantes"
                       }
                 ]
           },
@@ -5899,17 +8131,205 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " e receba uma avaliação de enquadramento e cronograma antes de contratar os estudos."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=745"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 1/1986, estudo de impacto ambiental (EIA/RIMA)",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=237"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 237/1997, licenciamento ambiental",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=60"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 9/1987, audiência pública",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.985/2000, Sistema Nacional de Unidades de Conservação (SNUC)",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "EIA/RIMA e Audiência Pública no INEMA: Guia para a LP",
+      metaTitle: "EIA/RIMA e audiência pública no INEMA: guia para a LP",
       metaDescription: "Entenda quando o INEMA exige EIA/RIMA, como funciona a audiência pública e o que trava a Licença Prévia de grandes empreendimentos na Bahia. Fale conosco.",
       keywords: ["eia/rima no inema","audiência pública no licenciamento ambiental","estudo de impacto ambiental bahia","termo de referência inema","licença prévia grande empreendimento bahia","compensação ambiental snuc","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-27',
-    title: "TCFA, CTF e RAPP do IBAMA: Obrigações Federais que Indústrias e Canteiros na Bahia Não Podem Ignorar",
+    title: "TCFA, CTF e RAPP do IBAMA: obrigações federais que indústrias e canteiros na Bahia não podem ignorar",
     slug: "tcfa-ctf-rapp-ibama-obrigacoes-federais-bahia",
     excerpt: "Guia do Cadastro Técnico Federal, da Taxa de Controle e Fiscalização Ambiental e do Relatório Anual do IBAMA. Prazos, multas e Certificado de Regularidade.",
     publishedAt: '2026-11-10T18:36:09.000Z',
@@ -5955,7 +8375,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A base legal é o art. 17 da Lei nº 6.938/1981, que instituiu o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais (CTF/APP), e o art. 17-B, incluído pela Lei nº 10.165/2000, que criou a TCFA. A Instrução Normativa IBAMA nº 13/2021 regula o cadastro e o RAPP é disciplinado pela Instrução Normativa IBAMA nº 6/2014. As infrações estão no Decreto nº 6.514/2008."
+                            "text": "A base legal é o art. 17 da Lei nº 6.938/1981, que instituiu o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais (CTF/APP), e o art. 17-B, incluído pela Lei nº 10.165/2000, que criou a TCFA. A Instrução Normativa IBAMA nº 13/2021 regula o cadastro e o RAPP é disciplinado pela Instrução Normativa IBAMA nº 22/2021. As infrações estão no Decreto nº 6.514/2008."
                       }
                 ]
           },
@@ -5971,7 +8391,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A TCFA: Cálculo, Prazos e Pagamento"
+                            "text": "A TCFA: cálculo, prazos e pagamento"
                       }
                 ]
           },
@@ -6032,7 +8452,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O RAPP: Relatório Anual até 31 de Março"
+                            "text": "O RAPP: relatório anual até 31 de março"
                       }
                 ]
           },
@@ -6088,7 +8508,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "alert",
-                "title": "O Certificado de Regularidade vale apenas 3 meses",
+                "title": "O certificado de regularidade vale apenas 3 meses",
                 "text": "O CR é emitido pelo sistema do IBAMA quando cadastro, TCFA e RAPP estão em dia, e expira em 90 dias. Empresas que só o consultam na véspera de um protocolo descobrem pendências de anos anteriores. A conferência precisa ser trimestral, junto com o pagamento da taxa."
           },
           {
@@ -6097,7 +8517,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Atividades Secundárias, Filiais e Canteiros de Obra"
+                            "text": "Atividades secundárias, filiais e canteiros de obra"
                       }
                 ]
           },
@@ -6135,7 +8555,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quando o IBAMA Licencia e Quando Apenas Cadastra"
+                            "text": "Quando o IBAMA licencia e quando apenas cadastra"
                       }
                 ]
           },
@@ -6236,17 +8656,181 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes do próximo vencimento trimestral."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l10165.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 10.165/2000, Taxa de Controle e Fiscalização Ambiental (TCFA)",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20210916IN_13_23082021.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Instrução Normativa IBAMA nº 13/2021, Cadastro Técnico Federal",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (IBAMA)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.gov.br/ibama/pt-br/servicos/arquivos/relatorios/atividades_poluidoras/2024/20240103_IN_22_2021_RAPP_consolidada.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Instrução Normativa IBAMA nº 22/2021, Relatório Anual de Atividades (RAPP)",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (IBAMA)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "TCFA, CTF e RAPP do IBAMA: Guia de Obrigações Federais",
+      metaTitle: "TCFA, CTF e RAPP do IBAMA: guia de obrigações federais",
       metaDescription: "Guia do Cadastro Técnico Federal, da Taxa de Controle e Fiscalização Ambiental e do Relatório Anual do IBAMA. Prazos, multas e Certificado de Regularidade.",
       keywords: ["cadastro técnico federal do ibama","tcfa do ibama","rapp do ibama","certificado de regularidade ibama","taxa de controle e fiscalização ambiental","obrigações ambientais federais indústria","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-28',
-    title: "Licenciamento de Postos e Tanques de Combustível na Bahia: CONAMA 273, Estanqueidade e Passivo de Solo",
+    title: "Licenciamento de postos e tanques de combustível na Bahia: CONAMA 273, estanqueidade e passivo de solo",
     slug: "licenciamento-postos-combustivel-tanques-conama-273-bahia",
     excerpt: "Guia do licenciamento de postos, bases de abastecimento de canteiro e tanques aéreos na Bahia pela CONAMA 273. Testes, laudos e investigação de passivo.",
     publishedAt: '2026-11-10T18:35:09.000Z',
@@ -6308,7 +8892,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Documentos e Projetos Exigidos no Licenciamento"
+                            "text": "Documentos e projetos exigidos no licenciamento"
                       }
                 ]
           },
@@ -6386,7 +8970,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Bases de Abastecimento em Canteiros de Obra"
+                            "text": "Bases de abastecimento em canteiros de obra"
                       }
                 ]
           },
@@ -6451,7 +9035,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Tanques Subterrâneos: Parede Dupla, Monitoramento Intersticial e Troca"
+                            "text": "Tanques subterrâneos: parede dupla, monitoramento intersticial e troca"
                       }
                 ]
           },
@@ -6481,7 +9065,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Renovação da Licença e Condicionantes Típicas"
+                            "text": "Renovação da licença e condicionantes típicas"
                       }
                 ]
           },
@@ -6498,7 +9082,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Licença de Operação de posto ou base de abastecimento é renovada com teste de estanqueidade recente, laudo de monitoramento dos poços de observação (quando exigidos), comprovante de destinação de resíduos e certificado de manutenção do SAO. A renovação deve ser protocolada com 120 dias de antecedência, como detalhado no artigo sobre "
+                            "text": "A Licença de Operação de posto ou base de abastecimento é renovada com teste de estanqueidade recente, laudo de monitoramento dos poços de observação (quando exigidos), comprovante de destinação de resíduos e certificado de manutenção do SAO (separador de água e óleo). A renovação deve ser protocolada com 120 dias de antecedência, como detalhado no artigo sobre "
                       },
                       {
                             "_type": "span",
@@ -6550,19 +9134,135 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes de instalar ou renovar."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=271"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 273/2000, postos de combustíveis",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=337"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 319/2002, alteração da Resolução nº 273/2000",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 420/2009, qualidade do solo e áreas contaminadas",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Licenciamento de Postos e Tanques na Bahia: CONAMA 273",
+      metaTitle: "Licenciamento de postos e tanques na Bahia: CONAMA 273",
       metaDescription: "Guia do licenciamento de postos, bases de abastecimento de canteiro e tanques aéreos na Bahia pela CONAMA 273. Testes, laudos e investigação de passivo.",
       keywords: ["licenciamento de postos de combustível na bahia","conama 273 licenciamento","base de abastecimento de canteiro","teste de estanqueidade nbr 13784","tanque aéreo de combustível licenciamento","passivo ambiental posto de combustível","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-29',
-    title: "Emissões Atmosféricas e Ruído: Monitoramento de Chaminés, Poeira e NBR 10151 como Condicionante de LO na Bahia",
+    title: "Emissões atmosféricas e ruído: monitoramento de chaminés, poeira e NBR 10151 como condicionante de LO na Bahia",
     slug: "emissoes-atmosfericas-ruido-monitoramento-conama-491-nbr-10151",
-    excerpt: "Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 491, NBR 10151, amostragem de chaminé e controle de poeira.",
+    excerpt: "Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 506, NBR 10151, amostragem de chaminé e controle de poeira.",
     publishedAt: '2026-11-10T18:34:09.000Z',
     estimatedReadTime: 11,
     featured: false,
@@ -6606,7 +9306,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As referências são a Resolução CONAMA nº 382/2006 (limites de emissão para fontes fixas novas), a Resolução CONAMA nº 436/2011 (fontes fixas existentes), a Resolução CONAMA nº 491/2018 (padrões de qualidade do ar, que substituiu a CONAMA 003/1990), a Resolução CONAMA nº 001/1990 para ruído, que remete à ABNT NBR 10151, e a Resolução CONAMA nº 418/2009 para fumaça preta de veículos a diesel. Na Bahia, o Decreto Estadual nº 14.024/2012 incorpora esses limites e o INEMA exige a Declaração Anual de Carga Poluidora no SEIA."
+                            "text": "As referências são a Resolução CONAMA nº 382/2006 (limites de emissão para fontes fixas novas), a Resolução CONAMA nº 436/2011 (fontes fixas existentes), a Resolução CONAMA nº 506/2024 (padrões nacionais de qualidade do ar, que revogou a maior parte da Resolução CONAMA nº 491/2018, sucessora da CONAMA 003/1990), a Resolução CONAMA nº 001/1990 para ruído, que remete à ABNT NBR 10151, e a Resolução CONAMA nº 418/2009 para a opacidade da fumaça de veículos a diesel. Na Bahia, o Decreto Estadual nº 14.024/2012 incorpora esses limites e o INEMA exige a Declaração Anual de Carga Poluidora no SEIA."
                       }
                 ]
           },
@@ -6622,7 +9322,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Amostragem em Chaminé: O que Invalida o Laudo"
+                            "text": "Amostragem em chaminé: o que invalida o laudo"
                       }
                 ]
           },
@@ -6693,7 +9393,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Poeira Fugitiva: Mineração, Britagem e Canteiros"
+                            "text": "Poeira fugitiva: mineração, britagem e canteiros"
                       }
                 ]
           },
@@ -6731,7 +9431,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ruído: NBR 10151 e Vizinhança"
+                            "text": "Ruído: NBR 10151 e vizinhança"
                       }
                 ]
           },
@@ -6778,7 +9478,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Fumaça Preta e Frota a Diesel"
+                            "text": "Fumaça preta e frota a diesel"
                       }
                 ]
           },
@@ -6788,7 +9488,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Frotas de caminhões, máquinas de terraplenagem e geradores a diesel também são fontes de emissão sujeitas a controle. A Resolução CONAMA nº 418/2009 obriga os programas de inspeção e a medição de opacidade ou de fumaça preta pela Escala de Ringelmann, com limite de padrão 2 em operação. O INEMA costuma incluir na LI de grandes obras a exigência de inspeção semestral da frota com relatório por equipamento, e a fiscalização em canteiro aplica o cartão de Ringelmann na hora. Manutenção de bicos injetores, filtro de ar e regulagem de bomba são as medidas de menor custo; a substituição de equipamentos antigos por motores com padrão de emissão mais recente resolve o problema de forma definitiva e conta ponto nas auditorias de governança."
+                            "text": "Frotas de caminhões, máquinas de terraplenagem e geradores a diesel também são fontes de emissão sujeitas a controle. A Resolução CONAMA nº 418/2009 fixa os limites de opacidade da fumaça de veículos a diesel, medida com opacímetro nos programas de inspeção. Em grandes obras, a licença pode exigir inspeção periódica da frota, com relatório por equipamento. Manutenção de bicos injetores, filtro de ar e regulagem de bomba são as medidas de menor custo; a substituição de equipamentos antigos por motores com padrão de emissão mais recente reduz a fumaça na origem."
                       }
                 ]
           },
@@ -6808,7 +9508,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Da Medição à Gestão"
+                            "text": "Da medição à gestão"
                       }
                 ]
           },
@@ -6819,7 +9519,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       {
                             "_key": "link_0",
                             "_type": "link",
-                            "href": "/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao"
+                            "href": "/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema"
                       }
                 ],
                 "children": [
@@ -6829,7 +9529,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": "auditoria ambiental compulsória do CEPRAM",
+                            "text": "renovação da Licença de Operação",
                             "marks": [
                                   "link_0"
                             ]
@@ -6877,17 +9577,229 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " para revisar o cronograma de medições."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=510"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 382/2006, emissões de fontes fixas novas",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=640"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 436/2011, emissões de fontes fixas existentes",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=827"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 506/2024, padrões nacionais de qualidade do ar",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=766"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 491/2018, padrões de qualidade do ar (em grande parte revogada)",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=100"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 3/1990, padrões de qualidade do ar (revogada)",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=98"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 1/1990, ruído",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=599"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 418/2009, inspeção de emissões de veículos",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Emissões Atmosféricas e Ruído: Condicionantes de LO na Bahia",
-      metaDescription: "Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 491, NBR 10151, amostragem de chaminé e controle de poeira.",
-      keywords: ["monitoramento de emissões atmosféricas","medição de ruído nbr 10151","amostragem isocinética de chaminé","conama 491 qualidade do ar","controle de poeira mineração bahia","condicionante de licença de operação inema","consultoria ambiental bahia"],
+      metaTitle: "Emissões atmosféricas e ruído: condicionantes de LO na Bahia",
+      metaDescription: "Como atender às condicionantes de emissões atmosféricas e ruído do INEMA: CONAMA 382, 436 e 506, NBR 10151, amostragem de chaminé e controle de poeira.",
+      keywords: ["monitoramento de emissões atmosféricas","medição de ruído nbr 10151","amostragem isocinética de chaminé","conama 506 qualidade do ar","controle de poeira mineração bahia","condicionante de licença de operação inema","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-30',
-    title: "Licenciamento Ambiental Municipal e APP Urbana em Salvador e Região Metropolitana: Competências e Limites",
+    title: "Licenciamento ambiental municipal e APP urbana em Salvador e região metropolitana: competências e limites",
     slug: "licenciamento-ambiental-municipal-app-urbana-salvador-rms",
     excerpt: "Quando o licenciamento é da prefeitura e não do INEMA, como funciona a SEDUR em Salvador e o que vale para APP em área urbana consolidada na Bahia.",
     publishedAt: '2026-11-10T18:33:09.000Z',
@@ -6967,7 +9879,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Rito em Salvador: SEDUR, PDDU e LOUOS"
+                            "text": "O rito em Salvador: SEDUR, PDDU e LOUOS"
                       }
                 ]
           },
@@ -7028,7 +9940,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "APP em Área Urbana: O que Vale"
+                            "text": "APP em área urbana: o que vale"
                       }
                 ]
           },
@@ -7093,7 +10005,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Municípios da RMS: Estruturas Diferentes, Ritos Diferentes"
+                            "text": "Municípios da RMS: estruturas diferentes, ritos diferentes"
                       }
                 ]
           },
@@ -7141,7 +10053,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Supressão Vegetal, Fauna e Vizinhança no Rito Municipal"
+                            "text": "Supressão vegetal, fauna e vizinhança no rito municipal"
                       }
                 ]
           },
@@ -7226,19 +10138,231 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": " antes do protocolo."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://gestor.meioambiente.ba.gov.br/ArquivosSistemas/SistemaPublicacao/Arquivos/4642/RESOLUCAO_4.579_de_06_de_marco_de_2018_alte.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CEPRAM nº 4.579/2018, atividades de impacto local licenciadas pelos municípios",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Secretaria do Meio Ambiente da Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://sedur.salvador.ba.gov.br/images/arquivos_processos/2015/09/Lei_8915_2015.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Municipal nº 8.915/2015, Política Municipal de Meio Ambiente de Salvador",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Prefeitura de Salvador, SEDUR)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://sedur.salvador.ba.gov.br/images/arquivos_processos/2016/07/LEI-n.-9.069-PDDU-2016.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Municipal nº 9.069/2016, Plano Diretor de Desenvolvimento Urbano de Salvador (PDDU)",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Prefeitura de Salvador, SEDUR)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://sedur.salvador.ba.gov.br/images/arquivos_processos/2016/09/novalouossancionada.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Municipal nº 9.148/2016, ordenamento do uso e da ocupação do solo de Salvador (LOUOS)",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Prefeitura de Salvador, SEDUR)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14285.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 14.285/2021, áreas de preservação permanente em área urbana consolidada",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Licenciamento Municipal e APP Urbana em Salvador e RMS",
+      metaTitle: "Licenciamento municipal e APP urbana em Salvador e RMS",
       metaDescription: "Quando o licenciamento é da prefeitura e não do INEMA, como funciona a SEDUR em Salvador e o que vale para APP em área urbana consolidada na Bahia.",
       keywords: ["licenciamento ambiental municipal na bahia","licenciamento ambiental na sedur","app urbana na bahia","lei complementar 140 competência municipal","resolução cepram 4327 impacto local","app área urbana consolidada código florestal","consultoria ambiental salvador"],
     },
   },
   {
     _id: 'post-21',
-    title: "Compensação Ambiental no INEMA: Guia de Reserva Legal e TCRA",
+    title: "Compensação de Reserva Legal no INEMA exige área equivalente no mesmo bioma",
     slug: "compensacao-ambiental-inema-reserva-legal-tcra",
-    excerpt: "Aprenda como regularizar Reserva Legal e compensação ambiental no INEMA via CAR e TCRA na Bahia. Evite multas e valide sua ASV. Fale conosco!",
+    excerpt: "Como regularizar a Reserva Legal e a compensação ambiental no INEMA por meio do CAR e do TCRA, e por que o CAR regular é condição para a ASV na Bahia.",
     publishedAt: '2026-10-10T15:52:19.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -7268,7 +10392,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A estruturação assertiva da "
+                            "text": "A "
                       },
                       {
                             "_type": "span",
@@ -7279,7 +10403,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e a regularização do passivo de Reserva Legal constituem um dos maiores desafios de conformidade fundiária e florestal para produtores rurais, empreendimentos de infraestrutura e indústrias no estado. Desde a vigência do Código Florestal Federal (Lei nº 12.651/2012) e da Lei Estadual da Bahia nº 10.431/2006, o Cadastro Ambiental Rural (CAR) e o Termo de Compromisso de Recuperação Ambiental (TCRA) deixaram de ser meros protocolos cartoriais e tornaram-se requisitos vinculantes e condicionantes indispensáveis para emissão de "
+                            "text": " e a regularização do passivo de Reserva Legal estão entre as questões fundiárias e florestais mais trabalhosas para produtores rurais, empreendimentos de infraestrutura e indústrias no estado. Desde a vigência do Código Florestal Federal (Lei nº 12.651/2012) e da Lei Estadual da Bahia nº 10.431/2006, o Cadastro Ambiental Rural (CAR) e o Termo de Compromisso de Recuperação Ambiental (TCRA) deixaram de ser protocolos formais e passaram a condicionar a emissão de "
                       },
                       {
                             "_type": "span",
@@ -7290,7 +10414,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e outorgas de recursos hídricos."
+                            "text": " e de outorgas de recursos hídricos."
                       }
                 ]
           },
@@ -7307,7 +10431,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Na Bahia, a gestão desses passivos tramita através do Sistema Estadual de Informações Ambientais e Recursos Hídricos (SEIA), sob fiscalização contínua do Instituto do Meio Ambiente e Recursos Hídricos (INEMA). Empresas que operam sem a devida averbação ou com déficits de vegetação nativa não compensados enfrentam retenção de financiamentos bancários, cancelamento de certidões negativas e aplicação de autos de infração severos. Nossa equipe na "
+                            "text": "Na Bahia, a gestão desses passivos tramita pelo Sistema Estadual de Informações Ambientais e Recursos Hídricos (SEIA), sob fiscalização do Instituto do Meio Ambiente e Recursos Hídricos (INEMA). Imóveis com déficit de vegetação nativa não compensado ou sem a devida averbação ficam sujeitos a autuação e encontram dificuldade para obter crédito e certidões de regularidade. A equipe da "
                       },
                       {
                             "_type": "span",
@@ -7318,15 +10442,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " atua diretamente na blindagem técnica e jurídica dessas operações complexas."
+                            "text": " acompanha essas regularizações nas etapas técnica e documental."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "Fundamentação Legal e Marco Regulatório",
-                "text": "A compensação florestal por supressão e a regularização de Reserva Legal na Bahia são norteadas pelo Decreto Estadual nº 14.024/2012, Decreto Estadual nº 15.682/2014 e pela Instrução Normativa INEMA nº 02/2020, que fixam os parâmetros biométricos e ecológicos para validação no SEIA."
+                "title": "Fundamentação legal e marco regulatório",
+                "text": "A regularização de Reserva Legal segue a Lei nº 12.651/2012 (Código Florestal). Na Bahia, o Decreto Estadual nº 15.180/2014 trata do CEFIR e do Programa de Regularização Ambiental, e o Decreto Estadual nº 14.024/2012 regulamenta o licenciamento e a supressão de vegetação."
           },
           {
                 "_type": "block",
@@ -7334,7 +10458,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modalidades Legais de Regularização de Reserva Legal na Bahia"
+                            "text": "Modalidades legais de regularização de Reserva Legal na Bahia"
                       }
                 ]
           },
@@ -7375,7 +10499,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Regeneração florestal com plantio de mudas nativas: obrigatória em áreas com solo degradado ou pastagens compactadas, exigindo a elaboração de um PRAD detalhado com espaçamento, coveamento, combate a formigas cortadeiras e adubação orgânica equilibrada."
+                            "text": "Regeneração florestal com plantio de mudas nativas: necessária em áreas com solo degradado ou pastagens compactadas, exigindo a elaboração de um PRAD detalhado com espaçamento, coveamento, combate a formigas cortadeiras e adubação orgânica equilibrada."
                       }
                 ]
           },
@@ -7385,7 +10509,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Compensação florestal fora da propriedade (Compensação Extrapropriedade): aquisição de Cotas de Reserva Ambiental (CRA), servidão ambiental ou doação de áreas inseridas no interior de Unidades de Conservação (UC) estaduais ou federais pendentes de regularização fundiária."
+                            "text": "Compensação florestal fora da propriedade (compensação extrapropriedade): aquisição de Cotas de Reserva Ambiental (CRA), servidão ambiental ou doação de áreas inseridas no interior de Unidades de Conservação (UC) estaduais ou federais pendentes de regularização fundiária."
                       }
                 ]
           },
@@ -7395,7 +10519,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A modalidade de compensação extrapropriedade em Unidades de Conservação na Bahia representa uma estratégia de extrema eficiência econômica para grandes empresas e incorporadoras, permitindo regularizar dezenas de hectares deficitários sem imobilizar terras de alta vocação produtiva ou comercial. Entretanto, essa alternativa exige comprovação técnica de equivalência ecológica no mesmo bioma (Cerrado, Mata Atlântica ou Caatinga) e aprovação expressa perante a Diretoria de Fiscalização e Monitoramento do INEMA."
+                            "text": "A compensação extrapropriedade em Unidades de Conservação costuma interessar a empresas e incorporadoras porque permite regularizar o déficit sem imobilizar terras de vocação produtiva ou comercial. Pelo art. 66 da Lei nº 12.651/2012, porém, a área usada na compensação deve ser equivalente em extensão à área de Reserva Legal a compensar e estar localizada no mesmo bioma (Cerrado, Mata Atlântica ou Caatinga, no caso baiano). A proposta precisa ser comprovada tecnicamente e aprovada pelo INEMA."
                       }
                 ]
           },
@@ -7405,7 +10529,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Critérios de Equivalência Ecológica e Biomas Baianos"
+                            "text": "Critérios de equivalência ecológica e biomas baianos"
                       }
                 ]
           },
@@ -7415,7 +10539,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O INEMA adota critérios fitofisionômicos rigorosos para autorizar a compensação florestal entre diferentes imóveis rurais no território baiano. Não é permitida a compensação de passivos gerados no bioma Mata Atlântica em áreas situadas no Cerrado ou na Caatinga. Dentre os parâmetros avaliados pelo corpo técnico do órgão ambiental, destacam-se:"
+                            "text": "O INEMA aplica critérios fitofisionômicos para autorizar a compensação florestal entre diferentes imóveis rurais no território baiano. Não é permitida a compensação de passivos gerados no bioma Mata Atlântica em áreas situadas no Cerrado ou na Caatinga, justamente porque a lei exige que a área compensatória pertença ao mesmo bioma. Entre os parâmetros avaliados pelo corpo técnico do órgão ambiental estão:"
                       }
                 ]
           },
@@ -7425,7 +10549,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Mesma Bacia Hidrográfica ou Região Hidrográfica prioritária: o órgão estadual prioriza imóveis compensatórios localizados na mesma bacia, visando manter o equilíbrio hídrico e os serviços ecossistêmicos locais."
+                            "text": "Mesma bacia hidrográfica ou região hidrográfica prioritária: o órgão estadual prioriza imóveis compensatórios localizados na mesma bacia, visando manter o equilíbrio hídrico e os serviços ecossistêmicos locais."
                       }
                 ]
           },
@@ -7435,7 +10559,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estágio Sucessional e Diversidade Florística: a vegetação da área compensatória deve apresentar estágio médio ou avançado de regeneração, atestado por laudo botânico e inventário florestal georreferenciado."
+                            "text": "Estágio sucessional e diversidade florística: a vegetação da área compensatória deve apresentar estágio médio ou avançado de regeneração, atestado por laudo botânico e inventário florestal georreferenciado."
                       }
                 ]
           },
@@ -7445,7 +10569,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Conectividade com Remanescentes e Fragmentos: áreas que formam corredores ecológicos contínuos com Parques Nacionais, Estaduais ou APAs recebem parecer favorável acelerado no SEIA."
+                            "text": "Conectividade com remanescentes e fragmentos: a posição da área em relação a corredores ecológicos, Parques Nacionais, Estaduais ou APAs é considerada na análise técnica do SEIA."
                       }
                 ]
           },
@@ -7455,7 +10579,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Compensação por Supressão Vegetal (ASV) vs. Compensação do SNUC"
+                            "text": "Compensação por supressão vegetal (ASV) e compensação do SNUC"
                       }
                 ]
           },
@@ -7472,7 +10596,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "É frequente a confusão jurídica entre as compensações exigidas em processos de "
+                            "text": "É frequente a confusão entre as compensações exigidas em processos de "
                       },
                       {
                             "_type": "span",
@@ -7493,7 +10617,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Compensação Florestal por ASV (Art. 17 da Lei da Mata Atlântica nº 11.428/2006): exigida quando há desmatamento autorizado para fins de utilidade pública ou interesse social. O empreendedor deve destinar área equivalente ou superior em estágio sucessional igual ou mais avançado, geralmente na proporção de 1:1 a 1:2 na mesma bacia hidrográfica."
+                            "text": "Compensação florestal por ASV na Mata Atlântica (art. 17 da Lei nº 11.428/2006): exigida quando há corte ou supressão autorizados de vegetação primária ou secundária em estágio médio ou avançado de regeneração. O empreendedor deve destinar área equivalente à extensão da área desmatada, com as mesmas características ecológicas, na mesma bacia hidrográfica."
                       }
                 ]
           },
@@ -7503,15 +10627,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Compensação Ambiental do SNUC (Art. 36 da Lei nº 9.985/2000): compulsória para empreendimentos de significativo impacto ambiental sujeitos a Estudo de Impacto Ambiental (EIA/RIMA). O montante financeiro (fixado entre 0,1% e 0,5% do valor do investimento) é destinado à implantação e manutenção de parques e reservas biológicas geridas pelo Estado ou ICMBio."
+                            "text": "Compensação ambiental do SNUC (art. 36 da Lei nº 9.985/2000): compulsória para empreendimentos de significativo impacto ambiental sujeitos a Estudo de Impacto Ambiental (EIA/RIMA). O montante financeiro (calculado pelo grau de impacto do empreendimento, até 0,5% dos investimentos necessários à implantação) é destinado à implantação e manutenção de parques e reservas biológicas geridas pelo Estado ou ICMBio. As duas obrigações podem incidir sobre o mesmo empreendimento: a da Mata Atlântica é cumprida com área, a do SNUC com recursos financeiros, e uma não substitui a outra."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "alert",
-                "title": "Risco Crítico no SEIA: Validação do CAR Pendente",
-                "text": "O INEMA não emite a Portaria final de ASV se a poligonal do CAR do imóvel gerador ou do imóvel compensatório estiver com sobreposição em terras indígenas, quilombolas ou áreas embargadas pelo IBAMA. A auditoria espacial prévia é indispensável."
+                "title": "Atenção no SEIA: validação do CAR pendente",
+                "text": "O INEMA não emite a Portaria final de ASV se a poligonal do CAR do imóvel gerador ou do imóvel compensatório estiver com sobreposição em terras indígenas, quilombolas ou áreas embargadas pelo IBAMA. Por isso, a conferência espacial do CAR deve ser feita antes do protocolo."
           },
           {
                 "_type": "block",
@@ -7519,7 +10643,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Passo a Passo Técnico para Aprovação de TCRA no INEMA"
+                            "text": "Passo a passo técnico para aprovação de TCRA no INEMA"
                       }
                 ]
           },
@@ -7540,7 +10664,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " exige rigor metodológico e acompanhamento contínuo em campo. Nossos engenheiros florestais e advogados ambientalistas executam as seguintes etapas:"
+                            "text": " exige método e acompanhamento em campo. Nossa equipe conduz as seguintes etapas:"
                       }
                 ]
           },
@@ -7550,7 +10674,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Levantamento Cadastral e Cartográfico Georreferenciado: delimitação precisa em sistema de coordenadas SIRGAS 2000, com envio dos arquivos shapefiles estruturados de acordo com o padrão exigido no módulo do SEIA."
+                            "text": "1. Levantamento cadastral e cartográfico georreferenciado: delimitação em sistema de coordenadas SIRGAS 2000, com envio dos arquivos shapefile estruturados de acordo com o padrão exigido no módulo do SEIA."
                       }
                 ]
           },
@@ -7560,7 +10684,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Diagnóstico Fitossociológico e de Solo: determinação da densidade de espécies nativas remanescentes, identificação do estrato florestal e diagnóstico de compactação ou erosão que impeçam a sucessão ecológica."
+                            "text": "2. Diagnóstico fitossociológico e de solo: determinação da densidade de espécies nativas remanescentes, identificação do estrato florestal e diagnóstico de compactação ou erosão que impeçam a sucessão ecológica."
                       }
                 ]
           },
@@ -7570,7 +10694,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Protocolo do Plano de Recuperação no SEIA: vinculação ao processo administrativo principal com cronograma detalhado de execução (cercamento, controle de formigas cortadeiras, combate a espécies invasoras e coroamento)."
+                            "text": "3. Protocolo do plano de recuperação no SEIA: vinculação ao processo administrativo principal com cronograma detalhado de execução (cercamento, controle de formigas cortadeiras, combate a espécies invasoras e coroamento)."
                       }
                 ]
           },
@@ -7580,7 +10704,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Assinatura do TCRA e Registro Cartorial: formalização perante os peritos do órgão e averbação na matrícula imobiliária no Cartório de Registro de Imóveis competente."
+                            "text": "4. Assinatura do TCRA e registro cartorial: formalização perante o órgão ambiental e averbação na matrícula imobiliária no Cartório de Registro de Imóveis competente."
                       }
                 ]
           },
@@ -7590,7 +10714,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "5. Relatórios Periódicos de Monitoramento: apresentação semestral ou anual com taxa de sobrevivência de mudas, incremento médio anual (IMA) e cobertura de copa para obtenção do termo de quitação final do INEMA."
+                            "text": "5. Relatórios periódicos de monitoramento: apresentação semestral ou anual com taxa de sobrevivência de mudas, incremento médio anual (IMA) e cobertura de copa para obtenção do termo de quitação final do INEMA."
                       }
                 ]
           },
@@ -7600,7 +10724,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Custos de Não Conformidade e Riscos Jurídicos na Bahia"
+                            "text": "Consequências da falta de regularização na Bahia"
                       }
                 ]
           },
@@ -7610,7 +10734,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ignorar a obrigação de regularização da Reserva Legal acarreta sanções imediatas que paralisam a rotina empresarial e patrimonial. As principais penalidades observadas na prática incluem:"
+                            "text": "Deixar de regularizar a Reserva Legal tem consequências administrativas, financeiras e judiciais. As mais comuns são:"
                       }
                 ]
           },
@@ -7620,7 +10744,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Impossibilidade de contratação de crédito agrícola e financiamento de infraestrutura junto a instituições financeiras públicas e privadas (Banco do Brasil, BNB, Caixa e BNDES), conforme exigência do Banco Central."
+                            "text": "Dificuldade de acesso a crédito agrícola e a financiamento de infraestrutura, já que as regras de crédito rural do Banco Central exigem a regularidade ambiental do imóvel."
                       }
                 ]
           },
@@ -7630,7 +10754,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Bloqueio na emissão de certidões negativas de débito ambiental (CND Ambiental) pelo INEMA e SEMA, inviabilizando licitações e contratos com a administração pública."
+                            "text": "Dificuldade para obter certidões de regularidade ambiental, frequentemente exigidas em licitações e contratos com a administração pública."
                       }
                 ]
           },
@@ -7660,7 +10784,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Vantagens Estratégicas da Regularização Antecipada"
+                            "text": "Regularização antecipada e planejamento do empreendimento"
                       }
                 ]
           },
@@ -7682,7 +10806,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Regularizar a Reserva Legal e antecipar o plano compensatório confere benefícios imediatos: destrava linhas de crédito verde e financiamentos no Banco do Nordeste (BNB) e BNDES, eleva os índices nas auditorias de governança ESG e elimina a vulnerabilidade a denúncias do Ministério Público Estadual (MP-BA). Saiba mais sobre nossas práticas no "
+                            "text": "Regularizar a Reserva Legal e definir o plano compensatório antes de pedir a ASV evita que o processo de supressão fique parado à espera do CAR, facilita o acesso a linhas de crédito no Banco do Nordeste (BNB) e no BNDES, melhora a avaliação em auditorias de governança ESG e reduz a exposição a questionamentos do Ministério Público Estadual (MP-BA). Saiba mais no "
                       },
                       {
                             "_type": "span",
@@ -7693,7 +10817,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e entenda como estruturar um plano de recuperação florestal no "
+                            "text": " e veja como estruturar um plano de recuperação florestal no "
                       },
                       {
                             "_type": "span",
@@ -7721,7 +10845,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Se o seu empreendimento precisa destravar uma ASV ou regularizar o passivo de Reserva Legal e CAR perante o INEMA, "
+                            "text": "Para regularizar a Reserva Legal e o CAR ou instruir uma ASV no INEMA, "
                       },
                       {
                             "_type": "span",
@@ -7732,22 +10856,138 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e solicite um diagnóstico fundiário e florestal completo."
+                            "text": " e solicite um diagnóstico fundiário e florestal do imóvel."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.985/2000, Sistema Nacional de Unidades de Conservação (SNUC)",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Compensação Ambiental no INEMA: Guia de Reserva Legal e TCRA",
-      metaDescription: "Aprenda como regularizar Reserva Legal e compensação ambiental no INEMA via CAR e TCRA na Bahia. Evite multas e valide sua ASV. Fale conosco!",
+      metaTitle: "Compensação ambiental no INEMA: guia de Reserva Legal e TCRA",
+      metaDescription: "Como regularizar a Reserva Legal e a compensação ambiental no INEMA por meio do CAR e do TCRA, e por que o CAR regular é condição para a ASV na Bahia.",
       keywords: ["compensação ambiental inema bahia","regularização reserva legal bahia","tcra inema bahia","car bahia seia","compensação florestal asv bahia","cotas de reserva ambiental bahia","consultoria ambiental bahia"],
     },
   },
   {
     _id: 'post-22',
-    title: "Gerenciamento de Áreas Contaminadas: Guia do GAC no INEMA",
+    title: "O gerenciamento de áreas contaminadas segue as etapas da Resolução CONAMA 420",
     slug: "gerenciamento-areas-contaminadas-gac-inema-bahia",
-    excerpt: "Guia do gerenciamento de áreas contaminadas no INEMA segundo a CONAMA 420. Da avaliação preliminar à remediação na Bahia. Consulte nossos peritos.",
+    excerpt: "Como funciona o gerenciamento de áreas contaminadas no INEMA segundo a CONAMA 420, da avaliação preliminar à remediação, e quem responde pelo passivo.",
     publishedAt: '2026-10-10T15:51:19.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -7781,7 +11021,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " (GAC) é um processo técnico e regulatório de extrema complexidade que visa proteger a saúde humana, os ecossistemas e a potabilidade dos recursos hídricos contra substâncias tóxicas acumuladas no subsolo. No cenário industrial, portuário, petroquímico e da construção civil na Bahia, a presença de passivos ambientais não identificados pode levar à paralisação compulsória de obras, cancelamento de licenças operacionais e imposição de responsabilização civil e criminal objetiva dos sócios e executivos."
+                            "text": " (GAC) é o processo técnico e regulatório que visa proteger a saúde humana, os ecossistemas e a qualidade dos recursos hídricos contra substâncias químicas acumuladas no solo e nas águas subterrâneas. Nos setores industrial, portuário, petroquímico e da construção civil na Bahia, um passivo ambiental não identificado pode levar à paralisação de obras, à suspensão de licenças e à responsabilização civil, administrativa e, conforme o caso, criminal da empresa e de seus gestores."
                       }
                 ]
           },
@@ -7798,26 +11038,26 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Regido nacionalmente pela Resolução CONAMA nº 420/2009 e fiscalizado no âmbito estadual pelo INEMA através do Sistema Estadual de Gerenciamento de Áreas Contaminadas, o procedimento requer estrito cumprimento de etapas investigatórias encadeadas. Antes de adquirir um terreno corporativo ou dar início à terraplenagem de um grande loteamento, realizar uma "
+                            "text": "Regido nacionalmente pela Resolução CONAMA nº 420/2009 e fiscalizado no âmbito estadual pelo INEMA, o procedimento segue etapas investigatórias encadeadas, em que cada fase depende do resultado da anterior. Antes de adquirir um terreno ou iniciar a terraplenagem de um loteamento, uma "
                       },
                       {
                             "_type": "span",
-                            "text": "due diligence ambiental aprofundada",
+                            "text": "investigação ambiental de aquisição",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " é a única garantia de previsibilidade financeira e jurídica para investidores e incorporadores."
+                            "text": " reduz a incerteza financeira e jurídica para investidores e incorporadores, porque identifica o passivo antes que a responsabilidade por ele seja transferida ao comprador."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "Definição Legal pela Resolução CONAMA nº 420/2009",
-                "text": "Área contaminada sob investigação (ACI) é aquela onde há suspeita fundada de contaminação por hidrocarbonetos, metais pesados ou compostos organoclorados acima dos Valores de Investigação (VI), gerando riscos inaceitáveis aos receptores humanos e ecológicos."
+                "title": "Definição legal pela Resolução CONAMA nº 420/2009",
+                "text": "Área Contaminada sob Investigação (AI) é aquela em que a investigação confirmatória comprovou a presença de substâncias, como hidrocarbonetos, metais ou compostos organoclorados, em concentrações acima dos Valores de Investigação (VI) no solo ou nas águas subterrâneas."
           },
           {
                 "_type": "block",
@@ -7825,7 +11065,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As Etapas Estruturais do Gerenciamento de Áreas Contaminadas (GAC)"
+                            "text": "Etapas do gerenciamento de áreas contaminadas (GAC)"
                       }
                 ]
           },
@@ -7835,7 +11075,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "De acordo com o manual de gerenciamento e as diretrizes do INEMA, o GAC é composto por cinco fases sucessivas e interdependentes:"
+                            "text": "De acordo com o manual de gerenciamento e as diretrizes do INEMA, o GAC é composto por cinco fases sucessivas:"
                       }
                 ]
           },
@@ -7845,7 +11085,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Avaliação Preliminar (Fase I)"
+                            "text": "1. Avaliação preliminar (Fase I)"
                       }
                 ]
           },
@@ -7855,7 +11095,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Consiste em um diagnóstico histórico e documental minucioso sem intervenção direta no solo. A equipe realiza o levantamento de plantas industriais antigas, imagens aéreas históricas, registros de licenças passadas e histórico de armazenamento de substâncias químicas perigosas. O produto final é o Modelo Conceitual Inicial (MCA 1), identificando as Áreas com Potencial de Contaminação (AP) e Fontes Potenciais de Contaminação (FPC)."
+                            "text": "Consiste em um diagnóstico histórico e documental, sem intervenção direta no solo. A equipe levanta plantas industriais antigas, imagens aéreas históricas, registros de licenças passadas e o histórico de armazenamento de substâncias químicas perigosas. O produto final é o Modelo Conceitual Inicial (MCA 1), que identifica as Áreas com Potencial de Contaminação (AP) e as Fontes Potenciais de Contaminação (FPC)."
                       }
                 ]
           },
@@ -7865,7 +11105,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Investigação Confirmatória (Fase II)"
+                            "text": "2. Investigação confirmatória (Fase II)"
                       }
                 ]
           },
@@ -7875,7 +11115,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quando a Fase I aponta suspeitas reais, procede-se à execução da "
+                            "text": "Quando a Fase I aponta indícios de contaminação, executa-se a "
                       },
                       {
                             "_type": "span",
@@ -7886,7 +11126,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Nesta etapa, geólogos e engenheiros ambientais executam sondagens mecânicas diretas, instalação de poços de monitoramento (piezômetros) e coleta de amostras de solo superficial, subsolo e águas subterrâneas. As análises laboratoriais em laboratórios certificados ISO 17025 comparam as concentrações com os Valores Orientadores de Qualidade do Solo e da Água Subterrânea (VRQ, VP e VI)."
+                            "text": ". Nesta etapa, geólogos e engenheiros ambientais executam sondagens mecânicas diretas, instalam poços de monitoramento (piezômetros) e coletam amostras de solo superficial, subsolo e águas subterrâneas. As análises, feitas em laboratórios acreditados pela ABNT NBR ISO/IEC 17025, comparam as concentrações com os Valores Orientadores de Qualidade do Solo e da Água Subterrânea (VRQ, VP e VI)."
                       }
                 ]
           },
@@ -7896,7 +11136,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Investigação Detalhada e Avaliação de Risco à Saúde Humana (Fase III)"
+                            "text": "3. Investigação detalhada e avaliação de risco à saúde humana (Fase III)"
                       }
                 ]
           },
@@ -7906,7 +11146,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Confirmada a presença de contaminantes acima do limite permitido, a área é delimitada tridimensionalmente: volume de pluma, espessura da fase livre (se houver hidrocarbonetos de petróleo) e direções de fluxo hidrodinâmico subterrâneo. Em paralelo, é elaborada a Análise de Risco à Saúde Humana (ARSH) baseada na metodologia da USEPA e normas da CETESB/INEMA, calculando as vias de exposição (ingestão, contato dérmico e inalação de vapores)."
+                            "text": "Confirmada a presença de contaminantes acima do limite permitido, a área é delimitada em três dimensões: volume da pluma, espessura da fase livre (se houver hidrocarbonetos de petróleo) e direções de fluxo da água subterrânea. Em paralelo, é elaborada a Análise de Risco à Saúde Humana (ARSH), baseada na metodologia da USEPA e nas referências técnicas da CETESB, que calcula as vias de exposição (ingestão, contato dérmico e inalação de vapores)."
                       }
                 ]
           },
@@ -7916,7 +11156,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Plano de Intervenção e Tecnologias de Remediação (Fase IV)"
+                            "text": "4. Plano de intervenção e tecnologias de remediação (Fase IV)"
                       }
                 ]
           },
@@ -7926,7 +11166,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Se o risco for intolerável para os receptores atuais ou futuros, submete-se ao INEMA o Plano de Intervenção. As tecnologias selecionadas dependem da geologia local, condutividade hidráulica e da natureza do contaminante:"
+                            "text": "Se o risco for intolerável para os receptores atuais ou futuros, submete-se ao INEMA o Plano de Intervenção. As tecnologias selecionadas dependem da geologia local, da condutividade hidráulica e da natureza do contaminante:"
                       }
                 ]
           },
@@ -7936,7 +11176,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Extração Multifásica de Alto Vácuo: aplicação de sucção profunda para remoção simultânea de vapores voláteis e líquidos em aquíferos freáticos rasos, comumente adotada em postos de combustíveis e terminais de distribuição."
+                            "text": "Extração multifásica de alto vácuo: aplicação de sucção profunda para remoção simultânea de vapores voláteis e líquidos em aquíferos freáticos rasos, comumente adotada em postos de combustíveis e terminais de distribuição."
                       }
                 ]
           },
@@ -7956,7 +11196,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Oxidação Química em Subsuperfície: aplicação direta de oxidantes minerais, como permanganato de potássio ou persulfato ativado, para rápida destruição de compostos recalcitrantes em plumas concentradas."
+                            "text": "Oxidação química em subsuperfície: aplicação direta de oxidantes, como permanganato de potássio ou persulfato ativado, para destruição de compostos recalcitrantes em plumas concentradas."
                       }
                 ]
           },
@@ -7966,7 +11206,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Atenuação Natural Monitorada: acompanhamento hidrogeoquímico sistemático da diluição, dispersão, adsorção e degradação biológica intrínseca quando a estabilização da pluma é comprovada cientificamente."
+                            "text": "Atenuação natural monitorada: acompanhamento hidrogeoquímico sistemático da diluição, dispersão, adsorção e degradação biológica intrínseca quando a estabilização da pluma é comprovada por dados de monitoramento."
                       }
                 ]
           },
@@ -7976,7 +11216,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "5. Monitoramento de Encerramento e Termo de Reabilitação (Fase V)"
+                            "text": "5. Monitoramento de encerramento e reabilitação (Fase V)"
                       }
                 ]
           },
@@ -7986,15 +11226,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Atingidas as Metas de Remediação e constatada a estabilidade do aquífero por quatro campanhas trimestrais consecutivas, o INEMA emite o Termo de Reabilitação para o Uso Declarado, desclassificando o imóvel do cadastro de áreas contaminadas e liberando-o plenamente para construções residenciais, comerciais ou industriais."
+                            "text": "Atingidas as Metas de Remediação e constatada a estabilidade do aquífero por quatro campanhas trimestrais consecutivas, a área pode ser declarada reabilitada para o uso declarado. Isso significa que o imóvel fica liberado para o uso considerado na avaliação de risco (residencial, comercial ou industrial, conforme o caso); uma mudança posterior de uso exige nova avaliação."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "alert",
-                "title": "Fiscalização Integrada e Armazenamento de Resíduos",
-                "text": "Canteiros de obras e pátios industriais que manuseiam combustíveis e óleos lubrificantes devem controlar rigorosamente a emissão de MTR e bacias de contenção. Consulte nosso artigo sobre MTR online e gestão de resíduos Classe I perigosos para evitar geração de novos passivos ambientais."
+                "title": "Fiscalização integrada e armazenamento de resíduos",
+                "text": "Canteiros de obras e pátios industriais que manuseiam combustíveis e óleos lubrificantes devem controlar a emissão de MTR e manter bacias de contenção. Consulte nosso artigo sobre MTR online e gestão de resíduos Classe I perigosos para evitar a geração de novos passivos ambientais."
           },
           {
                 "_type": "block",
@@ -8002,7 +11242,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Protocolos Técnicos de Amostragem em Campo"
+                            "text": "Protocolos técnicos de amostragem em campo"
                       }
                 ]
           },
@@ -8012,7 +11252,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A confiabilidade dos laudos periciais submetidos ao INEMA repousa no rigor metodológico de campo. Nossos especialistas empregam métodos internacionalmente padronizados:"
+                            "text": "A confiabilidade dos laudos submetidos ao INEMA depende do método empregado em campo. Nossos especialistas utilizam procedimentos padronizados internacionalmente:"
                       }
                 ]
           },
@@ -8022,7 +11262,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Método de Baixa Vazão: técnica de purga controlada que preserva a integridade de compostos voláteis e evita turbidez excessiva na água subterrânea, com medição em células de fluxo herméticas e sensores multiparâmetros."
+                            "text": "Método de baixa vazão: técnica de purga controlada que preserva a integridade de compostos voláteis e evita turbidez excessiva na água subterrânea, com medição em células de fluxo herméticas e sensores multiparâmetros."
                       }
                 ]
           },
@@ -8032,7 +11272,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Preservação Térmica e Cadeia de Custódia Rastreável: transporte imediato das amostras em caixas térmicas com temperatura rigorosamente entre 2ºC e 6ºC e selos invioláveis para garantir validade jurídica das análises em disputas judiciais."
+                            "text": "Preservação térmica e cadeia de custódia: transporte das amostras em caixas térmicas com temperatura entre 2ºC e 6ºC e selos invioláveis, o que sustenta a validade das análises inclusive em disputas judiciais."
                       }
                 ]
           },
@@ -8042,7 +11282,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Amostragem de Vapores do Solo: instalação de sondas sob lajes e pisos industriais para verificar a intrusão de gases nocivos nos ambientes de trabalho e edificações fechadas."
+                            "text": "Amostragem de vapores do solo: instalação de sondas sob lajes e pisos industriais para verificar a intrusão de gases nocivos nos ambientes de trabalho e edificações fechadas."
                       }
                 ]
           },
@@ -8052,7 +11292,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Responsabilidade Civil Objetiva e Solidária na Legislação Brasileira"
+                            "text": "Responsabilidade civil objetiva e solidária na legislação brasileira"
                       }
                 ]
           },
@@ -8062,7 +11302,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O regime jurídico brasileiro de reparação por passivos ambientais em solo e águas subterrâneas é fundamentado no Art. 14, § 1º da Lei nº 6.938/1981 (Política Nacional do Meio Ambiente). Trata-se da teoria do risco integral, onde a obrigação de reparar independe de culpa ou dolo. O adquirente de um imóvel contaminado na Bahia responde civilmente pelos custos integrais de remediação, mesmo que a contaminação tenha sido gerada por ocupantes anteriores há décadas (obrigação propter rem). Além disso, o Supremo Tribunal Federal (STF) fixou tese vinculante no Tema 999 declarando a imprescritibilidade das ações de reparação civil por danos ambientais."
+                            "text": "O regime jurídico brasileiro de reparação por passivos ambientais em solo e águas subterrâneas é fundamentado no Art. 14, § 1º da Lei nº 6.938/1981 (Política Nacional do Meio Ambiente). Aplica-se a teoria do risco integral, em que a obrigação de reparar independe de culpa ou dolo. O adquirente de um imóvel contaminado na Bahia responde civilmente pelos custos de remediação, mesmo que a contaminação tenha sido gerada por ocupantes anteriores há décadas (obrigação propter rem). Além disso, o Supremo Tribunal Federal (STF) fixou tese no Tema 999 declarando a imprescritibilidade das ações de reparação civil por danos ambientais."
                       }
                 ]
           },
@@ -8073,17 +11313,17 @@ export const INITIAL_POSTS: PostDetail[] = [
                       {
                             "_key": "link_0",
                             "_type": "link",
-                            "href": "/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao"
+                            "href": "/blog/due-diligence-ambiental-compra-terrenos-loteamentos"
                       }
                 ],
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por essa razão, investidores institucionais e incorporadoras não podem dispensar uma investigação confirmatória antes da assinatura de escrituras definitivas de compra e venda. Descubra os riscos associados em nosso "
+                            "text": "Por essa razão, investidores e incorporadoras devem realizar uma investigação confirmatória antes da assinatura das escrituras de compra e venda. Veja os riscos associados no "
                       },
                       {
                             "_type": "span",
-                            "text": "artigo sobre auditoria ambiental compulsória do CEPRAM",
+                            "text": "artigo sobre investigação ambiental na compra de terrenos",
                             "marks": [
                                   "link_0"
                             ]
@@ -8100,7 +11340,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Importância do GAC na Desativação e Renovação de Licença de Operação"
+                            "text": "O GAC na desativação e na renovação da Licença de Operação"
                       }
                 ]
           },
@@ -8128,7 +11368,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " na Bahia são intimadas pelo INEMA a apresentar o Plano de Desativação e Desmobilização de Instalações. Ocupações pretéritas não documentadas geram responsabilidades solidárias indesejadas, desvalorizando ativos societários em processos de fusão e aquisição (M&A)."
+                            "text": " na Bahia podem ser solicitadas pelo INEMA a apresentar um plano de desativação e desmobilização das instalações. Ocupações anteriores não documentadas geram responsabilidades solidárias e reduzem o valor dos ativos em processos de fusão e aquisição de empresas."
                       }
                 ]
           },
@@ -8145,33 +11385,101 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A equipe multidisciplinar da Anjos Brandão realiza desde a caracterização hidrogeológica e geofísica até o projeto executivo de remediação ambiental com interlocução direta perante o órgão ambiental. "
+                            "text": "A equipe multidisciplinar da Anjos Brandão realiza desde a caracterização hidrogeológica e geofísica até o projeto executivo de remediação, com interlocução junto ao órgão ambiental. "
                       },
                       {
                             "_type": "span",
-                            "text": "Converse agora com nossos especialistas em gerenciamento de áreas contaminadas",
+                            "text": "Fale com nossos especialistas em gerenciamento de áreas contaminadas",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e proteja seu empreendimento com rigor científico."
+                            "text": " para avaliar a situação do seu imóvel."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 420/2009, qualidade do solo e áreas contaminadas",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Gerenciamento de Áreas Contaminadas: Guia do GAC no INEMA",
-      metaDescription: "Guia do gerenciamento de áreas contaminadas no INEMA segundo a CONAMA 420. Da avaliação preliminar à remediação na Bahia. Consulte nossos peritos.",
+      metaTitle: "Gerenciamento de áreas contaminadas: guia do GAC no INEMA",
+      metaDescription: "Como funciona o gerenciamento de áreas contaminadas no INEMA segundo a CONAMA 420, da avaliação preliminar à remediação, e quem responde pelo passivo.",
       keywords: ["gerenciamento áreas contaminadas bahia inema","investigação confirmatória conama 420","avaliação preliminar passivo ambiental bahia","remediação de solo e água subterrânea inema","poços de monitoramento piezômetros bahia","due diligence ambiental industrial bahia","consultoria ambiental anjos brandão"],
     },
   },
   {
     _id: 'post-23',
-    title: "Licenciamento de Dragagem e Obras Portuárias na Bahia: Ritos",
+    title: "Dragagem na Bahia depende de licença do INEMA, parecer da Marinha e cessão da SPU",
     slug: "licenciamento-dragagem-obras-portuarias-inema-bahia",
-    excerpt: "Entenda os ritos do licenciamento de dragagem e obras portuárias no INEMA e Marinha. Gestão de sedimentos e conformidade na Bahia. Fale conosco!",
+    excerpt: "Como funciona o licenciamento de dragagem e obras portuárias no INEMA e na Marinha, com gestão de sedimentos segundo a CONAMA 454 na Bahia.",
     publishedAt: '2026-10-10T15:50:19.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -8205,7 +11513,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " representa uma das áreas mais complexas e multidisciplinares do direito ambiental e da engenharia costeira no Brasil. Com mais de 1.100 km de litoral e abrigando a Baía de Todos os Santos, a maior baía tropical do mundo, o estado da Bahia concentra terminais portuários privados (TUPs), estaleiros, portos públicos e marinas turísticas que demandam dragagens regulares de aprofundamento e manutenção para garantir calado operacional e segurança na navegação internacional."
+                            "text": " envolve direito ambiental, engenharia costeira e biologia marinha ao mesmo tempo. Com mais de 1.100 km de litoral e abrigando a Baía de Todos os Santos, o estado da Bahia concentra terminais de uso privado (TUPs), estaleiros, portos públicos e marinas turísticas que dependem de dragagens regulares de aprofundamento e manutenção para manter o calado operacional e a segurança da navegação."
                       }
                 ]
           },
@@ -8222,7 +11530,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Todavia, a intervenção na lâmina d’água costeira e a remoção de sedimentos de fundo marinho geram impactos significativos sobre ecossistemas ultrassensíveis, como manguezais, recifes de coral e bancos de fanerógamas marinhas. Para mitigar esses efeitos e assegurar que as atividades transcorram sem embargos, as empresas devem navegar por um rito coordenado entre o INEMA, a Capitania dos Portos (Marinha do Brasil), a Secretaria do Patrimônio da União (SPU) e, em casos federais, o IBAMA. Conheça as estratégias de campo da nossa equipe no "
+                            "text": "A intervenção na lâmina d’água costeira e a remoção de sedimentos de fundo afetam ecossistemas sensíveis, como manguezais, recifes de coral e bancos de fanerógamas marinhas. Para mitigar esses efeitos, o empreendedor percorre um rito coordenado entre o INEMA, a Capitania dos Portos (Marinha do Brasil), a Secretaria do Patrimônio da União (SPU) e, em casos de competência federal, o IBAMA. As etapas gerais do processo estão no "
                       },
                       {
                             "_type": "span",
@@ -8240,7 +11548,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "Marco Regulatório da Dragagem: CONAMA nº 454/2012",
+                "title": "Marco regulatório da dragagem: CONAMA nº 454/2012",
                 "text": "A Resolução CONAMA nº 454/2012 estabelece as diretrizes gerais e os procedimentos referenciais para o gerenciamento do material a ser dragado em águas sob jurisdição nacional, estipulando a caracterização física, química e ecotoxicológica dos sedimentos antes de qualquer destinação."
           },
           {
@@ -8249,7 +11557,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Classificação e Gestão dos Sedimentos Dragados na Bahia"
+                            "text": "Classificação e gestão dos sedimentos dragados na Bahia"
                       }
                 ]
           },
@@ -8259,7 +11567,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O coração técnico do processo de "
+                            "text": "A base técnica do processo de "
                       },
                       {
                             "_type": "span",
@@ -8270,7 +11578,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é o Plano de Amostragem de Sedimentos, que divide o material em dois níveis:"
+                            "text": " é o Plano de Amostragem de Sedimentos, cujos resultados são comparados com dois níveis de referência:"
                       }
                 ]
           },
@@ -8280,7 +11588,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Nível 1 (Abaixo do Limite de Alerta): sedimentos limpos com baixos teores de poluentes, compatíveis com dispersão controlada em polígonos marinhos de bota-fora devidamente licenciados ou reaproveitamento benéfico (engordamento de praias e aterros hidráulicos)."
+                            "text": "Nível 1 (abaixo do limite de alerta): sedimentos com baixos teores de poluentes, compatíveis com disposição controlada em polígonos marinhos de bota-fora licenciados ou com uso benéfico (engordamento de praias e aterros hidráulicos)."
                       }
                 ]
           },
@@ -8290,7 +11598,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Nível 2 (Acima do Limite de Investigação): sedimentos contaminados por hidrocarbonetos policíclicos aromáticos (HPAs), bifenilas policloradas (PCBs) ou metais pesados provenientes de efluentes industriais históricos. Exigem confinamento subaquático em cavas seladas e isoladas com geomembrana ou destinação terrestre controlada com MTR."
+                            "text": "Nível 2 (acima do limite de investigação): sedimentos contaminados por hidrocarbonetos policíclicos aromáticos (HPAs), bifenilas policloradas (PCBs) ou metais pesados provenientes de efluentes industriais históricos. Podem exigir confinamento subaquático em cavas isoladas com geomembrana ou destinação terrestre controlada com MTR."
                       }
                 ]
           },
@@ -8300,7 +11608,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Coletar testemunhos indeformados de fundo marinho com amostradores de testemunho contínuo por vibração ou pistão em alto mar exige equipe especializada e embarcações homologadas pela Marinha, prevenindo invalidação amostral perante o corpo técnico do INEMA."
+                            "text": "A coleta de testemunhos indeformados de fundo, com amostradores de testemunho contínuo por vibração ou pistão, exige equipe especializada e embarcações regularizadas junto à Marinha. Falhas na coleta ou na preservação das amostras podem levar o corpo técnico do INEMA a invalidar a campanha e pedir nova amostragem, o que atrasa todo o cronograma da dragagem."
                       }
                 ]
           },
@@ -8310,7 +11618,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Competências Jurisdicionais: INEMA, SPU e Marinha do Brasil"
+                            "text": "Competências jurisdicionais: INEMA, SPU e Marinha do Brasil"
                       }
                 ]
           },
@@ -8320,7 +11628,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Um dos pontos críticos que frequentemente geram atrasos em projetos portuários na Bahia é o desalinhamento de competências institucionais. Cada entidade possui atribuições específicas e inegociáveis:"
+                            "text": "Atrasos em projetos portuários na Bahia muitas vezes decorrem do desalinhamento entre as instituições envolvidas. Cada entidade tem atribuições próprias:"
                       }
                 ]
           },
@@ -8330,7 +11638,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "INEMA (Órgão Ambiental Estadual): responsável pela emissão das licenças ambientais (LP, LI e LO), aprovação do EIA/RIMA ou PCA, outorga de lançamento e autorização para supressão em áreas de manguezal ou restinga de domínio estadual."
+                            "text": "INEMA (órgão ambiental estadual): responsável pela emissão das licenças ambientais (LP, LI e LO), aprovação do EIA/RIMA ou PCA, outorga de lançamento e autorização para supressão em áreas de manguezal ou restinga de domínio estadual."
                       }
                 ]
           },
@@ -8340,7 +11648,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Capitania dos Portos / Marinha do Brasil: emite o Parecer de Ajuda à Navegação e Segurança Náutica, fiscalizando a conformidade com as Normas da Autoridade Marítima (NORMAM 11) e autorizando a movimentação física de dragas e batelões."
+                            "text": "Capitania dos Portos / Marinha do Brasil: emite parecer sobre a segurança da navegação, fiscaliza a conformidade com as Normas da Autoridade Marítima (NORMAM 11) e autoriza a movimentação de dragas e batelões."
                       }
                 ]
           },
@@ -8350,7 +11658,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Secretaria do Patrimônio da União (SPU): competente para a outorga de cessão de uso das águas públicas e terrenos de marinha, fixando a cobrança das taxas de ocupação patrimonial."
+                            "text": "Secretaria do Patrimônio da União (SPU): competente para a cessão de uso das águas públicas e terrenos de marinha, fixando a cobrança das taxas de ocupação patrimonial. Como esses atos são independentes, a licença ambiental não substitui o parecer da Marinha, e nenhum dos dois dispensa a cessão da SPU quando a obra ocupa águas públicas ou terrenos de marinha."
                       }
                 ]
           },
@@ -8360,7 +11668,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modelagem Hidrodinâmica e Dispersão de Sedimentos"
+                            "text": "Modelagem hidrodinâmica e dispersão de sedimentos"
                       }
                 ]
           },
@@ -8370,7 +11678,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para obter a aprovação da área de bota-fora marinho no INEMA, o empreendedor deve apresentar estudos de modelagem computacional hidrodinâmica e de transporte de sedimentos (utilizando plataformas consagradas como Delft3D, SisBaHiA ou MIKE 21). Esses modelos simulam as correntes de maré, a energia de ondas e o comportamento da pluma de turbidez gerada durante o descarte do material dragado. A simulação comprova que a fração fina de sedimentos não atingirá recifes de coral protegidos em Áreas de Proteção Ambiental (APAs) ou bancos de mariscos vitais para a economia pesqueira local."
+                            "text": "Para obter a aprovação da área de bota-fora marinho no INEMA, o empreendedor apresenta estudos de modelagem computacional hidrodinâmica e de transporte de sedimentos (com plataformas como Delft3D, SisBaHiA ou MIKE 21). Esses modelos simulam as correntes de maré, a energia de ondas e o comportamento da pluma de turbidez gerada durante o descarte do material dragado. A simulação deve demonstrar que a fração fina de sedimentos não atingirá recifes de coral protegidos em Áreas de Proteção Ambiental (APAs) nem bancos de mariscos importantes para a pesca local."
                       }
                 ]
           },
@@ -8380,7 +11688,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Programas Ambientais Mandatórios na Operação Portuária"
+                            "text": "Programas ambientais exigidos na operação portuária"
                       }
                 ]
           },
@@ -8390,7 +11698,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A emissão da Licença de Instalação (LI) e Licença de Operação (LO) para obras portuárias e dragagens no litoral baiano é condicionada à implementação rigorosa de Programas de Controle Ambiental (PCA) no meio biótico e físico:"
+                            "text": "A emissão da Licença de Instalação (LI) e da Licença de Operação (LO) para obras portuárias e dragagens no litoral baiano é condicionada à execução de Programas de Controle Ambiental (PCA) nos meios biótico e físico:"
                       }
                 ]
           },
@@ -8400,7 +11708,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Monitoramento da Pluma de Sedimento e Turbidez: medições em tempo real de turbidez, oxigênio dissolvido e sólidos suspensos na água, com instalação obrigatória de cortinas flutuantes de turbidez em torno de colônias de corais e berçários estuarinos."
+                            "text": "Monitoramento da pluma de sedimento e turbidez: medições em tempo real de turbidez, oxigênio dissolvido e sólidos suspensos na água, com instalação de cortinas flutuantes de turbidez em torno de colônias de corais e berçários estuarinos quando previsto na licença."
                       }
                 ]
           },
@@ -8410,7 +11718,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Monitoramento de Cetáceos e Tartarugas Marinhas: afugentamento passivo e observadores de bordo (MMOs) capacitados para paralisar as bombas de sucção da draga na aproximação de baleias-jubarte (Megaptera novaeangliae), golfinhos e quelônios em período reprodutivo."
+                            "text": "Monitoramento de cetáceos e tartarugas marinhas: afugentamento passivo e observadores de bordo capacitados para paralisar as bombas de sucção da draga na aproximação de baleias-jubarte (Megaptera novaeangliae), golfinhos e quelônios em período reprodutivo."
                       }
                 ]
           },
@@ -8420,7 +11728,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Controle de Espécies Exóticas Invasoras (Coral-Sol): vistorias subaquáticas minuciosas por mergulhadores científicos nos cascos de dragas e batelões para evitar a dispersão de Tubastraea spp. nos costões rochosos da Baía de Todos os Santos."
+                            "text": "Controle de espécies exóticas invasoras (coral-sol): vistorias subaquáticas por mergulhadores científicos nos cascos de dragas e batelões para evitar a dispersão de Tubastraea spp. nos costões rochosos da Baía de Todos os Santos."
                       }
                 ]
           },
@@ -8430,14 +11738,14 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Gestão de Efluentes Sanitários e Oleosos de Embarcações: cumprimento compulsório da Convenção MARPOL 73/78, impedindo qualquer descarte de água de porão sem separador de água e óleo homologado."
+                            "text": "Gestão de efluentes sanitários e oleosos de embarcações: cumprimento da Convenção MARPOL 73/78, que impede o descarte de água de porão sem separador de água e óleo homologado."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "alert",
-                "title": "Intervenção em Áreas de Preservação Permanente (APP) Costeiras",
+                "title": "Intervenção em Áreas de Preservação Permanente (APP) costeiras",
                 "text": "A implantação de píeres, dolfins de atracação e esteiras transportadoras frequentemente incide sobre faixas marginais de manguezal ou restinga, enquadradas como APP de preservação estrita pela Lei nº 12.651/2012. A supressão só é autorizada mediante comprovação de utilidade pública e ausência de alternativa locacional."
           },
           {
@@ -8446,7 +11754,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Mitigação de Impactos e Conectividade Ecológica Marinha"
+                            "text": "Mitigação de impactos e conectividade ecológica marinha"
                       }
                 ]
           },
@@ -8456,7 +11764,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A sinergia entre a engenharia portuária e a biologia marinha é indispensável para evitar que comunidades pesqueiras tradicionais e o turismo sofram prejuízos com a dispersão de sedimentos. Técnicas inovadoras como a dragagem por injeção de água (WID) ou o uso de dragas de sucção e arrasto com cabeçotes de baixa turbidez diminuem em até 70% a dispersão de partículas na coluna d’água."
+                            "text": "A integração entre engenharia portuária e biologia marinha é necessária para evitar que comunidades pesqueiras tradicionais e o turismo sejam prejudicados pela dispersão de sedimentos. Técnicas como a dragagem por injeção de água (WID) ou o uso de dragas de sucção e arrasto com cabeçotes de baixa turbidez reduzem a dispersão de partículas na coluna d’água. A escolha entre elas depende da granulometria do material, da profundidade e da proximidade de áreas sensíveis."
                       }
                 ]
           },
@@ -8466,7 +11774,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Outro aspecto indispensável é o Programa de Compensação da Atividade Pesqueira e Comunicação Social. Durante as campanhas de dragagem, o INEMA exige a interlocução direta e transparente com as Colônias de Pescadores e Marisqueiras (como a Z-1 de Salvador e colônias de Itaparica e Madre de Deus). A demarcação das rotas de descarte e os alertas náuticos emitidos pela Capitania dos Portos evitam danos a redes artesanais e resguardam os pontos de pesca de subsistência."
+                            "text": "Outro componente é o Programa de Compensação da Atividade Pesqueira e Comunicação Social. Durante as campanhas de dragagem, as condicionantes costumam exigir interlocução direta com as Colônias de Pescadores e Marisqueiras (como a Z-1 de Salvador e colônias de Itaparica e Madre de Deus). A demarcação das rotas de descarte e os avisos náuticos emitidos pela Capitania dos Portos evitam danos a redes artesanais e protegem os pontos de pesca de subsistência."
                       }
                 ]
           },
@@ -8488,7 +11796,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Adicionalmente, medidas compensatórias que incluem o reflorestamento de áreas de manguezal e o apoio a projetos de conservação de fauna complementam o portfólio de sustentabilidade e governança das operadoras portuárias na Bahia. Conheça nossos trabalhos no setor de "
+                            "text": "Medidas compensatórias como o reflorestamento de manguezais e o apoio a projetos de conservação de fauna também integram os programas de sustentabilidade e governança das operadoras portuárias na Bahia. Veja nossos trabalhos de "
                       },
                       {
                             "_type": "span",
@@ -8527,33 +11835,101 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Planejando dragagens ou ampliações de terminais na costa baiana? "
+                            "text": "Para planejar dragagens ou ampliações de terminais na costa baiana, "
                       },
                       {
                             "_type": "span",
-                            "text": "Consulte os engenheiros e oceanógrafos da Anjos Brandão",
+                            "text": "consulte a equipe técnica da Anjos Brandão",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e garanta segurança jurídica e operacional para seu projeto portuário."
+                            "text": " e avalie as licenças e estudos necessários ao seu projeto."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=667"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 454/2012, material a ser dragado",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Licenciamento de Dragagem e Obras Portuárias na Bahia: Ritos",
-      metaDescription: "Entenda os ritos do licenciamento de dragagem e obras portuárias no INEMA e Marinha. Gestão de sedimentos e conformidade na Bahia. Fale conosco!",
+      metaTitle: "Licenciamento de dragagem e obras portuárias na Bahia: ritos",
+      metaDescription: "Como funciona o licenciamento de dragagem e obras portuárias no INEMA e na Marinha, com gestão de sedimentos segundo a CONAMA 454 na Bahia.",
       keywords: ["licenciamento dragagem obras portuárias inema","dragagem bahia conama 454","licenciamento portuário baía de todos os santos","plano de amostragem de sedimentos inema","cortinas de turbidez dragagem","consultoria ambiental portuária salvador","anjos brandão soluções ambientais"],
     },
   },
   {
     _id: 'post-24',
-    title: "Plano de Emergência Individual (PEI): Ritos e Exigências",
+    title: "O PEI da CONAMA 398 é exigido de instalações com risco de derramamento de óleo",
     slug: "plano-emergencia-individual-pei-pae-bahia-inema",
-    excerpt: "Elabore o Plano de Emergência Individual (PEI) e PAE no INEMA e CBMBA na Bahia para transporte e depósitos químicos. Evite autuações. Fale conosco!",
+    excerpt: "Quando o PEI da CONAMA 398 é exigido, como ele se relaciona com o PAE e o que o INEMA e o Corpo de Bombeiros verificam em planos e simulados na Bahia.",
     publishedAt: '2026-10-10T15:49:19.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -8576,7 +11952,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A elaboração de um "
+                            "text": "O "
                       },
                       {
                             "_type": "span",
@@ -8587,7 +11963,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " robusto e de um Plano de Ação de Emergência (PAE) é uma exigência legal inegociável para indústrias, mineradoras, canteiros de grandes obras e transportadores de cargas perigosas que operam na Bahia. Incidentes envolvendo tombamento de carretas com combustíveis, vazamento de óleos em bacias de drenagem ou incêndios em depósitos de produtos químicos podem causar desastres ecológicos de proporções irreparáveis, contaminando aquíferos freáticos e cursos d’água sob jurisdição do INEMA."
+                            "text": " e o Plano de Ação de Emergência (PAE) são instrumentos diferentes. O PEI, regulado pela Resolução CONAMA nº 398/2008, é exigido de instalações portuárias, plataformas, dutos, refinarias e instalações similares com risco de derramamento de óleo. Indústrias, mineradoras, canteiros de obras e transportadores de cargas perigosas que não se enquadram nessa lista trabalham, em geral, com o PAE e com os planos exigidos nas condicionantes do licenciamento e pelo Corpo de Bombeiros. Em todos os casos, incidentes como tombamento de carretas com combustíveis, vazamento de óleo em redes de drenagem ou incêndio em depósitos de produtos químicos podem contaminar aquíferos e cursos d’água sob jurisdição do INEMA."
                       }
                 ]
           },
@@ -8604,7 +11980,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Empreendimentos que não possuem planos de emergência homologados ou que deixam de realizar simulados periódicos estão sujeitos a multas gravíssimas estabelecidas pelo Decreto Federal nº 6.514/2008 e Lei de Crimes Ambientais (Lei nº 9.605/1998), além do cancelamento imediato de sua "
+                            "text": "Empreendimentos que não possuem os planos de emergência aplicáveis ou que deixam de realizar os simulados previstos estão sujeitos às sanções do Decreto Federal nº 6.514/2008 e da Lei de Crimes Ambientais (Lei nº 9.605/1998), além da suspensão ou do cancelamento da sua "
                       },
                       {
                             "_type": "span",
@@ -8615,15 +11991,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " pelo órgão ambiental baiano. Nossa equipe na Anjos Brandão estrutura programas completos de contingência para proteger ativos e vidas humanas."
+                            "text": " pelo órgão ambiental baiano. A Anjos Brandão elabora os planos de contingência adequados a cada tipo de instalação."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "Marco Regulatório: Resolução CONAMA nº 398/2008 e Normas ABNT",
-                "text": "A Resolução CONAMA nº 398/2008 dispõe sobre o conteúdo mínimo do Plano de Emergência Individual (PEI) para incidentes de poluição por óleo em águas sob jurisdição nacional, servindo de baliza técnica para as exigências complementares do INEMA e do Corpo de Bombeiros Militar da Bahia (CBMBA)."
+                "title": "Marco regulatório: Resolução CONAMA nº 398/2008 e normas ABNT",
+                "text": "A Resolução CONAMA nº 398/2008 dispõe sobre o conteúdo mínimo do Plano de Emergência Individual (PEI) para incidentes de poluição por óleo em águas sob jurisdição nacional, originados em instalações portuárias, plataformas, dutos, refinarias e instalações similares. Para as demais atividades, os planos de emergência seguem as condicionantes do INEMA e as normas do Corpo de Bombeiros Militar da Bahia (CBMBA)."
           },
           {
                 "_type": "block",
@@ -8631,7 +12007,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Diferença entre PEI, PAE e PGR: Conexão Técnica"
+                            "text": "Diferença entre PEI, PAE e PGR"
                       }
                 ]
           },
@@ -8641,7 +12017,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A gestão integrada de riscos em canteiros e parques industriais requer a compreensão das funções de cada instrumento regulatório:"
+                            "text": "A gestão integrada de riscos em canteiros e parques industriais requer a compreensão da função de cada instrumento:"
                       }
                 ]
           },
@@ -8651,7 +12027,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Gerenciamento de Riscos (PGR / APR): identifica os perigos, mapeia cenários acidentais e calcula a vulnerabilidade das instalações e comunidades circunvizinhas antes do início das operações através de matrizes consagradas de análise preliminar de perigos e operabilidade."
+                            "text": "Plano de gerenciamento de riscos (PGR / APR): identifica os perigos, mapeia cenários acidentais e calcula a vulnerabilidade das instalações e comunidades vizinhas antes do início das operações, com matrizes de análise preliminar de perigos e estudos de operabilidade."
                       }
                 ]
           },
@@ -8661,7 +12037,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Ação de Emergência (PAE): focado na resposta rápida no nível das instalações terrestres da empresa, detalhando rotas de fuga, alarmes, brigada de incêndio interna, primeiros socorros e contenção imediata com materiais de primeiro combate."
+                            "text": "Plano de Ação de Emergência (PAE): focado na resposta no nível das instalações terrestres da empresa, detalhando rotas de fuga, alarmes, brigada de incêndio interna, primeiros socorros e contenção inicial com materiais de primeiro combate."
                       }
                 ]
           },
@@ -8671,7 +12047,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Emergência Individual (PEI): obrigatório para instalações que movimentam petróleo e seus derivados, produtos químicos perigosos ou efluentes industriais em volumes críticos, com dimensionamento formal de recursos de contenção, recolhimento e destinação ambiental."
+                            "text": "Plano de Emergência Individual (PEI): obrigatório, nos termos da CONAMA 398/2008, para instalações portuárias, plataformas, dutos, refinarias e similares com risco de derramamento de óleo em águas sob jurisdição nacional, com dimensionamento formal de recursos de contenção, recolhimento e destinação ambiental. Um terminal portuário que movimenta combustíveis, por exemplo, mantém o PEI para derramamentos de óleo na água e o PAE para as emergências em terra, enquanto uma indústria sem esse enquadramento trabalha com o PGR e o PAE."
                       }
                 ]
           },
@@ -8691,7 +12067,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A aprovação do PAE e do PEI pelas autoridades fiscalizadoras depende da perfeita consonância com o Auto de Vistoria do Corpo de Bombeiros (AVCB) emitido pelo CBMBA. As Instruções Técnicas (ITs) estaduais, em especial a IT-25 (Líquidos Inflamáveis e Combustíveis) e a IT-28 (Manipulação e Armazenamento de Produtos Perigosos), definem os padrões de bacias de contenção secundária, sistemas de dilúvio por espuma e reservatórios de água dedicados para combate a sinistros. Um plano de emergência que ignora as especificações do CBMBA é sumariamente rejeitado pelo INEMA durante vistorias conjuntas de renovação de licença."
+                            "text": "O PAE e o PEI devem ser coerentes com o Auto de Vistoria do Corpo de Bombeiros (AVCB) emitido pelo CBMBA. As Instruções Técnicas (ITs) estaduais, em especial a IT-25 (Líquidos Inflamáveis e Combustíveis) e a IT-28 (Manipulação e Armazenamento de Produtos Perigosos), definem os padrões de bacias de contenção secundária, sistemas de dilúvio por espuma e reservatórios de água dedicados ao combate a incêndio. Um plano de emergência incompatível com as especificações do CBMBA tende a gerar exigências do INEMA na renovação da licença."
                       }
                 ]
           },
@@ -8701,7 +12077,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estrutura Técnica Mínima Exigida pelo INEMA para o PEI e PAE"
+                            "text": "Conteúdo técnico do PAE e do PEI"
                       }
                 ]
           },
@@ -8722,7 +12098,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " aprovado pelo INEMA e validado junto ao CBMBA deve contemplar os seguintes capítulos técnicos detalhados:"
+                            "text": " apresentado ao INEMA e compatível com as exigências do CBMBA costuma contemplar os seguintes capítulos:"
                       }
                 ]
           },
@@ -8732,7 +12108,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Identificação da Instalação e Caracterização das Cargas: inventário químico atualizado com fichas FDS (antiga FISPQ) em conformidade com o GHS e NBR 14725 para cada substância manuseada no canteiro ou indústria."
+                            "text": "1. Identificação da instalação e caracterização das cargas: inventário químico atualizado com fichas FDS (antiga FISPQ) em conformidade com o GHS e a NBR 14725 para cada substância manuseada no canteiro ou indústria."
                       }
                 ]
           },
@@ -8742,7 +12118,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Cenários Acidentais e Modelagem de Dispersão: simulação hidrodinâmica e atmosférica de dispersão de poluentes em caso de vazamento súbito (cenário acidental mais crítico ou de maior gravidade) e vazamento crônico em canais de drenagem pluvial."
+                            "text": "2. Cenários acidentais e modelagem de dispersão: simulação hidrodinâmica e atmosférica de dispersão de poluentes em caso de vazamento súbito (cenário acidental de maior gravidade) e de vazamento crônico em canais de drenagem pluvial."
                       }
                 ]
           },
@@ -8752,7 +12128,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Matriz de Notificação e Fluxograma de Comunicação: lista de acionamento imediato com escalonamento de responsáveis em até 2 horas para INEMA, Defesa Civil, Polícia Rodoviária Federal e Estadual e órgãos de saúde pública."
+                            "text": "3. Matriz de notificação e fluxograma de comunicação: lista de acionamento com escalonamento de responsáveis em até 2 horas para INEMA, Defesa Civil, Polícia Rodoviária Federal e Estadual e órgãos de saúde pública."
                       }
                 ]
           },
@@ -8762,7 +12138,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Dimensionamento de Recursos Materiais e Humanos: kits de mitigação (barreiras absorventes sintéticas, turfa orgânica biodegradável, mantas oleofílicas, bombas de transferência pneumáticas antideflagrantes e EPIs nível A, B e C)."
+                            "text": "4. Dimensionamento de recursos materiais e humanos: kits de mitigação (barreiras absorventes sintéticas, turfa orgânica biodegradável, mantas oleofílicas, bombas de transferência pneumáticas antideflagrantes e EPIs nível A, B e C)."
                       }
                 ]
           },
@@ -8772,15 +12148,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "5. Procedimentos de Descontaminação e Destinação de Resíduos: logística reversa e incineração ou coprocessamento dos resíduos perigosos gerados no combate com emissão imediata de MTR Online no SINIR."
+                            "text": "5. Procedimentos de descontaminação e destinação de resíduos: logística reversa e incineração ou coprocessamento dos resíduos perigosos gerados no combate, com emissão de MTR Online no SINIR."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "alert",
-                "title": "A Obrigatoriedade dos Simulados Práticos de Emergência",
-                "text": "Não basta possuir o documento impresso na gaveta. O INEMA e a fiscalização do trabalho exigem a realização de no mínimo um simulado prático anual com registro em ata, fotos georreferenciadas, cronometragem de tempo de resposta e relatório de lições aprendidas."
+                "title": "Simulados práticos de emergência",
+                "text": "O documento arquivado não basta. As condicionantes da licença e as normas de segurança do trabalho costumam exigir no mínimo um simulado prático anual, com registro em ata, fotos georreferenciadas, cronometragem do tempo de resposta e relatório de lições aprendidas."
           },
           {
                 "_type": "block",
@@ -8788,7 +12164,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Etapas de Execução do Simulado Prático de Emergência"
+                            "text": "Etapas de execução do simulado prático de emergência"
                       }
                 ]
           },
@@ -8798,7 +12174,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para garantir validade perante os fiscais ambientais e auditores do INEMA, o simulado deve seguir uma rotina estrita em campo:"
+                            "text": "Para que o simulado sirva como evidência perante os fiscais ambientais e auditores do INEMA, ele deve seguir uma sequência definida em campo:"
                       }
                 ]
           },
@@ -8808,7 +12184,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Alinhamento Preliminar de Segurança: reunião com a brigada de emergência, operadores de máquinas e equipes de apoio operacional."
+                            "text": "Alinhamento preliminar de segurança: reunião com a brigada de emergência, operadores de máquinas e equipes de apoio operacional."
                       }
                 ]
           },
@@ -8818,7 +12194,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Disparo do Alarme e Acionamento da Cadeia de Comando: teste real de sirenes, comunicação via rádio e evacuação ordenada dos postos de trabalho."
+                            "text": "Disparo do alarme e acionamento da cadeia de comando: teste real de sirenes, comunicação via rádio e evacuação ordenada dos postos de trabalho."
                       }
                 ]
           },
@@ -8828,7 +12204,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Confinamento e Bloqueio de Drenagens: instalação imediata de barreiras absorventes nas canaletas pluviais para impedir que o produto químico atinja corpos hídricos vizinhos."
+                            "text": "Confinamento e bloqueio de drenagens: instalação de barreiras absorventes nas canaletas pluviais para impedir que o produto químico atinja corpos hídricos vizinhos."
                       }
                 ]
           },
@@ -8838,7 +12214,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Neutralização e Recolhimento: aplicação de agentes neutralizantes e aspiração do produto derramado para tambores homologados pelo INMETRO."
+                            "text": "Neutralização e recolhimento: aplicação de agentes neutralizantes e aspiração do produto derramado para tambores homologados pelo INMETRO."
                       }
                 ]
           },
@@ -8848,7 +12224,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Avaliação Pós-Simulado e Relatório de Desempenho: compilação dos tempos de resposta, identificação de pontos de melhoria de comunicação e plano de ação corretivo."
+                            "text": "Avaliação pós-simulado e relatório de desempenho: compilação dos tempos de resposta, identificação de pontos de melhoria de comunicação e plano de ação corretivo."
                       }
                 ]
           },
@@ -8858,7 +12234,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Planos de Auxílio Mútuo (PAM) nos Polos Industriais da Bahia"
+                            "text": "Planos de auxílio mútuo (PAM) nos polos industriais da Bahia"
                       }
                 ]
           },
@@ -8868,7 +12244,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Em complexos como o Polo Industrial de Camaçari, o Centro Industrial de Aratu (CIA) e a região portuária de Candeias e Madre de Deus, a adesão ao Plano de Auxílio Mútuo (PAM) é altamente recomendada e frequentemente exigida nas condicionantes de licença ambiental. O PAM permite que empresas vizinhas compartilhem viaturas de combate, ambulâncias e estoques estratégicos de espuma química e barreiras de contenção em ocorrências de grande escala, reduzindo drasticamente o tempo de resposta e evitando que um acidente pontual se transforme em tragédia regional."
+                            "text": "Em complexos como o Polo Industrial de Camaçari, o Centro Industrial de Aratu (CIA) e a região portuária de Candeias e Madre de Deus, a adesão ao Plano de Auxílio Mútuo (PAM) é recomendada e, em alguns casos, exigida nas condicionantes de licença ambiental. O PAM permite que empresas vizinhas compartilhem viaturas de combate, ambulâncias e estoques de espuma e barreiras de contenção em ocorrências de grande porte, o que reduz o tempo de resposta e limita a propagação de um acidente para as instalações vizinhas."
                       }
                 ]
           },
@@ -8878,7 +12254,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Logística Reversa e Descarte dos Resíduos Pós-Acidente"
+                            "text": "Logística reversa e descarte dos resíduos pós-acidente"
                       }
                 ]
           },
@@ -8900,7 +12276,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O material utilizado na contenção de um vazamento, a exemplo de barreiras saturadas de óleo, solo contaminado retirado da cava e EPIs descartáveis, é classificado como Resíduo Classe I (Perigoso) segundo a ABNT NBR 10004. O transporte e a destinação final desse passivo devem ser rastreados no SINIR e MTR Online. Aprofunde seus conhecimentos no "
+                            "text": "O material utilizado na contenção de um vazamento, a exemplo de barreiras saturadas de óleo, solo contaminado retirado da cava e EPIs descartáveis, é classificado como Resíduo Classe I (Perigoso) segundo a ABNT NBR 10004. O transporte e a destinação final desse material devem ser registrados no SINIR e no MTR Online. Veja mais no "
                       },
                       {
                             "_type": "span",
@@ -8939,7 +12315,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Anjos Brandão atua na elaboração, treinamento de brigadas e condução de simulados de PEI e PAE em todo o estado da Bahia, conferindo segurança jurídica e blindando a diretoria corporativa. "
+                            "text": "A Anjos Brandão elabora PEI e PAE, treina brigadas e conduz simulados em todo o estado da Bahia. "
                       },
                       {
                             "_type": "span",
@@ -8950,22 +12326,114 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e mantenha sua operação 100% protegida."
+                            "text": " ou do plano de emergência aplicável à sua operação."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=556"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 398/2008, plano de emergência individual para incidentes com óleo",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Plano de Emergência Individual (PEI): Ritos e Exigências",
-      metaDescription: "Elabore o Plano de Emergência Individual (PEI) e PAE no INEMA e CBMBA na Bahia para transporte e depósitos químicos. Evite autuações. Fale conosco!",
+      metaTitle: "Plano de Emergência Individual (PEI): ritos e exigências",
+      metaDescription: "Quando o PEI da CONAMA 398 é exigido, como ele se relaciona com o PAE e o que o INEMA e o Corpo de Bombeiros verificam em planos e simulados na Bahia.",
       keywords: ["plano de emergência individual pei bahia","pae produtos perigosos canteiro obra","plano de ação emergência inema","conama 398 simulação emergência bahia","kit de mitigação vazamento químico","consultoria ambiental bahia acidentes","anjos brandão engenharia ambiental"],
     },
   },
   {
     _id: 'post-25',
-    title: "Licença Unificada (LU) no INEMA: Como Reduzir Prazos via RAP",
+    title: "A Licença Unificada reúne localização, instalação e operação em um só ato",
     slug: "licenca-unificada-lu-rap-inema-bahia-prazos",
-    excerpt: "Descubra quando solicitar a Licença Unificada (LU) no INEMA e acelere sua implantação na Bahia com RAP de alta precisão técnica. Agende sua análise!",
+    excerpt: "Quando a Licença Unificada (LU) pode ser solicitada no INEMA, como funciona o enquadramento por classe e o que o RAP precisa conter na Bahia.",
     publishedAt: '2026-10-10T15:48:19.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -8988,7 +12456,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A obtenção da "
+                            "text": "A "
                       },
                       {
                             "_type": "span",
@@ -8999,7 +12467,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é uma das principais ferramentas de celeridade processual disponíveis para empresários, indústrias e desenvolvedores que buscam implantar empreendimentos na Bahia sem se submeter aos morosos prazos do rito trifásico tradicional (Licença Prévia, de Instalação e de Operação). Prevista na Lei Estadual nº 10.431/2006 e no Regulamento da Lei de Meio Ambiente (Decreto Estadual nº 14.024/2012), a LU reúne em um único ato administrativo a aprovação da localização, da concepção do projeto e a autorização para implantação e operação de atividades de menor e médio impacto."
+                            "text": " é uma alternativa ao rito trifásico tradicional (Licença Prévia, de Instalação e de Operação) para empreendimentos que se enquadram nos critérios da legislação baiana. Prevista na Lei Estadual nº 10.431/2006 e no Regulamento da Lei de Meio Ambiente (Decreto Estadual nº 14.024/2012), a LU reúne em um único ato administrativo a aprovação da localização, da concepção do projeto e a autorização para implantação e operação de atividades de menor e médio impacto. Em vez de três análises sucessivas, o órgão examina o empreendimento uma única vez, com base em um estudo que precisa cobrir todas essas fases."
                       }
                 ]
           },
@@ -9016,7 +12484,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Contudo, enquadrar equivocadamente o porte ou apresentar estudos superficiais no Sistema Estadual de Informações Ambientais e Recursos Hídricos (SEIA) resulta no indeferimento sumário do processo ou no reenquadramento para o rito convencional, gerando atrasos que ultrapassam 12 a 18 meses. O sucesso da aprovação rápida reside na elaboração de um "
+                            "text": "Por outro lado, enquadrar equivocadamente o porte ou apresentar estudos incompletos no Sistema Estadual de Informações Ambientais e Recursos Hídricos (SEIA) pode levar ao indeferimento do processo ou ao reenquadramento para o rito convencional, com perda do tempo já investido. A aprovação depende de um "
                       },
                       {
                             "_type": "span",
@@ -9027,7 +12495,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " de alta acurácia técnica e sem inconsistências locacionais. Saiba como estruturamos esse processo em nosso "
+                            "text": " tecnicamente consistente e sem inconsistências locacionais. Veja como esse processo se organiza no "
                       },
                       {
                             "_type": "span",
@@ -9045,7 +12513,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "info",
-                "title": "Critérios de Enquadramento da Licença Unificada (LU)",
+                "title": "Critérios de enquadramento da Licença Unificada (LU)",
                 "text": "Na Bahia, a LU pode ser concedida para empreendimentos de Classes 2, 3 e determinadas atividades de Classe 4 conforme a matriz de Porte x Potencial Poluidor estabelecida pelo CEPRAM, desde que a implantação e operação ocorram em etapas integradas sem necessidade de testes de longa duração."
           },
           {
@@ -9054,7 +12522,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Diferença entre Rito Trifásico, LU e Licença por Adesão e Compromisso (LAC)"
+                            "text": "Diferença entre rito trifásico, LU e Licença por Adesão e Compromisso (LAC)"
                       }
                 ]
           },
@@ -9064,7 +12532,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para decidir a melhor rota regulatória, o empreendedor deve comparar os três ritos previstos pela legislação ambiental baiana:"
+                            "text": "Para decidir a rota regulatória, o empreendedor deve comparar os três ritos previstos pela legislação ambiental baiana:"
                       }
                 ]
           },
@@ -9074,7 +12542,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Rito Trifásico Convencional (LP + LI + LO): obrigatório para grandes projetos de infraestrutura, mineração pesada e indústrias de Classe 5 e 6 (alto impacto). Exige EIA/RIMA ou RCA/PCA e audiências públicas, com tramitação média de 12 a 36 meses."
+                            "text": "Rito trifásico convencional (LP + LI + LO): obrigatório para grandes projetos de infraestrutura, mineração de grande porte e indústrias de Classe 5 e 6 (alto impacto). Exige EIA/RIMA ou RCA/PCA e, conforme o caso, audiências públicas, com uma análise para cada fase do empreendimento."
                       }
                 ]
           },
@@ -9084,7 +12552,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licença Unificada (LU): indicada para indústrias de transformação, galpões logísticos, usinas de menor porte e parcelamentos de solo urbanos que atendam aos limites de classe do CEPRAM. Tramitação média reduzida para 60 a 120 dias no SEIA quando o RAP é elaborado com precisão documental."
+                            "text": "Licença Unificada (LU): indicada para indústrias de transformação, galpões logísticos, usinas de menor porte e parcelamentos de solo urbanos que atendam aos limites de classe do CEPRAM. A tramitação tende a ser mais curta que a do rito trifásico, desde que o RAP esteja completo e coerente com a documentação do processo."
                       }
                 ]
           },
@@ -9094,7 +12562,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licença por Adesão e Compromisso (LAC): modalidade eletrônica e autodeclaratória restrita a atividades de baixíssimo potencial poluidor (Classe 1 e certas de Classe 2), emitida de forma imediata via SEIA, mas sujeita a rigorosa fiscalização posterior e auditoria."
+                            "text": "Licença por Adesão e Compromisso (LAC): modalidade eletrônica e autodeclaratória restrita a atividades de baixo potencial poluidor (Classe 1 e certas de Classe 2), emitida eletronicamente via SEIA e sujeita a fiscalização posterior e auditoria."
                       }
                 ]
           },
@@ -9104,7 +12572,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Matriz de Porte e Potencial Poluidor no Decreto nº 14.024/2012"
+                            "text": "Matriz de porte e potencial poluidor no Decreto nº 14.024/2012"
                       }
                 ]
           },
@@ -9114,7 +12582,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O enquadramento no SEIA depende do cruzamento matemático de duas variáveis fixadas pelo Conselho Estadual do Meio Ambiente (CEPRAM): o Porte do empreendimento (definido por área construída, número de funcionários, capacidade instalada ou produção diária) e o Potencial Poluidor/Degradador (PPD - Pequeno, Médio ou Alto, ponderando a carga de efluentes, resíduos e emissões atmosféricas). Essa combinação resulta em seis classes de empreendimentos (Classe 1 a Classe 6). As Classes 2 e 3 são as grandes beneficiárias da Licença Unificada, dispensando estudos complexos de EIA/RIMA e acelerando os prazos de liberação bancária e início das obras civis."
+                            "text": "O enquadramento no SEIA depende do cruzamento de duas variáveis fixadas pelo Conselho Estadual do Meio Ambiente (CEPRAM): o Porte do empreendimento (definido por área construída, número de funcionários, capacidade instalada ou produção diária) e o Potencial Poluidor/Degradador (PPD: Pequeno, Médio ou Alto, ponderando a carga de efluentes, resíduos e emissões atmosféricas). Essa combinação resulta em seis classes de empreendimentos (Classe 1 a Classe 6). As Classes 2 e 3 são as que mais se beneficiam da Licença Unificada, porque normalmente dispensam EIA/RIMA e permitem planejar com mais antecedência o financiamento e o início das obras civis. Um erro comum é declarar o porte com base em apenas uma das grandezas, como a área construída, quando a atividade é enquadrada por capacidade instalada ou produção diária. Por isso, antes do protocolo, convém conferir no regulamento qual parâmetro rege a atividade e documentar os números declarados."
                       }
                 ]
           },
@@ -9124,7 +12592,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Papel Crucial do Relatório Ambiental Preliminar (RAP) e do EAS"
+                            "text": "O papel do relatório ambiental preliminar (RAP) e do EAS"
                       }
                 ]
           },
@@ -9145,7 +12613,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e o Estudo Ambiental Simplificado (EAS) são os documentos científicos que instruem o requerimento da LU perante o INEMA. Um RAP vencedor deve cobrir detalhadamente:"
+                            "text": " e o Estudo Ambiental Simplificado (EAS) são os documentos técnicos que instruem o requerimento da LU perante o INEMA. Um RAP bem instruído deve cobrir:"
                       }
                 ]
           },
@@ -9155,7 +12623,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Diagnóstico Ambiental Multidisciplinar: caracterização concisa do meio físico (geologia, relevo, hidrologia e bacia hidrográfica), meio biótico (vegetação e fauna remanescente) e meio socioeconômico regional."
+                            "text": "Diagnóstico ambiental multidisciplinar: caracterização concisa do meio físico (geologia, relevo, hidrologia e bacia hidrográfica), meio biótico (vegetação e fauna remanescente) e meio socioeconômico regional."
                       }
                 ]
           },
@@ -9165,7 +12633,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Projeto de Controle de Poluição Ambiental: memória de cálculo dos sistemas de controle de emissões atmosféricas, tratamento de efluentes sanitários e industriais (ETE) e bacias de amortecimento de drenagem pluvial."
+                            "text": "Projeto de controle de poluição ambiental: memória de cálculo dos sistemas de controle de emissões atmosféricas, tratamento de efluentes sanitários e industriais (ETE) e bacias de amortecimento de drenagem pluvial."
                       }
                 ]
           },
@@ -9175,7 +12643,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Gerenciamento de Resíduos Sólidos (PGRS): descrição completa da segregação, baias de armazenamento, transporte e destinação final de resíduos com base no nosso guia de PGRS na construção e indústria."
+                            "text": "Plano de gerenciamento de resíduos sólidos (PGRS): descrição completa da segregação, baias de armazenamento, transporte e destinação final de resíduos com base no nosso guia de PGRS na construção e indústria."
                       }
                 ]
           },
@@ -9185,7 +12653,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Análise de Risco e Medidas Mitigadoras: catálogo exaustivo dos impactos gerados na fase de obras e operação, correlacionados às medidas atenuadoras imediatas."
+                            "text": "Análise de risco e medidas mitigadoras: relação dos impactos gerados na fase de obras e na operação, correlacionados às respectivas medidas mitigadoras."
                       }
                 ]
           },
@@ -9195,7 +12663,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Evitar Pendências e Notificações no SEIA"
+                            "text": "Como evitar pendências e notificações no SEIA"
                       }
                 ]
           },
@@ -9205,7 +12673,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A maioria dos atrasos na tramitação da Licença Unificada ocorre por erros cadastrais básicos e falta de certidões preliminares no SEIA. Para garantir o rito acelerado sem exigências complementares, nossa equipe adota um roteiro de verificação preventiva:"
+                            "text": "Boa parte dos atrasos na tramitação da Licença Unificada ocorre por erros cadastrais e falta de certidões preliminares no SEIA. Para reduzir o risco de exigências complementares, nossa equipe adota um roteiro de verificação prévia:"
                       }
                 ]
           },
@@ -9215,7 +12683,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Certidão de Uso e Ocupação do Solo Municipal: documento emitido pela Prefeitura local atestando que o empreendimento é compatível com o Plano Diretor Urbano (PDDU) e zoneamento municipal."
+                            "text": "Certidão de uso e ocupação do solo municipal: documento emitido pela Prefeitura local atestando que o empreendimento é compatível com o Plano Diretor Urbano (PDDU) e zoneamento municipal."
                       }
                 ]
           },
@@ -9225,7 +12693,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dispensa de Outorga ou Portaria de Outorga Hídrica: comprovação de abastecimento público pela EMBASA ou outorga de poço tubular outorgada pelo INEMA para o volume de água demandado na operação."
+                            "text": "Dispensa de outorga ou portaria de outorga hídrica: comprovação de abastecimento público pela EMBASA ou portaria de outorga de poço tubular emitida pelo INEMA para o volume de água demandado na operação."
                       }
                 ]
           },
@@ -9235,7 +12703,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Declaração de Inexigibilidade de ASV ou Projeto de Supressão: se o terreno demandar corte de árvores, o processo de ASV deve ser instruído em paralelo para não travar a emissão da LU."
+                            "text": "Declaração de inexigibilidade de ASV ou projeto de supressão: se o terreno demandar corte de árvores, o processo de ASV deve ser instruído em paralelo para não travar a emissão da LU."
                       }
                 ]
           },
@@ -9245,7 +12713,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Controle de Efluentes e Declaração Periódica de Carga Poluidora"
+                            "text": "Controle de efluentes e declaração periódica de carga poluidora"
                       }
                 ]
           },
@@ -9255,15 +12723,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para indústrias operando sob o regime de Licença Unificada na Bahia, a manutenção da conformidade exige o cumprimento rigoroso da Resolução CONAMA nº 430/2011 e das resoluções do CEPRAM referentes ao lançamento de efluentes tratados. O empreendedor é obrigado a manter rotina de amostragem físico-química e biológica de DBO, DQO, óleos e graxas e metais pesados, apresentando anualmente a Declaração de Carga Poluidora no SEIA. Falhas ou omissões nesses laudos geram suspensão sumária da licença e autos de infração com pesadas penalidades pecuniárias."
+                            "text": "Para indústrias que operam com Licença Unificada na Bahia, a manutenção da conformidade exige o cumprimento da Resolução CONAMA nº 430/2011 e das resoluções do CEPRAM referentes ao lançamento de efluentes tratados. O empreendedor deve manter a rotina de automonitoramento com os parâmetros e a frequência fixados na licença, apresentando anualmente a Declaração de Carga Poluidora no SEIA. Falhas ou omissões nesses laudos podem resultar em autos de infração, multas e suspensão da licença."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "alert",
-                "title": "Atenção às Condicionantes da Licença Unificada",
-                "text": "A concessão da LU autoriza a operação do empreendimento, mas vincula o titular a condicionantes rigorosas de entrega periódica de laudos de efluentes, monitoramento de ruído e outorga hídrica. O descumprimento revoga a licença automaticamente."
+                "title": "Atenção às condicionantes da Licença Unificada",
+                "text": "A concessão da LU autoriza a operação do empreendimento, mas vincula o titular a condicionantes de entrega periódica de laudos de efluentes, monitoramento de ruído e outorga hídrica. O descumprimento pode levar à suspensão ou ao cancelamento da licença."
           },
           {
                 "_type": "block",
@@ -9271,7 +12739,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Vantagens Econômicas para Investidores e Indústrias"
+                            "text": "Efeitos do rito unificado no cronograma do empreendimento"
                       }
                 ]
           },
@@ -9288,7 +12756,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Economizar até um ano na fase de licenciamento representa milhões de reais em antecipação de receitas operacionais, redução de custos com canteiros de obras mobilizados e segurança perante fundos de investimento e conselhos de administração focados em metas de "
+                            "text": "Concentrar o licenciamento em uma única análise permite planejar com mais segurança a mobilização do canteiro e o início da operação, além de facilitar a comprovação de regularidade perante fundos de investimento e conselhos de administração que acompanham metas de "
                       },
                       {
                             "_type": "span",
@@ -9299,7 +12767,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Além disso, a LU simplifica a prestação de contas com fornecedores e instituições financeiras que exigem comprovação de regularidade ambiental para liberação de capital de giro."
+                            "text": ". A LU também simplifica a prestação de contas a fornecedores e instituições financeiras que exigem comprovação de regularidade ambiental para liberar crédito."
                       }
                 ]
           },
@@ -9316,11 +12784,11 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Nossos consultores na Anjos Brandão realizam o estudo de enquadramento prévio, dialogam com a diretoria técnica do INEMA e elaboram o RAP com o mais alto padrão de engenharia. "
+                            "text": "A Anjos Brandão faz o estudo de enquadramento prévio, acompanha a interlocução técnica com o INEMA e elabora o RAP. "
                       },
                       {
                             "_type": "span",
-                            "text": "Entre em contato com nossa equipe e acelere a Licença Unificada do seu negócio",
+                            "text": "Entre em contato para avaliar se o seu empreendimento pode seguir pela Licença Unificada",
                             "marks": [
                                   "link_0"
                             ]
@@ -9330,17 +12798,109 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": "."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Licença Unificada (LU) no INEMA: Como Reduzir Prazos via RAP",
-      metaDescription: "Descubra quando solicitar a Licença Unificada (LU) no INEMA e acelere sua implantação na Bahia com RAP de alta precisão técnica. Agende sua análise!",
+      metaTitle: "Licença Unificada (LU) no INEMA: enquadramento e RAP",
+      metaDescription: "Quando a Licença Unificada (LU) pode ser solicitada no INEMA, como funciona o enquadramento por classe e o que o RAP precisa conter na Bahia.",
       keywords: ["licença unificada lu inema bahia","relatório ambiental preliminar rap bahia","rito simplificado licenciamento bahia","estudo ambiental simplificado eas inema","licença por adesão compromisso lac bahia","consultoria ambiental para indústrias bahia","anjos brandão engenharia ambiental"],
     },
   },
   {
     _id: 'post-15',
-    title: "Outorga de Uso de Recursos Hídricos no INEMA: Guia para Captação Superficial e Subterrânea sem Risco de Embargo",
+    title: "Captar água ou lançar efluente na Bahia exige outorga do INEMA",
     slug: "outorga-recursos-hidricos-inema-bahia-captacao",
     excerpt: "Aprenda como regularizar poços tubulares e captação superficial no INEMA. Guia sobre testes de bombeamento, vazão ecológica Q90 e condicionantes no SEIA.",
     publishedAt: '2026-10-04T23:02:10.000Z',
@@ -9376,7 +12936,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é o ato administrativo essencial que confere legitimidade e segurança jurídica ao uso das águas públicas para fins de captação superficial, extração subterrânea por poços tubulares profundos ou lançamento de efluentes tratados na Bahia. Empreendimentos de grande porte nos setores de construção civil pesada, mineração, agroindústria e parques industriais dependem de suprimento hídrico contínuo para manter suas operações ativas."
+                            "text": " é o ato administrativo que autoriza o uso de águas públicas na Bahia, seja para captação superficial, extração subterrânea por poços tubulares profundos ou lançamento de efluentes tratados. Empreendimentos de construção civil pesada, mineração, agroindústria e parques industriais dependem de suprimento hídrico contínuo, e a outorga define quanto, onde e em que condições essa água pode ser retirada ou devolvida ao corpo hídrico."
                       }
                 ]
           },
@@ -9393,7 +12953,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Operar qualquer derivação hídrica sem a competente portaria outorgatória publicada no Diário Oficial do Estado (DOE) constitui infração ambiental gravíssima perante a fiscalização do INEMA, com aplicação de multas pesadas, lacração de bombas e embargo das frentes produtivas. Conheça as etapas do "
+                            "text": "Operar captação ou lançamento sem a portaria de outorga publicada no Diário Oficial do Estado (DOE) é infração ambiental sujeita a multa, lacração de bombas e embargo das frentes que dependem da água. Conheça as etapas do "
                       },
                       {
                             "_type": "span",
@@ -9404,7 +12964,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e saiba como compatibilizar sua outorga ao cronograma de obras."
+                            "text": " e veja como encaixar o pedido de outorga no cronograma da obra."
                       }
                 ]
           },
@@ -9414,7 +12974,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É Outorga de Recursos Hídricos e Quem Deve Solicitar na Bahia?"
+                            "text": "O que é outorga de recursos hídricos e quem deve solicitar na Bahia?"
                       }
                 ]
           },
@@ -9424,7 +12984,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A outorga de recursos hídricos é a autorização legal concedida pelo INEMA que assegura o direito de captar água superficial em rios e barragens, extrair água de aquíferos subterrâneos ou lançar efluentes tratados em corpos d água no território baiano."
+                            "text": "A outorga de recursos hídricos é a autorização concedida pelo INEMA para captar água superficial em rios e barragens, extrair água de aquíferos subterrâneos ou lançar efluentes tratados em corpos d’água no território baiano."
                       }
                 ]
           },
@@ -9441,7 +13001,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No arcabouço normativo baiano, a gestão das águas é regida pela Lei Estadual nº 11.612/2009 (Política Estadual de Recursos Hídricos) e pelo Decreto Estadual nº 14.024/2012, em consonância com a Lei das Águas federal (Lei nº 9.433/1997). Devem solicitar a outorga todas as pessoas físicas ou jurídicas que demandem vazões superiores aos limites de uso insignificante definidos pelos Comitês de Bacia Hidrográfica (CBHs). Consulte também nossas diretrizes de "
+                            "text": "A gestão das águas na Bahia é regida pela Lei Estadual nº 11.612/2009 (Política Estadual de Recursos Hídricos) e pelo Decreto Estadual nº 14.024/2012, em consonância com a Lei das Águas federal (Lei nº 9.433/1997). Devem solicitar a outorga as pessoas físicas ou jurídicas cuja demanda supere os limites de uso insignificante definidos pelos Comitês de Bacia Hidrográfica (CBHs). Quando há lançamento de efluentes, o pedido se relaciona diretamente com o "
                       },
                       {
                             "_type": "span",
@@ -9452,15 +13012,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para garantir conformidade em seu canteiro."
+                            "text": " do empreendimento."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Diferença Crucial: Outorga Preventiva vs. Outorga de Direito",
-                "text": "A Outorga Preventiva não autoriza o uso da água, mas reserva a vazão durante o planejamento do projeto (fase de LP). Apenas a Outorga de Direito (concedida na LI ou LO) autoriza a captação e o bombeamento efetivo da água."
+                "title": "Outorga preventiva e outorga de direito",
+                "text": "A outorga preventiva não autoriza o uso da água: ela reserva a vazão durante o planejamento do projeto, na fase de LP. Somente a outorga de direito, concedida na LI ou na LO, autoriza a captação e o bombeamento efetivo da água."
           },
           {
                 "_type": "block",
@@ -9468,7 +13028,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modalidades de Outorga e Critérios de Enquadramento no SEIA"
+                            "text": "Modalidades de outorga e critérios de enquadramento no SEIA"
                       }
                 ]
           },
@@ -9478,7 +13038,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O requerimento tramita eletronicamente no Sistema Estadual de Informações Ambientais e de Recursos Hídricos (SEIA), distribuindo-se em modalidades técnicas distintas:"
+                            "text": "O requerimento tramita eletronicamente no Sistema Estadual de Informações Ambientais e de Recursos Hídricos (SEIA) e se divide em modalidades, cada uma com estudos próprios:"
                       }
                 ]
           },
@@ -9488,7 +13048,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Outorga para Captação Subterrânea (Poços Tubulares Profundos)"
+                            "text": "1. Outorga para captação subterrânea (poços tubulares profundos)"
                       }
                 ]
           },
@@ -9498,7 +13058,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modalidade aplicada a indústrias, mineradoras e canteiros que extraem água de aquíferos sedimentares ou fissurais:"
+                            "text": "Aplicada a indústrias, mineradoras e canteiros que extraem água de aquíferos sedimentares ou fissurais:"
                       }
                 ]
           },
@@ -9508,7 +13068,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Teste de Bombeamento Contínuo: Ensaio hidrodinâmico ininterrupto com duração de 12 a 24 horas para determinação da vazão crítica, rebaixamento máximo e velocidade de recuperação do nível estático e dinâmico."
+                            "text": "Teste de bombeamento contínuo: ensaio hidrodinâmico ininterrupto, com duração de 12 a 24 horas, para determinar a vazão crítica, o rebaixamento máximo e a velocidade de recuperação dos níveis estático e dinâmico. É com esses dados que se define a vazão que o poço sustenta sem esgotar o aquífero no entorno."
                       }
                 ]
           },
@@ -9518,7 +13078,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Raio de Interferência Hidrogeológica: Cálculo matemático da área de rebaixamento do lençol freático para garantir que a captação não seque poços vizinhos ou rebaixe o nível de nascentes próximas."
+                            "text": "Raio de interferência hidrogeológica: cálculo da área de rebaixamento do lençol freático, para demonstrar que a captação não compromete poços vizinhos nem o nível de nascentes próximas."
                       }
                 ]
           },
@@ -9528,7 +13088,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Laudo de Potabilidade e Qualidade da Água: Análises físico-químicas e microbiológicas completas em laboratório credenciado, comparando os parâmetros com a Portaria GM/MS nº 888/2021."
+                            "text": "Laudo de potabilidade e qualidade da água: análises físico-químicas e microbiológicas completas em laboratório credenciado, com comparação dos parâmetros à Portaria GM/MS nº 888/2021."
                       }
                 ]
           },
@@ -9538,7 +13098,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Outorga para Captação Superficial (Rios, Riachos e Barramentos)"
+                            "text": "2. Outorga para captação superficial (rios, riachos e barramentos)"
                       }
                 ]
           },
@@ -9548,7 +13108,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Destinada a projetos que derivam água diretamente de cursos hídricos naturais ou canais de irrigação:"
+                            "text": "Destinada a projetos que derivam água diretamente de cursos d’água naturais ou de canais de irrigação:"
                       }
                 ]
           },
@@ -9558,7 +13118,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estudo Hidrológico de Disponibilidade Hídrica: Determinação da vazão de referência ecológica da bacia hidrográfica (Q90 para a maioria dos rios baianos ou Q7,10 em bacias federais do São Francisco)."
+                            "text": "Estudo hidrológico de disponibilidade hídrica: determinação da vazão de referência da bacia hidrográfica (Q90 para a maioria dos rios baianos ou Q7,10 em bacias federais do São Francisco). A vazão de referência é o valor estatístico sobre o qual se calcula quanto pode ser outorgado sem comprometer os usos a jusante."
                       }
                 ]
           },
@@ -9568,7 +13128,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Balanço Hídrico Regional: Demonstração de que a retirada pretendida não ultrapassa o limite outorgável remanescente na calha do rio."
+                            "text": "Balanço hídrico regional: demonstração de que a retirada pretendida cabe no saldo outorgável que ainda resta naquele trecho do rio, descontadas as outorgas já concedidas."
                       }
                 ]
           },
@@ -9578,7 +13138,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Curva Cota-Volume de Barramentos: Em açudes e represas, cálculo da capacidade de regularização pluviométrica para suportar períodos severos de estiagem no semiárido."
+                            "text": "Curva cota-volume de barramentos: em açudes e represas, cálculo da capacidade de regularização para atravessar os períodos de estiagem do semiárido."
                       }
                 ]
           },
@@ -9588,7 +13148,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Outorga para Lançamento de Efluentes Tratados"
+                            "text": "3. Outorga para lançamento de efluentes tratados"
                       }
                 ]
           },
@@ -9598,7 +13158,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Autorização requerida para deságue de efluentes sanitários ou industriais depurados em corpos receptores:"
+                            "text": "Exigida para o lançamento de efluentes sanitários ou industriais tratados em corpos receptores:"
                       }
                 ]
           },
@@ -9608,7 +13168,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modelagem de Autodepuração do Rio: Avaliação da capacidade de diluição e assimilação de DBO, DQO, fósforo e nitrogênio em atendimento à Resolução CONAMA nº 430/2011."
+                            "text": "Modelagem de autodepuração do rio: avaliação da capacidade de assimilação de carga orgânica (DBO), fósforo e nitrogênio pelo corpo receptor, conforme as Resoluções CONAMA nº 357/2005, que estabelece os padrões de qualidade do corpo d’água, e nº 430/2011, que trata das condições e padrões de lançamento de efluentes."
                       }
                 ]
           },
@@ -9618,15 +13178,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Eficiência da ETE: Comprovação da remoção percentual mínima de poluentes antes do ponto de deságue."
+                            "text": "Eficiência da ETE: comprovação da remoção percentual mínima de poluentes antes do ponto de lançamento. A modelagem indica quanto o rio suporta; a eficiência da ETE mostra se o efluente chega ao rio dentro desse limite."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "O Risco das Bombas sem Horímetro e Hidrômetro",
-                "text": "A portaria de outorga exige instalação obrigatória de hidrômetro lacrado e horímetro no cabeçote do poço ou na sucção da bomba. A ausência desses dispositivos durante fiscalização surpresa do INEMA resulta em lavratura de auto de infração imediato."
+                "title": "Hidrômetro e horímetro na captação",
+                "text": "A portaria de outorga exige a instalação de hidrômetro lacrado e de horímetro no cabeçote do poço ou na sucção da bomba. A ausência desses dispositivos durante uma fiscalização do INEMA resulta em lavratura de auto de infração."
           },
           {
                 "_type": "block",
@@ -9634,7 +13194,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Documentos e Estudos Técnicos Mandatórios para Protocolo no INEMA"
+                            "text": "Documentos e estudos técnicos obrigatórios para protocolo no INEMA"
                       }
                 ]
           },
@@ -9644,7 +13204,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A consistência dos relatórios protocolados no SEIA determina o tempo de análise pelo corpo técnico do órgão:"
+                            "text": "A consistência dos relatórios protocolados no SEIA pesa no tempo de análise, porque estudos incompletos geram pedidos de complementação pelo corpo técnico do órgão:"
                       }
                 ]
           },
@@ -9654,7 +13214,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Anotação de Responsabilidade Técnica (ART) emitida por engenheiro civil, sanitarista, ambiental ou geólogo devidamente habilitado."
+                            "text": "Anotação de Responsabilidade Técnica (ART) emitida por engenheiro civil, sanitarista, ambiental ou geólogo habilitado."
                       }
                 ]
           },
@@ -9674,7 +13234,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Planta planialtimétrica georreferenciada em coordenadas UTM (SIRGAS 2000) demarcando pontos de captação e área irrigada ou fabril."
+                            "text": "Planta planialtimétrica georreferenciada em coordenadas UTM (SIRGAS 2000), demarcando os pontos de captação e a área irrigada ou fabril."
                       }
                 ]
           },
@@ -9684,7 +13244,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cadastro Estadual Florestal de Imóveis Rurais (CEFIR) ativo para imóveis localizados em zona rural."
+                            "text": "Cadastro Estadual Florestal de Imóveis Rurais (CEFIR) ativo, para imóveis localizados em zona rural."
                       }
                 ]
           },
@@ -9694,7 +13254,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Gestão Contínua de Condicionantes da Portaria de Outorga"
+                            "text": "Gestão contínua de condicionantes da portaria de outorga"
                       }
                 ]
           },
@@ -9711,7 +13271,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A publicação da portaria no Diário Oficial estabelece condicionantes que devem ser cumpridas anualmente. O empreendedor deve manter livro de registro diário de vazão captada e enviar relatórios piezométricos periódicos ao INEMA. Conheça as estratégias do nosso "
+                            "text": "A portaria publicada no Diário Oficial traz condicionantes que devem ser cumpridas anualmente. O empreendedor deve manter livro de registro diário da vazão captada e enviar ao INEMA os relatórios piezométricos periódicos. Esses registros comprovam que a captação respeita a vazão outorgada e servem de base para o pedido de renovação. O "
                       },
                       {
                             "_type": "span",
@@ -9722,7 +13282,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para integrar o controle das outorgas ao compliance ambiental geral da sua empresa."
+                            "text": " mostra como integrar o controle das outorgas à gestão de conformidade ambiental da empresa."
                       }
                 ]
           },
@@ -9732,7 +13292,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que Contratar a Engenharia Hídrica da Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua em outorga de recursos hídricos"
                       }
                 ]
           },
@@ -9765,7 +13325,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " possui vasta experiência em testes de vazão em poços, modelagem hidrogeológica e tramitação técnica no SEIA, garantindo emissão rápida de outorgas sem exigências repetitivas. Consulte nossos serviços na área de "
+                            "text": " realiza testes de vazão em poços, estudos hidrogeológicos e o acompanhamento técnico dos pedidos de outorga no SEIA. Outros conteúdos sobre "
                       },
                       {
                             "_type": "span",
@@ -9776,7 +13336,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e opere com 100% de segurança jurídica na Bahia."
+                            "text": " estão reunidos no blog."
                       }
                 ]
           },
@@ -9786,7 +13346,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Outorga de Água no INEMA (FAQ)"
+                            "text": "Perguntas frequentes sobre outorga de água no INEMA (FAQ)"
                       }
                 ]
           },
@@ -9806,7 +13366,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A outorga de direito de uso de recursos hídricos é concedida pelo INEMA pelo prazo de até 5 anos para atividades temporárias (canteiros de obras) ou até 10 a 20 anos para atividades industriais e agrícolas consolidadas, devendo ser renovada com antecedência mínima de 120 dias do seu vencimento."
+                            "text": "A outorga de direito de uso de recursos hídricos é concedida pelo INEMA pelo prazo de até 5 anos para atividades temporárias (canteiros de obras) ou de 10 a 20 anos para atividades industriais e agrícolas consolidadas, e deve ser renovada com antecedência mínima de 120 dias do vencimento."
                       }
                 ]
           },
@@ -9816,7 +13376,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que caracteriza o Uso Insignificante da água que dispensa outorga?"
+                            "text": "O que caracteriza o uso insignificante da água que dispensa outorga?"
                       }
                 ]
           },
@@ -9826,7 +13386,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "São pequenas captações destinadas exclusivamente à subsistência de famílias rurais ou pequenas criações, com vazões diárias inferiores a limites fixados pelos comitês de bacia (geralmente abaixo de 0,5 a 1 litro por segundo). Mesmo o uso insignificante exige cadastro prévio e declaração de dispensa no SEIA."
+                            "text": "São pequenas captações destinadas exclusivamente à subsistência de famílias rurais ou a pequenas criações, com vazões inferiores aos limites fixados pelos comitês de bacia (geralmente abaixo de 0,5 a 1 litro por segundo). Mesmo o uso insignificante exige cadastro prévio e declaração de dispensa no SEIA."
                       }
                 ]
           },
@@ -9846,7 +13406,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O INEMA é a autoridade fiscalizadora primária em rios e aquíferos estaduais. No caso de rios de domínio da União (como o Rio São Francisco e o Rio Paraguaçu navegável), a competência fiscalizatória é da ANA (Agência Nacional de Águas e Saneamento Básico)."
+                            "text": "O INEMA é a autoridade fiscalizadora em rios e aquíferos de domínio estadual. Nos rios de domínio da União, como o Rio São Francisco, a competência é da ANA (Agência Nacional de Águas e Saneamento Básico)."
                       }
                 ]
           },
@@ -9866,20 +13426,160 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sim. Em caso de venda de imóvel ou alienação do empreendimento, o novo proprietário deve solicitar a transferência de titularidade da outorga no SEIA, mantendo as mesmas condições de captação e prazos de validade da portaria original."
+                            "text": "Sim. Em caso de venda do imóvel ou alienação do empreendimento, o novo proprietário deve solicitar a transferência de titularidade da outorga no SEIA, mantidas as condições de captação e os prazos de validade da portaria original."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-11612-de-08-de-outubro-de-2009"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 11.612/2009, Política Estadual de Recursos Hídricos",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9433.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.433/1997, Política Nacional de Recursos Hídricos",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_07_05_2021.html"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria GM/MS nº 888/2021, potabilidade da água para consumo humano",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Ministério da Saúde)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=450"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 357/2005, classificação dos corpos de água",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Outorga de Recursos Hídricos no INEMA | Anjos Brandão",
-      metaDescription: "Obtenha a outorga de recursos hídricos no INEMA sem travas. Guia de captação superficial e poços tubulares na Bahia. Solicite consultoria técnica.",
+      metaTitle: "Outorga de recursos hídricos no INEMA | Anjos Brandão",
+      metaDescription: "Outorga de recursos hídricos no INEMA: captação superficial, poços tubulares e lançamento de efluentes na Bahia. Estudos e documentos exigidos.",
       keywords: ["outorga de recursos hidricos no inema","captacao de agua bahia seia","teste de bombeamento poco tubular","outorga preventiva direito de uso","legislacao recursos hidricos bahia","vazao ecologica q90 inema"],
     },
   },
   {
     _id: 'post-16',
-    title: "Bioengenharia de Solos e PRAD: Técnicas Vivas para Estabilização de Taludes e Recuperação de Cavas na Bahia",
+    title: "Bioengenharia de solos: vegetação e biomantas estabilizam taludes no PRAD",
     slug: "bioengenharia-solos-prad-recuperacao-taludes-cavas",
     excerpt: "Descubra como aliar biomantas antierosivas, hidrossemeadura e espécies nativas para estabilizar taludes e cumprir condicionantes de PRAD no INEMA.",
     publishedAt: '2026-10-04T23:01:10.000Z',
@@ -9915,7 +13615,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " (Plano de Recuperação de Áreas Degradadas) representa a solução mais moderna, eficiente e sustentável para conter processos erosivos severos, escorregamentos de terra e assoreamento de mananciais hídricos na Bahia. Em obras rodoviárias, loteamentos residenciais, ferrovias e cavas de mineração, a exposição de taludes desnudados à agressividade das chuvas torrenciais exige intervenções de engenharia natural que integrem materiais inertes e vegetação viva nativa."
+                            "text": " (Plano de Recuperação de Áreas Degradadas) é uma das alternativas técnicas para conter processos erosivos, escorregamentos de terra e assoreamento de mananciais na Bahia. Em obras rodoviárias, loteamentos, ferrovias e cavas de mineração, os taludes sem cobertura ficam expostos às chuvas intensas e pedem intervenções que combinem materiais inertes e vegetação nativa."
                       }
                 ]
           },
@@ -9932,7 +13632,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ao contrário de soluções puramente cinzas de alvenaria e concreto projetado, que apresentam custos astronômicos e descolamento precoce por pressão de poros, as técnicas de bioengenharia criam um manto radicular vivo que se fortalece com o passar dos anos. Conheça as bases da nossa assessoria em "
+                            "text": "Soluções convencionais de alvenaria e concreto projetado têm custo elevado e podem sofrer descolamento precoce por pressão de poros. A bioengenharia, por sua vez, forma um manto de raízes que ganha resistência à medida que as plantas crescem. A camada superficial do solo resgatada durante a "
                       },
                       {
                             "_type": "span",
@@ -9943,7 +13643,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e veja como o resgate de solo superficial potencializa a recuperação ecológica."
+                            "text": " é um dos insumos que mais favorecem essa recuperação, como se explica adiante."
                       }
                 ]
           },
@@ -9953,7 +13653,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É Bioengenharia de Solos e Qual a sua Função no PRAD?"
+                            "text": "O que é bioengenharia de solos e qual a sua função no PRAD?"
                       }
                 ]
           },
@@ -9963,7 +13663,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A bioengenharia de solos é a disciplina técnica que combina materiais biodegradáveis (como biomantas de fibra de coco e biorretentores) com plantas vivas para estabilização geotécnica de encostas, contenção de voçorocas e cumprimento de condicionantes de PRAD perante o INEMA na Bahia."
+                            "text": "A bioengenharia de solos é a disciplina técnica que combina materiais biodegradáveis, como biomantas de fibra de coco e biorretentores, com plantas vivas para estabilizar encostas, conter voçorocas e cumprir condicionantes de PRAD perante o INEMA na Bahia."
                       }
                 ]
           },
@@ -9980,7 +13680,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O procedimento é regulamentado pelo Decreto Estadual nº 14.024/2012 e pelas resoluções do CEPRAM sobre recuperação de passivos de mineração e construção pesada. A integração entre a engenharia geotécnica e o "
+                            "text": "Na Bahia, o PRAD se insere no licenciamento regido pelo Decreto Estadual nº 14.024/2012 e pelas resoluções do CEPRAM sobre recuperação de passivos de mineração e construção pesada. A integração entre a engenharia geotécnica e o "
                       },
                       {
                             "_type": "span",
@@ -9991,15 +13691,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " garante que o solo recupere sua fertilidade natural com baixíssimo índice de manutenção."
+                            "text": " permite revegetar a área com espécies adaptadas ao local, o que ajuda o solo a recuperar a fertilidade natural e reduz a necessidade de manutenção ao longo do tempo."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Critérios de Quitação do PRAD no INEMA",
-                "text": "Para que o INEMA conceda a baixa formal do Termo de Compromisso de Recuperação, a área degradada deve apresentar cobertura vegetal homogênea superior a 80%, estabilidade mecânica dos taludes e regeneração natural de espécies clímax sem voçorocamento ativo."
+                "title": "Critérios de quitação do PRAD no INEMA",
+                "text": "Para que o INEMA dê baixa formal no Termo de Compromisso de Recuperação, a área degradada deve apresentar cobertura vegetal homogênea superior a 80%, estabilidade mecânica dos taludes e regeneração natural de espécies clímax, sem voçorocamento ativo."
           },
           {
                 "_type": "block",
@@ -10007,7 +13707,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Comparativo Técnico e Financeiro: Bioengenharia vs. Concreto Projetado"
+                            "text": "Comparativo técnico e financeiro: bioengenharia e concreto projetado"
                       }
                 ]
           },
@@ -10017,7 +13717,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A substituição de métodos convencionais por engenharia viva gera benefícios operacionais indiscutíveis:"
+                            "text": "A substituição de métodos convencionais pela bioengenharia traz diferenças práticas em custo, drenagem e efeito sobre o entorno:"
                       }
                 ]
           },
@@ -10027,7 +13727,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Redução de Custos de até 60%: O custo de metro quadrado instalado de biomantas vegetadas com hidrossemeadura é consideravelmente inferior ao custo de telas metálicas ancoradas com concreto projetado."
+                            "text": "Custo de implantação: o metro quadrado de biomanta vegetada com hidrossemeadura costuma custar menos que o de tela metálica ancorada com concreto projetado. A diferença varia conforme a inclinação do talude, o acesso à frente de obra e o volume de material, e deve ser confirmada no orçamento de cada projeto."
                       }
                 ]
           },
@@ -10037,7 +13737,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Drenagem e Porosidade Natural: Enquanto o concreto aprisiona a água no interior do talude, gerando sobrepressão hidrostática que frequentemente rompe a estrutura, as raízes das plantas favorecem a infiltração lenta e a transpiração contínua."
+                            "text": "Drenagem e porosidade natural: o concreto pode aprisionar a água no interior do talude e gerar sobrepressão hidrostática capaz de romper a estrutura. As raízes, ao contrário, favorecem a infiltração lenta e a retirada contínua de água do solo pela transpiração das plantas."
                       }
                 ]
           },
@@ -10047,7 +13747,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Conforto Térmico e Microclima: A cobertura vegetal reduz em até 15 °C a temperatura da superfície da encosta, permitindo o retorno de insetos polinizadores, aves e pequenos animais silvestres."
+                            "text": "Conforto térmico e microclima: a cobertura vegetal reduz em até 15 °C a temperatura da superfície da encosta e favorece o retorno de insetos polinizadores, aves e pequenos animais silvestres."
                       }
                 ]
           },
@@ -10057,7 +13757,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Principais Soluções e Técnicas Vivas de Bioengenharia"
+                            "text": "Principais técnicas de bioengenharia"
                       }
                 ]
           },
@@ -10067,7 +13767,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A seleção da intervenção correta depende da inclinação do talude, tipo de solo (argiloso, arenoso ou regolito) e regime pluviométrico local:"
+                            "text": "A escolha da intervenção depende da inclinação do talude, do tipo de solo (argiloso, arenoso ou regolito) e do regime de chuvas local:"
                       }
                 ]
           },
@@ -10077,7 +13777,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Hidrossemeadura Mecanizada de Alta Performance"
+                            "text": "1. Hidrossemeadura mecanizada"
                       }
                 ]
           },
@@ -10087,7 +13787,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Aplicação hidropneumática pressurizada de calda ecológica sobre o terreno:"
+                            "text": "Aplicação hidropneumática, sob pressão, de uma calda com sementes e insumos sobre o terreno:"
                       }
                 ]
           },
@@ -10097,7 +13797,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Composição da calda: Água, fertilizantes de liberação lenta, condicionadores de solo, fixadores poliméricos, inoculantes de micorrizas e sementes de espécies pioneiras."
+                            "text": "Composição da calda: água, fertilizantes de liberação lenta, condicionadores de solo, fixadores poliméricos, inoculantes de micorrizas e sementes de espécies pioneiras. O fixador mantém a mistura aderida ao talude até a germinação."
                       }
                 ]
           },
@@ -10107,7 +13807,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Espécies empregadas: Mix calibrado de gramíneas de enraizamento profundo fasciculado (como Capim Vetiver e Braquiárias) associadas a leguminosas fixadoras de nitrogênio (Crotalária e Feijão-de-porco)."
+                            "text": "Espécies empregadas: mistura calibrada de gramíneas de enraizamento profundo e fasciculado (como capim-vetiver e braquiárias) com leguminosas fixadoras de nitrogênio (crotalária e feijão-de-porco). As gramíneas cobrem o solo em pouco tempo e as leguminosas enriquecem o substrato para as espécies que se instalam depois."
                       }
                 ]
           },
@@ -10117,7 +13817,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Biomantas Antierosivas e Telas de Fibra de Coco"
+                            "text": "2. Biomantas antierosivas e telas de fibra de coco"
                       }
                 ]
           },
@@ -10137,7 +13837,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Função imediata: Protegem o solo contra o impacto direto das gotas de chuva (efeito splash) e contra a força de arraste das enxurradas superficiais."
+                            "text": "Proteção desde a instalação: protegem o solo contra o impacto direto das gotas de chuva (efeito splash) e contra a força de arraste das enxurradas superficiais."
                       }
                 ]
           },
@@ -10147,7 +13847,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Degradabilidade programada: As biomantas resistem de 24 a 36 meses em campo, tempo mais do que suficiente para que o sistema radicular das plantas se estabeleça e assuma a sustentação geotécnica definitiva da encosta."
+                            "text": "Degradação programada: as biomantas resistem de 24 a 36 meses em campo, prazo suficiente para que o sistema radicular das plantas se estabeleça e assuma a sustentação da encosta."
                       }
                 ]
           },
@@ -10157,7 +13857,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Biorretentores, Fascionas e Palissadas Vivas"
+                            "text": "3. Biorretentores, fascinas e palissadas vivas"
                       }
                 ]
           },
@@ -10177,7 +13877,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Feixes de galhos vivos que enraízam diretamente no solo, funcionando como microbarragens naturais dissipadoras de energia."
+                            "text": "Feixes de galhos vivos que enraízam no solo e funcionam como pequenas barragens naturais, dissipando a energia da água que escoa pelo talude."
                       }
                 ]
           },
@@ -10187,15 +13887,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Retenção de sedimentos carreados pelas chuvas, formando pequenos degraus planos que facilitam a fixação de novas mudas florestais."
+                            "text": "Retenção dos sedimentos carreados pelas chuvas, formando pequenos degraus planos que facilitam a fixação de novas mudas florestais."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Uso Estratégico do Capim Vetiver (Chrysopogon zizanioides)",
-                "text": "As raízes do Capim Vetiver atingem até 4 metros de profundidade em dois anos, possuindo resistência à tração equivalente a 1/6 da resistência do aço macio, funcionando como verdadeiros grampos vivos de solo."
+                "title": "Uso do capim-vetiver (Chrysopogon zizanioides)",
+                "text": "As raízes do capim-vetiver atingem até 4 metros de profundidade em dois anos e têm resistência à tração equivalente a 1/6 da resistência do aço macio, funcionando como grampos vivos no solo."
           },
           {
                 "_type": "block",
@@ -10203,7 +13903,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Manejo e Reutilização do Topsoil Resgatado na ASV"
+                            "text": "Manejo e reutilização da camada superficial do solo resgatada na ASV"
                       }
                 ]
           },
@@ -10220,7 +13920,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A camada superficial de solo orgânico (topsoil) raspada durante a implantação da obra e mapeada no "
+                            "text": "A camada superficial do solo, rica em matéria orgânica, raspada durante a implantação da obra e mapeada no "
                       },
                       {
                             "_type": "span",
@@ -10231,7 +13931,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é a maior aliada da bioengenharia. Espalhar uma camada de 5 a 10 cm de topsoil sob as biomantas acelera o pegamento vegetal em até 300%, pois o banco de sementes natural da flora baiana já está plenamente adaptado ao regime pluviométrico regional."
+                            "text": ", é um dos principais insumos da bioengenharia. Espalhar uma camada de 5 a 10 cm desse material sob as biomantas acelera o pegamento vegetal em até 300%, porque o banco de sementes natural da flora baiana já está adaptado ao regime de chuvas da região. Além das sementes, essa camada traz matéria orgânica e microrganismos que o subsolo exposto pela terraplenagem não tem."
                       }
                 ]
           },
@@ -10241,7 +13941,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Protocolo de Monitoramento e Manutenção até a Quitação do PRAD"
+                            "text": "Protocolo de monitoramento e manutenção até a quitação do PRAD"
                       }
                 ]
           },
@@ -10251,7 +13951,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Anjos Brandão aplica um protocolo sistemático de acompanhamento em campo:"
+                            "text": "A Anjos Brandão acompanha a área em campo com uma rotina definida até a baixa do PRAD:"
                       }
                 ]
           },
@@ -10261,7 +13961,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Inspeções pós-chuvas fortes para detecção precoce de canaletas de erosão laminar e recomposição localizada."
+                            "text": "Inspeções após chuvas fortes, para identificar sulcos de erosão logo no início e fazer a recomposição localizada."
                       }
                 ]
           },
@@ -10271,7 +13971,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Adubação de cobertura foliar aos 60 e 120 dias para estimular o crescimento radicular profundo."
+                            "text": "Adubação de cobertura foliar aos 60 e 120 dias, para estimular o crescimento radicular profundo."
                       }
                 ]
           },
@@ -10281,7 +13981,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Controle preventivo de formigas cortadeiras e espécies invasoras que possam sufocar as plântulas nativas."
+                            "text": "Controle preventivo de formigas cortadeiras e de espécies invasoras que possam sufocar as plântulas nativas."
                       }
                 ]
           },
@@ -10291,7 +13991,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Elaboração de laudos fotográficos comparativos com Anotação de Responsabilidade Técnica (ART) para protocolo no SEIA."
+                            "text": "Elaboração de laudos fotográficos comparativos, com Anotação de Responsabilidade Técnica (ART), para protocolo no SEIA."
                       }
                 ]
           },
@@ -10301,7 +14001,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recupere suas Áreas Degradadas com a Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua em bioengenharia e PRAD"
                       }
                 ]
           },
@@ -10339,7 +14039,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " dimensiona projetos executivos completos de bioengenharia de solos, hidrossemeadura e recuperação de cavas minerais em toda a Bahia. Integre a recuperação do seu empreendimento com nossos serviços em "
+                            "text": " elabora projetos executivos de bioengenharia de solos, hidrossemeadura e recuperação de cavas de mineração na Bahia, que podem ser integrados aos serviços de "
                       },
                       {
                             "_type": "span",
@@ -10350,7 +14050,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e consulte nossa seção de "
+                            "text": ". Outros conteúdos estão na seção de "
                       },
                       {
                             "_type": "span",
@@ -10361,7 +14061,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para obter a quitação definitiva do seu PRAD."
+                            "text": "."
                       }
                 ]
           },
@@ -10371,7 +14071,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Bioengenharia de Solos (FAQ)"
+                            "text": "Perguntas frequentes sobre bioengenharia de solos (FAQ)"
                       }
                 ]
           },
@@ -10391,7 +14091,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Em taludes puramente rochosos ou com inclinações próximas a 90°, a bioengenharia pura não é aplicável isoladamente. Nesses casos, utiliza-se a bioengenharia mista ou solo grampeado verde, combinando chumbadores metálicos e telas com hidrossemeadura especial de alta aderência."
+                            "text": "Em taludes puramente rochosos ou com inclinações próximas a 90°, a bioengenharia não é aplicável isoladamente. Nesses casos, utiliza-se a bioengenharia mista ou solo grampeado verde, que combina chumbadores metálicos e telas com hidrossemeadura de alta aderência."
                       }
                 ]
           },
@@ -10411,7 +14111,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se iniciar a aplicação nas primeiras semanas do período de chuvas da região (outono/inverno no Litoral e primavera/verão no Oeste e Centro da Bahia), aproveitando a umidade natural para dispensar caminhões-pipa de irrigação artificial."
+                            "text": "Recomenda-se iniciar a aplicação nas primeiras semanas do período chuvoso da região (outono e inverno no Litoral; primavera e verão no Oeste e no Centro da Bahia), aproveitando a umidade natural para dispensar a irrigação com caminhões-pipa."
                       }
                 ]
           },
@@ -10431,7 +14131,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A proteção física inicial contra erosão é imediata com a fixação da biomanta. A estabilidade biológica plena é consolidada entre 6 e 12 meses após a germinação das sementes, quando o manto de raízes atinge profundidade superior a 1 metro."
+                            "text": "A proteção física contra erosão começa com a fixação da biomanta. A estabilidade biológica plena se consolida entre 6 e 12 meses após a germinação das sementes, quando o manto de raízes ultrapassa 1 metro de profundidade."
                       }
                 ]
           },
@@ -10451,22 +14151,66 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O abandono do PRAD configura infração grave com execução judicial da caução financeira depositada no INEMA, arbitramento de multas diárias e inclusão dos sócios da empresa no Cadastro de Inadimplentes e Impedidos de Licitar do Estado da Bahia."
+                            "text": "O abandono do PRAD é descumprimento de condicionante e da obrigação legal de recuperar a área degradada. O empreendedor fica sujeito a autuação e multas pelo INEMA e à cobrança judicial da recuperação."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Bioengenharia de Solos e PRAD na Bahia | Anjos Brandão",
+      metaTitle: "Bioengenharia de solos e PRAD na Bahia | Anjos Brandão",
       metaDescription: "Conheça técnicas de bioengenharia de solos e PRAD para estabilização de taludes na Bahia. Biomantas e hidrossemeadura no INEMA. Fale conosco.",
       keywords: ["bioengenharia de solos e PRAD","estabilizacao de taludes bahia","hidrossemeadura mecanizada inema","biomantas fibra de coco prad","recuperacao de cavas mineracao","capim vetiver contencao de encostas"],
     },
   },
   {
     _id: 'post-17',
-    title: "PCA e RCA no Licenciamento de Mineração e Indústria no INEMA: Como Antecipar a LI",
+    title: "Mineração e indústria na Bahia precisam de RCA na LP e de PCA na LI",
     slug: "pca-rca-licenciamento-mineracao-industria-inema",
-    excerpt: "Elaboração técnica de PCA e RCA no INEMA para mineradoras e indústrias na Bahia. Controle de emissões e efluentes para destravar LI. Fale com a equipe.",
+    excerpt: "Elaboração de PCA e RCA no INEMA para mineradoras e indústrias na Bahia: controle de emissões, efluentes e pilhas de estéril exigido para a LI.",
     publishedAt: '2026-10-04T23:00:10.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -10500,7 +14244,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e grandes complexos fabris na Bahia é a etapa crítica que determina se o cronograma de implantação física do projeto sairá do papel no prazo previsto ou ficará paralisado por exigências infindáveis no SEIA. O setor minerário e industrial baiano, com destaque para a extração de ferro, ouro, níquel, rochas ornamentais e indústrias de transformação química, demanda rigor absoluto na concepção dos estudos ambientais."
+                            "text": " e para complexos industriais na Bahia define se a implantação do projeto seguirá o cronograma previsto ou ficará parada em pedidos de complementação no SEIA. A mineração baiana, com destaque para ferro, ouro, níquel e rochas ornamentais, e as indústrias de transformação química exigem estudos ambientais bem fundamentados desde a concepção do projeto."
                       }
                 ]
           },
@@ -10517,7 +14261,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Erros conceituais no dimensionamento de bacias de decantação, no controle de poeira e na caracterização de pilhas de estéril geram indeferimentos sumários e adiam a emissão da Licença de Instalação (LI). Conheça as fases do "
+                            "text": "Erros no dimensionamento de bacias de decantação, no controle de poeira e na caracterização de pilhas de estéril levam a indeferimentos e adiam a emissão da Licença de Instalação (LI). Conheça as fases do "
                       },
                       {
                             "_type": "span",
@@ -10528,7 +14272,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e saiba como antecipar os estudos executivos para destravar suas obras."
+                            "text": " e veja como antecipar os estudos executivos para não atrasar as obras."
                       }
                 ]
           },
@@ -10538,7 +14282,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Qual a Diferença Crucial entre o RCA e o PCA no INEMA?"
+                            "text": "Qual a diferença entre o RCA e o PCA no INEMA?"
                       }
                 ]
           },
@@ -10548,7 +14292,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Relatório de Controle Ambiental (RCA) é o estudo de diagnóstico exigido na fase de Licença Prévia (LP) para atestar a viabilidade locacional, enquanto o Plano de Controle Ambiental (PCA) é o projeto de engenharia executiva exigido na Licença de Instalação (LI) para detalhar as medidas mitigadoras na Bahia."
+                            "text": "O Relatório de Controle Ambiental (RCA) é o estudo de diagnóstico exigido na fase de Licença Prévia (LP) para atestar a viabilidade locacional, enquanto o Plano de Controle Ambiental (PCA) é o projeto de engenharia executiva exigido na Licença de Instalação (LI) para detalhar as medidas mitigadoras. Em termos práticos, o RCA identifica os impactos e o PCA mostra, com projeto e cálculo, como cada um deles será controlado."
                       }
                 ]
           },
@@ -10565,7 +14309,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Essa sistemática é orientada pela Resolução CONAMA nº 237/1997, pela Lei Estadual da Bahia nº 10.431/2006 e pelo Decreto Estadual nº 14.024/2012. Ambos os documentos devem estar articulados ao "
+                            "text": "Essa sistemática é orientada pela Resolução CONAMA nº 237/1997, pela Lei Estadual da Bahia nº 10.431/2006 e pelo Decreto Estadual nº 14.024/2012. Os dois documentos devem estar articulados ao "
                       },
                       {
                             "_type": "span",
@@ -10576,14 +14320,14 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e ao plano de lavra aprovado perante a Agência Nacional de Mineração (ANM)."
+                            "text": " e ao plano de lavra aprovado pela Agência Nacional de Mineração (ANM), para que as estruturas previstas no licenciamento ambiental coincidam com as da lavra."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Exigência Específica para Mineração e Indústria Classe 4 a 6",
+                "title": "Exigência específica para mineração e indústria classe 4 a 6",
                 "text": "Para atividades de médio e grande porte poluidor na Bahia, o INEMA exige que o PCA apresente projetos executivos com memorial de cálculo detalhado, plantas assinadas por responsáveis técnicos habilitados e Anotação de Responsabilidade Técnica (ART) do CREA."
           },
           {
@@ -10592,7 +14336,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estrutura e Conteúdo Mandatório do RCA (Fase de LP)"
+                            "text": "Estrutura e conteúdo obrigatório do RCA (fase de LP)"
                       }
                 ]
           },
@@ -10612,7 +14356,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Caracterização Geológica e Hidrogeológica: Estratigrafia da jazida mineral, permeabilidade do solo, profundidade do lençol freático e inventário de nascentes em um raio mínimo de 5 km."
+                            "text": "Caracterização geológica e hidrogeológica: estratigrafia da jazida mineral, permeabilidade do solo, profundidade do lençol freático e inventário de nascentes em um raio mínimo de 5 km."
                       }
                 ]
           },
@@ -10622,7 +14366,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Diagnóstico de Flora e Fauna Regional: Mapeamento de fragmentos de Mata Atlântica ou Caatinga, presença de cavernas e cavidades naturais subterrâneas protegidas pelo Decreto Federal nº 99.556/1990."
+                            "text": "Diagnóstico de flora e fauna regional: mapeamento de fragmentos de Mata Atlântica ou Caatinga e da presença de cavernas e cavidades naturais subterrâneas, protegidas pelo Decreto Federal nº 10.935/2022."
                       }
                 ]
           },
@@ -10632,7 +14376,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Matriz de Impactos Ambientais: Avaliação qualitativa e quantitativa dos impactos sobre a qualidade do ar, regimes hídricos e dinâmica socioeconômica dos municípios vizinhos."
+                            "text": "Matriz de impactos ambientais: avaliação qualitativa e quantitativa dos impactos sobre a qualidade do ar, os regimes hídricos e a dinâmica socioeconômica dos municípios vizinhos. A matriz cruza cada atividade do empreendimento com os componentes ambientais afetados e orienta quais programas o PCA precisará detalhar na fase seguinte."
                       }
                 ]
           },
@@ -10642,7 +14386,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Projetos Executivos que Devem Constar no PCA (Fase de LI)"
+                            "text": "Projetos executivos que devem constar no PCA (fase de LI)"
                       }
                 ]
           },
@@ -10652,7 +14396,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O PCA não é um relatório genérico, mas um caderno de engenharia com projetos executivos prontos para construção:"
+                            "text": "O PCA reúne projetos executivos prontos para construção, cada um com memorial de cálculo, plantas e responsável técnico:"
                       }
                 ]
           },
@@ -10662,7 +14406,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Sistema de Drenagem Pluvial e Bacias de Decantação de Sedimentos"
+                            "text": "1. Sistema de drenagem pluvial e bacias de decantação de sedimentos"
                       }
                 ]
           },
@@ -10672,7 +14416,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Controle rigoroso do arraste de sólidos suspensos totais (SST) para os rios da região:"
+                            "text": "Controle do arraste de sólidos suspensos totais (SST) para os rios da região:"
                       }
                 ]
           },
@@ -10682,7 +14426,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Canaletas de crista e pé de talude para segregação de águas limpas externas à cava."
+                            "text": "Canaletas de crista e de pé de talude, que separam as águas limpas externas à cava das águas que passam pelas áreas de lavra e precisam de tratamento."
                       }
                 ]
           },
@@ -10692,7 +14436,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dimensionamento hidrológico de bacias de decantação pelo método de Stokes, com tempo de detenção hidráulica adequado para retenção de partículas finas antes do vertimento."
+                            "text": "Dimensionamento hidrológico de bacias de decantação pelo método de Stokes, com tempo de detenção hidráulica adequado para reter partículas finas antes do vertimento. O método relaciona o tamanho da partícula à velocidade com que ela sedimenta, o que permite definir a área e o volume necessários da bacia."
                       }
                 ]
           },
@@ -10702,7 +14446,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Plano de Mitigação de Emissões Atmosféricas e Poeira Fugitiva"
+                            "text": "2. Plano de mitigação de emissões atmosféricas e poeira fugitiva"
                       }
                 ]
           },
@@ -10712,7 +14456,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Controle de material particulado (PTS e PM10) gerado pelo tráfego de caminhões fora-de-estrada e britagem:"
+                            "text": "Controle de material particulado (PTS e PM10) gerado pelo tráfego de caminhões fora de estrada e pela britagem:"
                       }
                 ]
           },
@@ -10722,7 +14466,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Aspersão automatizada de vias de transporte de minério com água ou aditivos químicos supressores de poeira."
+                            "text": "Aspersão automatizada das vias de transporte de minério com água ou aditivos supressores de poeira."
                       }
                 ]
           },
@@ -10732,7 +14476,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Enclausuramento de correias transportadoras, silos e britadores com instalação de filtros de manga e lavadores de gases."
+                            "text": "Enclausuramento de correias transportadoras, silos e britadores, com instalação de filtros de manga e lavadores de gases."
                       }
                 ]
           },
@@ -10742,7 +14486,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Plano de Monitoramento Sismográfico e Desmontes com Explosivos"
+                            "text": "3. Plano de monitoramento sismográfico e desmontes com explosivos"
                       }
                 ]
           },
@@ -10762,7 +14506,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Monitoramento com sismógrafos triaxiais de engenharia medindo a Velocidade de Partícula de Pico (VPP) e sobrepressão acústica (ruído) em atendimento estrito à norma ABNT NBR 9653."
+                            "text": "Monitoramento com sismógrafos triaxiais de engenharia, medindo a Velocidade de Partícula de Pico (VPP) e a sobrepressão acústica (ruído), em atendimento à norma ABNT NBR 9653."
                       }
                 ]
           },
@@ -10772,7 +14516,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Zoneamento de segurança perimetral para resguardar residências e comunidades vizinhas."
+                            "text": "Zoneamento de segurança perimetral para proteger residências e comunidades vizinhas."
                       }
                 ]
           },
@@ -10782,7 +14526,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Projeto de Estabilidade de Pilhas de Estéril e Bota-Foras"
+                            "text": "4. Projeto de estabilidade de pilhas de estéril e bota-foras"
                       }
                 ]
           },
@@ -10792,7 +14536,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estabilidade geotécnica permanente de depósitos de materiais não aproveitáveis:"
+                            "text": "Estabilidade geotécnica permanente dos depósitos de materiais não aproveitáveis:"
                       }
                 ]
           },
@@ -10812,15 +14556,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sistemas de drenagem interna de fundo com drenos de brita e geomantas para impedir liquefação por excesso de água."
+                            "text": "Sistemas de drenagem interna de fundo, com drenos de brita e geomantas, para impedir a liquefação por excesso de água."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "A armadilha dos estudos copiados de outras jazidas",
-                "text": "O corpo técnico do INEMA identifica com facilidade parâmetros hidrológicos e litológicos genéricos não compatíveis com a bacia hidrográfica do projeto. Estudos rejeitados retornam com exigências técnicas que paralisam o processo por mais de 12 meses no SEIA."
+                "title": "Estudos copiados de outras jazidas",
+                "text": "O corpo técnico do INEMA identifica com facilidade parâmetros hidrológicos e litológicos genéricos, incompatíveis com a bacia hidrográfica do projeto. Estudos nessas condições retornam com exigências técnicas que podem atrasar o processo em mais de 12 meses no SEIA."
           },
           {
                 "_type": "block",
@@ -10828,7 +14572,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Articulação com a Renovação da Licença de Operação (LO)"
+                            "text": "Articulação com a renovação da Licença de Operação (LO)"
                       }
                 ]
           },
@@ -10840,17 +14584,12 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "_key": "link_0",
                             "_type": "link",
                             "href": "/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema"
-                      },
-                      {
-                            "_key": "link_1",
-                            "_type": "link",
-                            "href": "/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao"
                       }
                 ],
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A eficácia dos programas executados durante a vigência do PCA será auditada na concessão e posterior "
+                            "text": "A eficácia dos programas executados durante a vigência do PCA será avaliada na concessão e na posterior "
                       },
                       {
                             "_type": "span",
@@ -10861,18 +14600,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Além disso, grandes plantas minerárias e químicas são submetidas à "
-                      },
-                      {
-                            "_type": "span",
-                            "text": "auditoria ambiental compulsória da Resolução CEPRAM nº 3.925/2009",
-                            "marks": [
-                                  "link_1"
-                            ]
-                      },
-                      {
-                            "_type": "span",
-                            "text": ", que checa o histórico operacional das bacias e filtros instalados."
+                            "text": ". Além disso, plantas minerárias e químicas devem manter o autocontrole ambiental exigido pelo art. 54 da Lei Estadual nº 10.431/2006, com sistemas que controlam e monitoram o desempenho das bacias e dos filtros instalados."
                       }
                 ]
           },
@@ -10882,7 +14610,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como a Consultoria Anjos Brandão Garante a Emissão da sua LI"
+                            "text": "Como a Anjos Brandão atua na elaboração de RCA e PCA"
                       }
                 ]
           },
@@ -10909,7 +14637,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A equipe multidisciplinar da "
+                            "text": "A equipe da "
                       },
                       {
                             "_type": "span",
@@ -10920,7 +14648,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " combina engenheiros de minas, civis, ambientais e geólogos com vivência comprovada nas particularidades do INEMA. Elaboramos estudos de alta densidade técnica, acompanhamos vistorias e integramos o PCA aos padrões de "
+                            "text": " reúne engenheiros de minas, civis e ambientais e geólogos com experiência nos procedimentos do INEMA, elabora os estudos, acompanha as vistorias e integra o PCA às práticas de "
                       },
                       {
                             "_type": "span",
@@ -10931,7 +14659,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Acesse nossa divisão de "
+                            "text": ". Outros conteúdos estão na área de "
                       },
                       {
                             "_type": "span",
@@ -10942,7 +14670,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e garanta sua licença no prazo contratual."
+                            "text": "."
                       }
                 ]
           },
@@ -10952,7 +14680,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre RCA e PCA no INEMA (FAQ)"
+                            "text": "Perguntas frequentes sobre RCA e PCA no INEMA (FAQ)"
                       }
                 ]
           },
@@ -10972,7 +14700,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Nem toda mineração exige EIA/RIMA. Jazidas de pequeno e médio porte, lavras a céu aberto de agregados para construção civil (areia, cascalho e brita) ou rochas ornamentais são licenciadas habitualmente mediante RCA e PCA, economizando tempo e recursos substanciais em relação ao rito do EIA/RIMA."
+                            "text": "Nem toda mineração exige EIA/RIMA. Jazidas de pequeno e médio porte, lavras a céu aberto de agregados para construção civil (areia, cascalho e brita) e de rochas ornamentais costumam ser licenciadas mediante RCA e PCA, com prazos e custos menores que os do rito do EIA/RIMA."
                       }
                 ]
           },
@@ -11012,7 +14740,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Qualquer alteração substancial na geometria da cava, localização das bacias de decantação ou pilhas de estéril deve ser formalmente comunicada ao INEMA através de um aditivo ao PCA, sob pena de autuação por alteração de projeto sem prévia autorização."
+                            "text": "Qualquer alteração substancial na geometria da cava, na localização das bacias de decantação ou das pilhas de estéril deve ser formalmente comunicada ao INEMA por meio de um aditivo ao PCA, sob pena de autuação por alteração de projeto sem autorização prévia."
                       }
                 ]
           },
@@ -11032,20 +14760,136 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Engenheiros de minas, engenheiros civis, ambientais, sanitaristas ou geólogos registrados no CREA, sendo obrigatória a anotação de responsabilidade técnica específica para cada programa do plano."
+                            "text": "Engenheiros de minas, civis, ambientais ou sanitaristas e geólogos registrados no CREA, sendo obrigatória a anotação de responsabilidade técnica específica para cada programa do plano."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=237"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 237/1997, licenciamento ambiental",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10935.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 10.935/2022, proteção das cavidades naturais subterrâneas",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "PCA e RCA no INEMA para Mineração na BA | Anjos Brandão",
-      metaDescription: "Elaboração de PCA e RCA no INEMA para mineradoras e indústrias na Bahia. Controle de emissões e efluentes para destravar a LI. Fale com a equipe.",
+      metaTitle: "PCA e RCA no INEMA para mineração na BA | Anjos Brandão",
+      metaDescription: "Elaboração de PCA e RCA no INEMA para mineradoras e indústrias na Bahia: controle de emissões, efluentes e projetos executivos exigidos na LI.",
       keywords: ["PCA e RCA no INEMA para mineração","licenciamento mineracao bahia seia","plano de controle ambiental pca inema","relatorio de controle ambiental rca bahia","bacias de decantacao mineracao","licenca de instalacao mineracao inema"],
     },
   },
   {
     _id: 'post-18',
-    title: "Logística Reversa e DMR no SINIR: Guia de Conformidade Legal para Geradores e Transportadores",
+    title: "Geradores de resíduos devem declarar a DMR no SINIR a cada trimestre",
     slug: "logistica-reversa-dmr-sinir-residuos-bahia",
     excerpt: "Gestão de logística reversa e declaração de DMR no SINIR na Bahia. Rastreabilidade com MTR online e conformidade com o INEMA. Solicite suporte técnico.",
     publishedAt: '2026-10-04T22:59:10.000Z',
@@ -11070,7 +14914,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A implementação estruturada de "
+                            "text": "A implementação de "
                       },
                       {
                             "_type": "span",
@@ -11081,7 +14925,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " (Declaração de Movimentação de Resíduos) tornou-se uma obrigação legal inadiável para indústrias, construtoras, importadores e distribuidores em todo o território da Bahia. Com o cruzamento eletrônico em tempo real entre as bases de dados do INEMA, Ministério Público e Ministério do Meio Ambiente, empresas que não comprovam documentalmente a destinação final de seus resíduos e embalagens enfrentam bloqueios cadastrais imediatos e multas pecuniárias gravíssimas."
+                            "text": " (Declaração de Movimentação de Resíduos) é obrigação legal para indústrias, construtoras, importadores e distribuidores em todo o território da Bahia. Empresas que não comprovam documentalmente a destinação final de seus resíduos e embalagens ficam sujeitas a autuação e multa pelos órgãos ambientais."
                       }
                 ]
           },
@@ -11098,7 +14942,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O tempo dos controles em planilhas manuais e recibos em papel acabou em definitivo. Todo o ciclo de vida dos materiais perigosos e recicláveis deve ser auditado digitalmente. Conheça as bases do nosso "
+                            "text": "Com a Portaria MMA nº 280/2020, o Manifesto de Transporte de Resíduos (MTR) emitido no SINIR passou a ser obrigatório em todo o país, e o caminho dos resíduos perigosos e recicláveis, do gerador ao destinador, passou a ser registrado eletronicamente. O manifesto manual fica reservado a situações de indisponibilidade do sistema, como documento provisório. Conheça o nosso "
                       },
                       {
                             "_type": "span",
@@ -11109,7 +14953,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e garanta que sua empresa cumpra todas as metas legais de reciclagem."
+                            "text": ", que organiza essas obrigações dentro do plano de resíduos da empresa."
                       }
                 ]
           },
@@ -11119,7 +14963,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É a DMR no SINIR e Como Funciona a Logística Reversa?"
+                            "text": "O que é a DMR no SINIR e como funciona a logística reversa?"
                       }
                 ]
           },
@@ -11129,7 +14973,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Declaração de Movimentação de Resíduos (DMR) é o documento eletrônico semestral emitido no Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos (SINIR) que consolida a quantidade e destinação de resíduos gerados, transportados e recebidos na Bahia."
+                            "text": "A Declaração de Movimentação de Resíduos (DMR) é o documento eletrônico trimestral emitido no Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos (SINIR) que consolida a quantidade e a destinação dos resíduos gerados, transportados e recebidos na Bahia."
                       }
                 ]
           },
@@ -11146,7 +14990,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A obrigatoriedade decorre diretamente da Política Nacional de Resíduos Sólidos (Lei Federal nº 12.305/2010), do Decreto Federal nº 10.936/2022 e da Portaria MMA nº 280/2020, recepcionada no âmbito estadual pelo INEMA. A DMR funciona como a declaração de imposto de renda dos resíduos: ela cruza os dados dos "
+                            "text": "A obrigatoriedade decorre da Política Nacional de Resíduos Sólidos (Lei Federal nº 12.305/2010), do Decreto Federal nº 10.936/2022 e da Portaria MMA nº 280/2020, recepcionada no âmbito estadual pelo INEMA. Na prática, a DMR reúne os dados dos "
                       },
                       {
                             "_type": "span",
@@ -11157,15 +15001,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " com os Certificados de Destinação Final (CDF) emitidos pelas empresas receptoras."
+                            "text": " emitidos no trimestre e os confronta com os Certificados de Destinação Final (CDF) emitidos pelas empresas receptoras. Se um MTR não tiver o CDF correspondente, a carga aparece como pendente na declaração."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Prazos Mandatórios da DMR no SINIR",
-                "text": "A DMR semestral deve ser transmitida eletronicamente no portal do SINIR até o dia 30 de julho (referente às operações de 1º de janeiro a 30 de junho) e até 30 de janeiro (referente ao período de 1º de julho a 31 de dezembro). O atraso impede a emissão de novos MTRs e bloqueia o transporte de cargas."
+                "title": "Prazos da DMR no SINIR",
+                "text": "A DMR de cada trimestre é enviada no mês seguinte ao fim do período: de 1º a 30 de abril (1º trimestre), de 1º a 31 de julho (2º trimestre), de 1º a 31 de outubro (3º trimestre) e de 1º a 31 de janeiro (4º trimestre). O envio fora do prazo caracteriza descumprimento de obrigação ambiental e sujeita a empresa a autuação."
           },
           {
                 "_type": "block",
@@ -11173,7 +15017,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cadeias Prioritárias e Obrigatórias de Logística Reversa na Bahia"
+                            "text": "Cadeias prioritárias e obrigatórias de logística reversa na Bahia"
                       }
                 ]
           },
@@ -11183,7 +15027,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A legislação brasileira estabelece sistemas obrigatórios de logística reversa independentes do serviço público de limpeza urbana:"
+                            "text": "A legislação brasileira estabelece sistemas obrigatórios de logística reversa, independentes do serviço público de limpeza urbana:"
                       }
                 ]
           },
@@ -11193,7 +15037,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Óleos Lubrificantes Usados ou Contaminados (OLUC) e Embalagens Plásticas"
+                            "text": "1. Óleos lubrificantes usados ou contaminados (OLUC) e embalagens plásticas"
                       }
                 ]
           },
@@ -11203,7 +15047,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos de altíssima periculosidade e toxicidade para os recursos hídricos:"
+                            "text": "Resíduos perigosos, com alto potencial de contaminação dos recursos hídricos:"
                       }
                 ]
           },
@@ -11213,7 +15057,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Meta mandatória de recolhimento: Todo gerador (oficinas mecânicas, transportadoras, canteiros de obras com frotas pesadas) deve entregar 100% do óleo usado a rerrefinadores autorizados pela ANP em cumprimento à Resolução CONAMA nº 362/2005."
+                            "text": "Obrigação de destinação: todo gerador (oficinas mecânicas, transportadoras, canteiros de obras com frotas pesadas) deve destinar todo o óleo lubrificante usado à coleta autorizada, entregando-o a coletor autorizado pela ANP, que o encaminha ao rerrefino, conforme a Resolução CONAMA nº 362/2005."
                       }
                 ]
           },
@@ -11223,7 +15067,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Embalagens plásticas contaminadas: Devem ser desvinculadas do lixo comum e enviadas para usinas de reciclagem licenciadas com emissão de MTR específico."
+                            "text": "Embalagens plásticas contaminadas: devem ser separadas do lixo comum e enviadas a recicladoras licenciadas, com emissão de MTR específico."
                       }
                 ]
           },
@@ -11233,7 +15077,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Baterias Chumbo-Ácido e Pilhas Industriais"
+                            "text": "2. Baterias chumbo-ácido e pilhas industriais"
                       }
                 ]
           },
@@ -11243,7 +15087,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos químicos pesados sujeitos a normas severas da Resolução CONAMA nº 401/2008:"
+                            "text": "Resíduos com metais pesados, regidos pela Resolução CONAMA nº 401/2008:"
                       }
                 ]
           },
@@ -11253,7 +15097,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Logística reversa 1:1: Revendedores, frotistas e mineradoras devem devolver aos fabricantes ou importadores volume equivalente de baterias inservíveis para recuperação do chumbo."
+                            "text": "Recebimento no ponto de venda: a resolução obriga os estabelecimentos que comercializam baterias chumbo-ácido a recebê-las dos usuários e a repassá-las aos fabricantes ou importadores, para reciclagem e recuperação do chumbo. Frotistas e mineradoras que substituem baterias devolvem as inservíveis por esse canal."
                       }
                 ]
           },
@@ -11263,7 +15107,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Pneus Inservíveis de Crotas e Equipamentos Pesados"
+                            "text": "3. Pneus inservíveis de frotas e equipamentos pesados"
                       }
                 ]
           },
@@ -11283,7 +15127,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Destinação ambientalmente adequada: Trituração para asfalto-borracha, coprocessamento em fornos de clínquer ou granulação para solados e pisos absorventes."
+                            "text": "Destinação ambientalmente adequada: trituração para asfalto-borracha, coprocessamento em fornos de clínquer ou granulação para solados e pisos absorventes."
                       }
                 ]
           },
@@ -11293,7 +15137,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Embalagens de Tintas, Solventes, Desmoldantes e Defensivos Agrícolas"
+                            "text": "4. Embalagens de tintas, solventes, desmoldantes e defensivos agrícolas"
                       }
                 ]
           },
@@ -11313,15 +15157,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Tríplice lavagem obrigatória e devolução a postos de recolhimento credenciados do sistema inPEV (Instituto Nacional de Processamento de Embalagens Vazias)."
+                            "text": "Tríplice lavagem obrigatória das embalagens de defensivos e devolução a postos de recebimento credenciados do sistema inPEV (Instituto Nacional de Processamento de Embalagens Vazias)."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Responsabilidade Objetiva e Solidária do Gerador",
-                "text": "A terceirização do transporte não transfere a responsabilidade ambiental. Se um transportador clandestino despejar resíduos perigosos em rios ou terrenos baldios, a empresa geradora responde solidariamente por todo o passivo e danos na esfera cível e criminal."
+                "title": "Responsabilidade objetiva e solidária do gerador",
+                "text": "A terceirização do transporte não transfere a responsabilidade ambiental. Se um transportador clandestino despejar resíduos perigosos em rios ou terrenos baldios, a empresa geradora responde solidariamente pela reparação dos danos e pode ser responsabilizada também nas esferas administrativa e criminal."
           },
           {
                 "_type": "block",
@@ -11329,7 +15173,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Evitar Discrepâncias de Balanço de Massa na DMR"
+                            "text": "Como evitar discrepâncias de balanço de massa na DMR"
                       }
                 ]
           },
@@ -11339,7 +15183,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O maior motivo de bloqueio cadastral e fiscalização pelo INEMA são as inconsistências de dados na plataforma:"
+                            "text": "As inconsistências de dados na plataforma estão entre os motivos mais comuns de questionamento pela fiscalização do INEMA:"
                       }
                 ]
           },
@@ -11349,7 +15193,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cruzamento de peso líquido: A quantidade declarada no MTR de expedição pelo gerador deve bater rigorosamente com o peso aferido na balança do destinador final informada no CDF."
+                            "text": "Cruzamento de peso líquido: a quantidade declarada pelo gerador no MTR de expedição deve coincidir com o peso aferido na balança do destinador final e informado no CDF."
                       }
                 ]
           },
@@ -11359,7 +15203,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Códigos IBAMA e NBR 10.004 compatíveis: Utilizar a classificação correta dos resíduos (Classe I - Perigosos vs. Classe II - Não perigosos)."
+                            "text": "Códigos IBAMA e NBR 10.004 compatíveis: a classificação dos resíduos (Classe I, perigosos, ou Classe II, não perigosos) deve ser a mesma no MTR, no CDF e na DMR."
                       }
                 ]
           },
@@ -11369,7 +15213,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Baixa tempestiva de manifestos: O receptor tem prazo limite de até 30 dias após o recebimento para emitir o CDF no sistema eletrônico."
+                            "text": "Baixa tempestiva de manifestos: o receptor tem prazo de até 30 dias após o recebimento para emitir o CDF no sistema eletrônico."
                       }
                 ]
           },
@@ -11379,7 +15223,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se a realização de uma conciliação mensal interna comparando as notas fiscais de expedição com os relatórios emitidos pelo SINIR, evitando que cargas movimentadas fiquem pendentes de validação no fechamento semestral da DMR."
+                            "text": "Recomenda-se uma conciliação mensal interna, comparando as notas fiscais de expedição com os relatórios emitidos pelo SINIR, para que nenhuma carga movimentada fique pendente de validação no fechamento trimestral da DMR. Corrigir a divergência no mês em que ela ocorre é mais simples do que reconstituir o histórico de seis meses às vésperas do prazo."
                       }
                 ]
           },
@@ -11389,7 +15233,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Integração com a Economia Circular e a Redução de Custos"
+                            "text": "Integração com a economia circular e a redução de custos"
                       }
                 ]
           },
@@ -11411,7 +15255,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Empresas inteligentes utilizam os dados consolidados da DMR para mapear desperdícios operacionais e implantar programas de "
+                            "text": "Os dados consolidados da DMR mostram onde a operação gera mais resíduo e servem de base para programas de "
                       },
                       {
                             "_type": "span",
@@ -11422,7 +15266,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Reduzir a geração na fonte e valorizar subprodutos diminui drasticamente a fatura de transporte rodoviário de resíduos e atrai a simpatia dos analistas de "
+                            "text": ". Reduzir a geração na fonte e aproveitar subprodutos diminui o volume transportado e, com ele, o custo de frete e destinação, além de demonstrar desempenho ambiental nos processos de "
                       },
                       {
                             "_type": "span",
@@ -11443,7 +15287,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Suporte Especializado em Resíduos com a Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua na gestão de resíduos"
                       }
                 ]
           },
@@ -11476,18 +15320,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " realiza o saneamento cadastral de empresas no SINIR, monitora a emissão diária de MTRs, elabora a DMR semestral e audita destinadores finais em toda a Bahia. Explore nossa seção técnica sobre "
+                            "text": " faz a regularização cadastral de empresas no SINIR, acompanha a emissão de MTRs, elabora a DMR trimestral e avalia destinadores finais na Bahia. Outros conteúdos estão na seção sobre "
                       },
                       {
                             "_type": "span",
-                            "text": "gestão de resíduos sólidos e compliance",
+                            "text": "gestão de resíduos sólidos e conformidade",
                             "marks": [
                                   "link_1"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " para manter suas operações em conformidade plena perante os órgãos de controle."
+                            "text": "."
                       }
                 ]
           },
@@ -11497,7 +15341,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Logística Reversa e DMR no SINIR (FAQ)"
+                            "text": "Perguntas frequentes sobre logística reversa e DMR no SINIR (FAQ)"
                       }
                 ]
           },
@@ -11517,7 +15361,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Todas as empresas sujeitas à elaboração de PGRS (indústrias, construtoras, mineradoras, portos, hospitais e grandes geradores comerciais) são legalmente obrigadas a emitir a DMR semestral no SINIR."
+                            "text": "Todas as empresas sujeitas à elaboração de PGRS (indústrias, construtoras, mineradoras, portos, hospitais e grandes geradores comerciais) são obrigadas a emitir a DMR trimestral no SINIR."
                       }
                 ]
           },
@@ -11537,7 +15381,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A empresa fica imediatamente bloqueada para emitir novos MTRs no SINIR, o que inviabiliza legalmente a saída de qualquer resíduo de sua planta, além de ficar sujeita a auto de infração ambiental com multas de R$ 5.000,00 a R$ 50.000,00 por descumprimento de obrigação acessória."
+                            "text": "A empresa fica em situação irregular e sujeita a auto de infração ambiental, com multas de R$ 5.000,00 a R$ 50.000,00 por descumprimento de obrigação acessória."
                       }
                 ]
           },
@@ -11557,7 +15401,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O MTR (Manifesto de Transporte de Resíduos) é o documento individual que acompanha cada carga de resíduo desde a expedição no gerador até o portão do destinador. A DMR (Declaração de Movimentação de Resíduos) é o relatório semestral consolidado que resume todas as transações de MTR ocorridas no período."
+                            "text": "O MTR (Manifesto de Transporte de Resíduos) é o documento individual que acompanha cada carga de resíduo desde a expedição no gerador até o portão do destinador. A DMR (Declaração de Movimentação de Resíduos) é o relatório trimestral consolidado que resume todas as movimentações registradas em MTR no período."
                       }
                 ]
           },
@@ -11580,19 +15424,207 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": "O estado da Bahia utiliza o SINIR federal em cooperação com o INEMA. Toda a movimentação de MTR e DMR deve ser realizada na plataforma unificada do SINIR/MMA."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.gov.br/pt-br/servicos/obter-a-declaracao-de-movimentacao-de-residuos-dmr"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Declaração de Movimentação de Resíduos (DMR): emissão e prazos por trimestre",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (gov.br, Ministério do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/06/2020&jornal=515&pagina=95"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria MMA nº 280/2020, Manifesto de Transporte de Resíduos (MTR) nacional",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial da União)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.305/2010, Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10936.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 10.936/2022, regulamento da Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=457"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 362/2005, óleo lubrificante usado ou contaminado",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=570"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 401/2008, pilhas e baterias",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=597"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 416/2009, pneus inservíveis",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Logística Reversa e DMR no SINIR na BA | Anjos Brandão",
+      metaTitle: "Logística reversa e DMR no SINIR na BA | Anjos Brandão",
       metaDescription: "Gestão de logística reversa e DMR no SINIR na Bahia. Rastreabilidade com MTR online e conformidade com o INEMA. Solicite consultoria especializada.",
       keywords: ["logística reversa e DMR no SINIR","declaracao movimentacao residuos sinir bahia","MTR online certificado cdf inema","gestao de oleo lubrificante oluc","pnrs logistica reversa embalagens","fiscalizacao residuos solidos inema"],
     },
   },
   {
     _id: 'post-19',
-    title: "Monitoramento e Afugentamento de Fauna em Linhas de Transmissão (LT): Faixas de Servidão",
+    title: "Linhas de transmissão exigem afugentamento e monitoramento de fauna no licenciamento",
     slug: "monitoramento-afugentamento-fauna-linhas-transmissao-inema",
-    excerpt: "Monitore a fauna em linhas de transmissão na Bahia com rigor. Protocolos de afugentamento, avifauna e cumprimento de condicionantes do INEMA. Saiba mais.",
+    excerpt: "Monitoramento de fauna em linhas de transmissão na Bahia: protocolos de afugentamento, avifauna e cumprimento de condicionantes do INEMA.",
     publishedAt: '2026-10-04T22:58:10.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -11626,7 +15658,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " constituem um dos requisitos de maior rigor técnico e sensibilidade ecológica exigidos pelo INEMA e pelo IBAMA no licenciamento de infraestruturas do setor elétrico. Com o vertiginoso avanço das linhas de alta tensão (230 kV e 500 kV) destinadas a escoar a energia de parques eólicos e solares do semiárido baiano até a rede básica nacional, a abertura de centenas de quilômetros de faixas de servidão impõe desafios monumentais à conservação biológica."
+                            "text": " estão entre as exigências técnicas mais detalhadas do INEMA e do IBAMA no licenciamento de infraestrutura do setor elétrico. Com a expansão das linhas de alta tensão (230 kV e 500 kV) que escoam a energia de parques eólicos e solares do semiárido baiano até a rede básica nacional, a abertura de centenas de quilômetros de faixas de servidão gera impactos relevantes sobre a fauna."
                       }
                 ]
           },
@@ -11643,7 +15675,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A intervenção linear sobre ecossistemas frágeis de Caatinga e Cerrado exige intervenções coordenadas de afugentamento prévio durante a supressão e prevenção contínua de colisões fatais de aves contra cabos elétricos. Acesse nosso "
+                            "text": "A intervenção linear sobre áreas de Caatinga e Cerrado exige afugentamento prévio durante a supressão e prevenção contínua de colisões de aves com os cabos. Conheça nosso "
                       },
                       {
                             "_type": "span",
@@ -11654,7 +15686,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para blindar suas obras lineares de energia contra notificações e atrasos de licenciamento."
+                            "text": ", que planeja essas atividades de acordo com as condicionantes da licença e o cronograma da obra."
                       }
                 ]
           },
@@ -11664,7 +15696,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É o Programa de Fauna em Linhas de Transmissão?"
+                            "text": "O que é o programa de fauna em linhas de transmissão?"
                       }
                 ]
           },
@@ -11674,7 +15706,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Programa de Monitoramento e Manejo de Fauna em Linhas de Transmissão é o conjunto de protocolos científicos executados por equipes de biólogos para afugentar, resgatar e monitorar animais silvestres durante a implantação e operação de corredores elétricos na Bahia."
+                            "text": "O Programa de Monitoramento e Manejo de Fauna em Linhas de Transmissão é o conjunto de protocolos científicos executados por equipes de biólogos para afugentar, resgatar e monitorar animais silvestres durante a implantação e a operação de linhas de transmissão na Bahia."
                       }
                 ]
           },
@@ -11691,7 +15723,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As diretrizes normativas são fundamentadas na Lei Federal nº 5.197/1967 (Proteção à Fauna), na Lei Estadual da Bahia nº 10.431/2006 e nas condicionantes específicas da Licença de Instalação (LI) e Licença de Operação (LO) expedidas pelo INEMA. Todo o cronograma deve estar articulado à "
+                            "text": "As diretrizes normativas se fundamentam na Lei Federal nº 5.197/1967 (Proteção à Fauna), na Lei Estadual da Bahia nº 10.431/2006 e nas condicionantes específicas da Licença de Instalação (LI) e da Licença de Operação (LO) expedidas pelo INEMA. Todo o cronograma deve estar articulado à "
                       },
                       {
                             "_type": "span",
@@ -11709,8 +15741,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Condicionante Expressa de LO para Concessionárias de Energia",
-                "text": "A renovação da Licença de Operação de linhas de transmissão fica condicionada à apresentação de relatórios sazonais de colisão de avifauna, comprovando que os desviadores de voo instalados reduziram as taxas de impacto nos vãos críticos."
+                "title": "Condicionante de LO para concessionárias de energia",
+                "text": "A renovação da Licença de Operação de linhas de transmissão fica condicionada à apresentação de relatórios sazonais de colisão de avifauna, que demonstrem que os desviadores de voo instalados reduziram as taxas de impacto nos vãos críticos."
           },
           {
                 "_type": "block",
@@ -11718,7 +15750,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Protocolos de Campo na Fase de Implantação e Abertura de Faixa"
+                            "text": "Protocolos de campo na fase de implantação e abertura de faixa"
                       }
                 ]
           },
@@ -11728,7 +15760,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A fase de obras civis e montagem de torres exige atuação biológica intensiva na frente das máquinas pesadas:"
+                            "text": "A fase de obras civis e montagem de torres exige equipe de biologia à frente das máquinas:"
                       }
                 ]
           },
@@ -11738,7 +15770,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Afugentamento Prévio e Direcionado"
+                            "text": "1. Afugentamento prévio e direcionado"
                       }
                 ]
           },
@@ -11748,7 +15780,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Procedimento metódico que precede o avanço das motosserras e escavadeiras:"
+                            "text": "Procedimento que precede o avanço das motosserras e escavadeiras:"
                       }
                 ]
           },
@@ -11758,7 +15790,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Varredura em linha de batedores: Biólogos e auxiliares percorrem a poligonal da faixa emitindo estímulos visuais e sonoros controlados para que aves e mamíferos migrem naturalmente em direção a refúgios florestais contíguos."
+                            "text": "Varredura em linha: biólogos e auxiliares percorrem a poligonal da faixa emitindo estímulos visuais e sonoros controlados, para que aves e mamíferos se desloquem por conta própria para fragmentos de vegetação contíguos."
                       }
                 ]
           },
@@ -11768,7 +15800,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Direcionamento de fuga: O corte da vegetação é realizado em sentido unidirecional, mantendo sempre corredores de conexão abertos para impedir que os animais fiquem encurralados em pequenas \"ilhas\" de mata."
+                            "text": "Direcionamento de fuga: o corte da vegetação segue um único sentido e mantém corredores de conexão abertos, para que os animais não fiquem encurralados em pequenas \"ilhas\" de mata."
                       }
                 ]
           },
@@ -11778,7 +15810,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Resgate Ativo de Herpetofauna e Pequenos Mamíferos"
+                            "text": "2. Resgate ativo de herpetofauna e pequenos mamíferos"
                       }
                 ]
           },
@@ -11788,7 +15820,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Animais de baixa mobilidade não conseguem fugir a tempo e necessitam de salvamento direto:"
+                            "text": "Animais de baixa mobilidade não conseguem fugir a tempo e precisam ser resgatados:"
                       }
                 ]
           },
@@ -11798,7 +15830,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Busca ativa sob troncos caídos, tocas no solo, fendas de rochas e vegetação de sub-bosque."
+                            "text": "Busca ativa sob troncos caídos, em tocas no solo, fendas de rochas e vegetação de sub-bosque."
                       }
                 ]
           },
@@ -11808,7 +15840,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Captura com equipamentos de proteção individual adequados (ganchos herpetológicos, pinças e puçás)."
+                            "text": "Captura com equipamentos adequados (ganchos herpetológicos, pinças e puçás) e uso de equipamentos de proteção individual."
                       }
                 ]
           },
@@ -11818,7 +15850,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Triagem veterinária em campo, hidratação e soltura imediata em áreas de mata preservada previamente georreferenciadas e autorizadas na licença ambiental."
+                            "text": "Triagem veterinária em campo, hidratação e soltura em áreas de mata preservada, previamente georreferenciadas e autorizadas na licença ambiental."
                       }
                 ]
           },
@@ -11828,7 +15860,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Proteção e Manejo de Ninhos e Espécies Ameaçadas"
+                            "text": "3. Proteção e manejo de ninhos e espécies ameaçadas"
                       }
                 ]
           },
@@ -11838,7 +15870,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Atenção máxima para espécies raras do semiárido baiano (como a arara-azul-de-lear e a águia-cinzenta):"
+                            "text": "Atenção especial às espécies ameaçadas do semiárido baiano, como a arara-azul-de-lear e a águia-cinzenta:"
                       }
                 ]
           },
@@ -11848,7 +15880,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Inspeção minuciosa com binóculos de alta resolução na copa de árvores de grande porte antes da derrubada."
+                            "text": "Inspeção com binóculos na copa das árvores de grande porte antes da derrubada."
                       }
                 ]
           },
@@ -11858,15 +15890,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Em caso de detecção de ninhos com ovos ou filhotes em desenvolvimento, é demarcado um raio de proteção provisório com paralisação das frentes até a emancipação dos filhotes."
+                            "text": "Se houver ninho com ovos ou filhotes em desenvolvimento, demarca-se um raio de proteção provisório e a frente de supressão é paralisada naquele ponto até que os filhotes deixem o ninho."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "O Crime de Destruição de Ninhos de Espécies Ameaçadas",
-                "text": "Derrubar árvores que abriguem ninhos ativos de espécies ameaçadas de extinção configura crime ambiental doloso e inafiançável, com embargo imediato da obra pelo INEMA e encaminhamento ao Ministério Público Federal."
+                "title": "Destruição de ninhos de espécies ameaçadas",
+                "text": "Derrubar árvores que abriguem ninhos ativos de espécies ameaçadas de extinção é crime ambiental e pode levar ao embargo da obra pelo INEMA e à comunicação do fato ao Ministério Público Federal."
           },
           {
                 "_type": "block",
@@ -11874,7 +15906,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Fase de Operação: Mitigação de Riscos de Colisão e Eletrocussão"
+                            "text": "Fase de operação: mitigação de riscos de colisão e eletrocussão"
                       }
                 ]
           },
@@ -11884,7 +15916,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Após a energização da linha em alta tensão, a dinâmica de risco muda para o espaço aéreo:"
+                            "text": "Após a energização da linha, o risco principal passa a estar no espaço aéreo, com a colisão de aves contra os cabos:"
                       }
                 ]
           },
@@ -11894,7 +15926,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Instalação de Desviadores de Voo e Sinalizadores Anticolisão"
+                            "text": "1. Instalação de desviadores de voo e sinalizadores anticolisão"
                       }
                 ]
           },
@@ -11904,7 +15936,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dispositivos visuais instalados nos cabos para-raios (OPGW) nos pontos mais altos das torres:"
+                            "text": "Dispositivos visuais instalados nos cabos para-raios (OPGW), que ficam na parte mais alta das torres:"
                       }
                 ]
           },
@@ -11914,7 +15946,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sinalizadores espirais de PVC colorido e defletores dinâmicos refletivos com rotação eólica e fitas fluorescentes visíveis à noite."
+                            "text": "Sinalizadores espirais de PVC colorido, defletores dinâmicos refletivos que giram com o vento e fitas fluorescentes visíveis à noite."
                       }
                 ]
           },
@@ -11934,7 +15966,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Metodologia Científica de Busca Sistemática de Carcaças"
+                            "text": "2. Metodologia de busca sistemática de carcaças"
                       }
                 ]
           },
@@ -11944,7 +15976,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Campanhas periódicas de fiscalização sob os cabos para validar a eficácia dos desviadores:"
+                            "text": "Campanhas periódicas sob os cabos para avaliar a eficácia dos desviadores:"
                       }
                 ]
           },
@@ -11954,7 +15986,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Transectos padronizados a pé sob a faixa de servidão inspecionando o solo sob os vãos de torres."
+                            "text": "Transectos padronizados a pé sob a faixa de servidão, inspecionando o solo sob os vãos entre torres."
                       }
                 ]
           },
@@ -11964,7 +15996,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cálculo da taxa de remoção por carniceiros (scavengers): Experimentos com carcaças de controle para estimar quantos animais mortos são consumidos por urubus e raposas antes da passagem da equipe."
+                            "text": "Taxa de remoção por carniceiros: experimentos com carcaças de controle estimam quantos animais mortos são consumidos por urubus e raposas antes da passagem da equipe."
                       }
                 ]
           },
@@ -11974,7 +16006,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ajuste da eficiência do observador para corrigir estatisticamente o número real de colisões."
+                            "text": "Eficiência do observador: testes medem a proporção de carcaças que a equipe consegue encontrar. Com esse fator e a taxa de remoção, corrige-se estatisticamente a contagem de campo para estimar o número real de colisões."
                       }
                 ]
           },
@@ -11984,7 +16016,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Conexão com Projetos de Passagens de Fauna e Conectividade"
+                            "text": "Conexão com projetos de passagens de fauna e conectividade"
                       }
                 ]
           },
@@ -12001,7 +16033,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A faixa de servidão desobstruída pode funcionar como barreira artificial para espécies terrestres de sub-bosque. A equipe da Anjos Brandão projeta soluções integradas de "
+                            "text": "A faixa de servidão desmatada pode funcionar como barreira artificial para espécies terrestres de sub-bosque. A equipe da Anjos Brandão projeta soluções integradas de "
                       },
                       {
                             "_type": "span",
@@ -12012,7 +16044,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e corredores de vegetação rasteira nativa, mitigando o efeito de barreira na paisagem baiana."
+                            "text": " e corredores de vegetação rasteira nativa, para reduzir esse efeito de barreira na paisagem."
                       }
                 ]
           },
@@ -12022,7 +16054,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que Contratar a Equipe Biológica da Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua no manejo de fauna em linhas de transmissão"
                       }
                 ]
           },
@@ -12055,7 +16087,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " conta com biólogos de campo e veterinários especialistas em ecologia de linhas de transmissão, veículos 4x4 equipados e drones de monitoramento termográfico. Veja mais detalhes em nosso setor de "
+                            "text": " conta com biólogos de campo e veterinários com experiência em linhas de transmissão, veículos 4x4 equipados e drones de monitoramento termográfico. Outros conteúdos estão no setor de "
                       },
                       {
                             "_type": "span",
@@ -12066,7 +16098,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e mantenha seu empreendimento energético em conformidade plena perante o INEMA."
+                            "text": "."
                       }
                 ]
           },
@@ -12076,7 +16108,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Fauna em Linhas de Transmissão (FAQ)"
+                            "text": "Perguntas frequentes sobre fauna em linhas de transmissão (FAQ)"
                       }
                 ]
           },
@@ -12096,7 +16128,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A maioria das aves de médio e grande porte voa com a cabeça orientada ligeiramente para baixo para rastrear alimento no solo. Os cabos condutores inferiores são mais grossos e visíveis, mas o cabo para-raios (OPGW) no topo da torre é muito fino e fica praticamente invisível durante o voo crepuscular ou sob neblina, provocando impactos fatais."
+                            "text": "A maioria das aves de médio e grande porte voa com a cabeça ligeiramente voltada para baixo para rastrear alimento no solo. Os cabos condutores inferiores são mais grossos e visíveis, mas o cabo para-raios (OPGW) no topo da torre é fino e fica praticamente invisível no voo crepuscular ou sob neblina, o que provoca as colisões."
                       }
                 ]
           },
@@ -12116,7 +16148,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A sinalização anticolisão é obrigatória pelo INEMA nos trechos que cruzam corpos d água (rios e lagoas), topos de serras, vales de voo concentrado, proximidades de Unidades de Conservação e rotas de aves migratórias identificadas nos estudos de EIA/RIMA."
+                            "text": "O INEMA exige sinalização anticolisão nos trechos que cruzam corpos d’água (rios e lagoas), topos de serras, vales de voo concentrado, proximidades de Unidades de Conservação e rotas de aves migratórias identificadas nos estudos de EIA/RIMA."
                       }
                 ]
           },
@@ -12136,7 +16168,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Os animais feridos recebem atendimento clínico emergencial em ambulatório veterinário de canteiro montado pela Anjos Brandão. Casos graves são estabilizados e encaminhados para Centros de Triagem de Animais Silvestres (CETAS) credenciados pelo INEMA ou IBAMA na Bahia."
+                            "text": "Os animais feridos recebem atendimento clínico em ambulatório veterinário de campo, no canteiro. Casos graves são estabilizados e encaminhados a Centros de Triagem de Animais Silvestres (CETAS) credenciados pelo INEMA ou pelo IBAMA na Bahia."
                       }
                 ]
           },
@@ -12156,22 +16188,66 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Durante a fase de implantação física, os relatórios de afugentamento e resgate costumam ser trimestrais ou semestrais. Na fase de operação, os relatórios de monitoramento de colisão de avifauna são apresentados anualmente ao INEMA."
+                            "text": "Durante a implantação, os relatórios de afugentamento e resgate costumam ser trimestrais ou semestrais. Na fase de operação, os relatórios de monitoramento de colisão de avifauna são apresentados anualmente ao INEMA."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l5197.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 5.197/1967, proteção à fauna",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Fauna em Linhas de Transmissão na Bahia | Anjos Brandão",
+      metaTitle: "Fauna em linhas de transmissão na Bahia | Anjos Brandão",
       metaDescription: "Monitore a fauna em linhas de transmissão na Bahia. Protocolos de afugentamento, avifauna e cumprimento de condicionantes do INEMA. Saiba mais.",
       keywords: ["fauna em linhas de transmissão na Bahia","monitoramento de avifauna linha transmissao","desviadores de voo cabos opgw inema","afugentamento e resgate fauna servidao","licenciamento ambiental energia alta tensao","cetas resgate fauna silvestre bahia"],
     },
   },
   {
     _id: 'post-20',
-    title: "Auditoria Ambiental Compulsória do CEPRAM na Bahia: Escopo, PAC e Conformidade de LO",
+    title: "A auditoria ambiental compulsória exige equipe externa e independente",
     slug: "auditoria-ambiental-compulsoria-cepram-inema-plano-acao",
-    excerpt: "Saiba como realizar a auditoria ambiental CEPRAM na Bahia sem riscos. Escopo de conformidade de LO e Plano de Ação Corretiva (PAC). Solicite proposta.",
+    excerpt: "Auditoria ambiental compulsória do CEPRAM na Bahia: quem é obrigado, escopo de conformidade da LO e Plano de Ação Corretiva (PAC). Solicite proposta.",
     publishedAt: '2026-10-04T22:57:10.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -12205,7 +16281,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é um dever legal compulsório que recai sobre indústrias petroquímicas, metalúrgicas, mineradoras, terminais portuários e concessionárias de saneamento enquadradas nas classes de médio e alto potencial de degradação. Longe de ser uma formalidade burocrática, a auditoria prevista no arcabouço normativo baiano avalia minuciosamente o desempenho real das plantas operacionais, identificando não-conformidades ocultas antes que se convertam em acidentes graves ou sanções pelo INEMA."
+                            "text": " é dever legal de indústrias petroquímicas, metalúrgicas, mineradoras, terminais portuários e concessionárias de saneamento enquadradas nas classes de médio e alto potencial de degradação. A auditoria avalia o desempenho real das plantas em operação e identifica não conformidades antes que resultem em acidentes ou em sanções do INEMA."
                       }
                 ]
           },
@@ -12222,7 +16298,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O protocolo do Relatório de Auditoria e do Plano de Ação Corretiva (PAC) é documento indispensável para a manutenção e posterior renovação da Licença de Operação (LO). Conheça as exigências legais da "
+                            "text": "O protocolo do Relatório de Auditoria e do Plano de Ação Corretiva (PAC) é necessário para a manutenção e a posterior renovação da Licença de Operação (LO). Veja as exigências da "
                       },
                       {
                             "_type": "span",
@@ -12233,7 +16309,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e garanta a regularidade jurídica do seu negócio perante os órgãos de controle."
+                            "text": " e como a auditoria se encaixa nesse processo."
                       }
                 ]
           },
@@ -12243,7 +16319,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É a Auditoria Ambiental Compulsória do CEPRAM?"
+                            "text": "O que é a auditoria ambiental compulsória do CEPRAM?"
                       }
                 ]
           },
@@ -12253,7 +16329,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A auditoria ambiental compulsória do CEPRAM é uma inspeção técnica sistemática, documentada e independente realizada por consultoria externa cadastrada para avaliar a conformidade de instalações industriais e de infraestrutura com as condicionantes de suas licenças e leis ambientais na Bahia."
+                            "text": "A auditoria ambiental compulsória do CEPRAM é uma inspeção técnica sistemática, documentada e independente, realizada por consultoria externa cadastrada, que avalia a conformidade de instalações industriais e de infraestrutura com as condicionantes de suas licenças e com a legislação ambiental na Bahia."
                       }
                 ]
           },
@@ -12270,26 +16346,26 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A disciplina jurídica é fundamentada na Lei Estadual nº 10.431/2006 (artigos 94 a 104), regulamentada pelo Decreto Estadual nº 14.024/2012 e regrada em seus detalhes procedimentais pela Resolução CEPRAM nº 3.925/2009. Ela complementa as rotinas internas de "
+                            "text": "A disciplina jurídica está na Lei Estadual nº 10.431/2006 (artigos 94 a 104), regulamentada pelo Decreto Estadual nº 14.024/2012, com detalhes procedimentais na Resolução CEPRAM nº 3.925/2009. Ela complementa as rotinas internas de "
                       },
                       {
                             "_type": "span",
-                            "text": "governança ESG e compliance ambiental",
+                            "text": "governança ESG e conformidade ambiental",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": ", gerando transparência para o mercado e segurança para a diretoria executiva."
+                            "text": " e oferece à diretoria e ao mercado uma avaliação externa do desempenho ambiental da empresa."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Resolução CEPRAM nº 3.925/2009: Independência Obrigatória",
-                "text": "A auditoria ambiental compulsória só tem validade jurídica perante o INEMA se realizada por equipe multidisciplinar externa de consultoria independente, sendo vedada a execução por colaboradores próprios ou terceirizados com vínculo de subordinação direta na empresa auditada."
+                "title": "Resolução CEPRAM nº 3.925/2009: independência obrigatória",
+                "text": "A auditoria ambiental compulsória só tem validade perante o INEMA se realizada por equipe multidisciplinar externa e independente. É vedada a execução por colaboradores próprios ou por terceirizados com vínculo de subordinação direta à empresa auditada."
           },
           {
                 "_type": "block",
@@ -12297,7 +16373,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quem Está Legalmente Obrigado a Realizar a Auditoria?"
+                            "text": "Quem está legalmente obrigado a realizar a auditoria?"
                       }
                 ]
           },
@@ -12307,7 +16383,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A obrigação legal de submeter-se à auditoria ambiental compulsória no território baiano atinge atividades de Classe 4, 5 e 6:"
+                            "text": "A obrigação de submeter-se à auditoria ambiental compulsória no território baiano atinge atividades de Classe 4, 5 e 6:"
                       }
                 ]
           },
@@ -12317,7 +16393,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Indústrias químicas, petroquímicas e de refino de petróleo e gás no Polo de Camaçari e Baía de Todos os Santos."
+                            "text": "Indústrias químicas, petroquímicas e de refino de petróleo e gás no Polo de Camaçari e na Baía de Todos os Santos."
                       }
                 ]
           },
@@ -12327,7 +16403,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Complexos minerários com lavra e beneficiamento mineral pesado, barragens de contenção de rejeitos e usinas de concentração."
+                            "text": "Complexos minerários com lavra e beneficiamento mineral, barragens de contenção de rejeitos e usinas de concentração."
                       }
                 ]
           },
@@ -12347,7 +16423,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Usinas siderúrgicas, metalúrgicas de não-ferrosos e fundições pesadas."
+                            "text": "Usinas siderúrgicas, metalúrgicas de não ferrosos e fundições."
                       }
                 ]
           },
@@ -12367,7 +16443,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Periodicidade Mandatória Fixada na Licença de Operação"
+                            "text": "Periodicidade obrigatória fixada na Licença de Operação"
                       }
                 ]
           },
@@ -12377,7 +16453,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A periodicidade de realização da auditoria é fixada expressamente nas condicionantes da LO ou por notificação do INEMA:"
+                            "text": "A periodicidade da auditoria é fixada expressamente nas condicionantes da LO ou por notificação do INEMA:"
                       }
                 ]
           },
@@ -12387,7 +16463,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Periodicidade Bienal (a cada 2 anos): Para atividades de Classe 6 ou com histórico de notificações e incidentes graves de contaminação."
+                            "text": "Periodicidade bienal (a cada 2 anos): para atividades de Classe 6 ou com histórico de notificações e incidentes graves de contaminação."
                       }
                 ]
           },
@@ -12397,7 +16473,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Periodicidade Trienal (a cada 3 anos): Para as demais atividades enquadradas nas Classes 4 e 5 em situação de conformidade regular."
+                            "text": "Periodicidade trienal (a cada 3 anos): para as demais atividades enquadradas nas Classes 4 e 5 em situação regular de conformidade."
                       }
                 ]
           },
@@ -12407,7 +16483,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Escopo Técnico Completo da Auditoria em Campo e Documental"
+                            "text": "Escopo técnico da auditoria em campo e documental"
                       }
                 ]
           },
@@ -12427,7 +16503,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Verificação de Condicionantes da LO e Outorgas"
+                            "text": "1. Verificação de condicionantes da LO e outorgas"
                       }
                 ]
           },
@@ -12437,7 +16513,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Checagem linha a linha do cumprimento dos prazos e termos de todas as licenças estaduais ativas no SEIA:"
+                            "text": "Verificação, item a item, do cumprimento dos prazos e termos de todas as licenças estaduais ativas no SEIA:"
                       }
                 ]
           },
@@ -12447,7 +16523,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Comprovação do envio tempestivo de relatórios de automonitoramento de efluentes líquidos à gerência técnica do INEMA."
+                            "text": "Comprovação do envio, dentro do prazo, dos relatórios de automonitoramento de efluentes líquidos à gerência técnica do INEMA."
                       }
                 ]
           },
@@ -12457,7 +16533,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Validação da outorga de captação de água e laudos piezométricos de poços de monitoramento do lençol freático."
+                            "text": "Validação da outorga de captação de água e dos laudos piezométricos dos poços de monitoramento do lençol freático."
                       }
                 ]
           },
@@ -12467,7 +16543,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Inspeção Física das Unidades de Controle de Poluição"
+                            "text": "2. Inspeção física das unidades de controle de poluição"
                       }
                 ]
           },
@@ -12477,7 +16553,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Vistoria in loco de todas as estruturas físicas de engenharia da planta fabril:"
+                            "text": "Vistoria in loco das estruturas de engenharia da planta:"
                       }
                 ]
           },
@@ -12487,7 +16563,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estações de Tratamento de Efluentes (ETE): Eficiência de aeração, lodo ativado, neutralização de pH e laudos de DBO e metais."
+                            "text": "Estações de tratamento de efluentes (ETE): eficiência de aeração, lodo ativado, neutralização de pH e laudos de DBO e metais."
                       }
                 ]
           },
@@ -12497,7 +16573,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sistemas de Controle de Emissões Atmosféricas: Integridade de lavadores de gases, filtros de manga, ciclones e precipitadores eletrostáticos."
+                            "text": "Sistemas de controle de emissões atmosféricas: integridade de lavadores de gases, filtros de manga, ciclones e precipitadores eletrostáticos."
                       }
                 ]
           },
@@ -12507,7 +16583,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Armazenamento de Substâncias Perigosas: Diques de contenção de tanques (ABNT NBR 17505), válvulas de alívio e sistemas corta-chamas."
+                            "text": "Armazenamento de substâncias perigosas: diques de contenção de tanques (ABNT NBR 17505), válvulas de alívio e sistemas corta-chamas."
                       }
                 ]
           },
@@ -12517,7 +16593,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Gestão e Rastreabilidade de Resíduos Perigosos"
+                            "text": "3. Gestão e rastreabilidade de resíduos perigosos"
                       }
                 ]
           },
@@ -12534,26 +16610,26 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Auditoria minuciosa das centrais de resíduos, com checagem dos registros de "
+                            "text": "Auditoria das centrais de resíduos, com conferência dos registros de "
                       },
                       {
                             "_type": "span",
-                            "text": "MTR Online e declarações semestrais de DMR no SINIR",
+                            "text": "MTR online e declarações trimestrais de DMR no SINIR",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": ", além da comprovação de Certificados de Destinação Final (CDF) de coprocessamento e incineração."
+                            "text": ", além da comprovação dos Certificados de Destinação Final (CDF) de coprocessamento e incineração. A equipe confere se as quantidades geradas, transportadas e destinadas fecham entre si."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "A armadilha dos planos de emergência desatualizados",
-                "text": "Durante a auditoria, a equipe inspeciona o Plano de Ação de Emergência (PAE). A ausência de simulados práticos de vazamento com registro em ata constitui não-conformidade crítica que pode ensejar paralisação de setores fabris."
+                "title": "Planos de emergência desatualizados",
+                "text": "Durante a auditoria, a equipe inspeciona o Plano de Ação de Emergência (PAE). A ausência de simulados práticos de vazamento registrados em ata constitui não conformidade crítica e pode levar à paralisação de setores da fábrica."
           },
           {
                 "_type": "block",
@@ -12561,7 +16637,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estruturação do Plano de Ação Corretiva (PAC) e Protocolo no INEMA"
+                            "text": "Estruturação do plano de ação corretiva (PAC) e protocolo no INEMA"
                       }
                 ]
           },
@@ -12571,7 +16647,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O resultado da auditoria é sintetizado em dois documentos fundamentais:"
+                            "text": "O resultado da auditoria é consolidado em dois documentos:"
                       }
                 ]
           },
@@ -12581,7 +16657,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Relatório de Auditoria Ambiental: Diagnóstico que cataloga as inconformidades apuradas em três níveis de gravidade: Leves (documentais), Moderadas (manutenção sem risco iminente) e Críticas (risco iminente de dano ambiental)."
+                            "text": "Relatório de auditoria ambiental: diagnóstico que classifica as não conformidades apuradas em três níveis de gravidade: leves (documentais), moderadas (manutenção sem risco iminente) e críticas (risco iminente de dano ambiental)."
                       }
                 ]
           },
@@ -12591,7 +16667,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Plano de Ação Corretiva (PAC): Matriz de compromisso corporativo que estabelece o plano executivo para sanar cada falha, indicando os responsáveis técnicos por setor, os investimentos orçados e o cronograma físico de implantação."
+                            "text": "Plano de ação corretiva (PAC): documento em que a empresa assume, para cada falha, a ação de correção, os responsáveis técnicos por setor, os investimentos orçados e o cronograma de implantação."
                       }
                 ]
           },
@@ -12601,7 +16677,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O relatório e o PAC são assinados pela equipe auditora independente e pela diretoria da empresa, sendo protocolados no sistema SEIA para homologação pelo INEMA e acompanhamento do Ministério Público estadual (MP-BA)."
+                            "text": "O relatório e o PAC são assinados pela equipe auditora independente e pela diretoria da empresa e protocolados no SEIA para homologação e acompanhamento pelo INEMA. Um PAC bem estruturado trata primeiro as não conformidades críticas, com prazos curtos, e distribui as demais conforme o investimento necessário, o que facilita o acompanhamento tanto pelo órgão quanto pela própria empresa."
                       }
                 ]
           },
@@ -12611,7 +16687,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que Escolher a Anjos Brandão para sua Auditoria CEPRAM"
+                            "text": "Como a Anjos Brandão conduz a auditoria compulsória"
                       }
                 ]
           },
@@ -12649,29 +16725,29 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " reúne auditores líderes certificados (ISO 14001), engenheiros químicos, civis, ambientais e biólogos com vasta bagagem na indústria baiana. Conduzimos também auditorias prévias de "
+                            "text": " reúne auditores líderes certificados (ISO 14001), engenheiros químicos, civis e ambientais e biólogos com experiência na indústria baiana, e também realiza "
                       },
                       {
                             "_type": "span",
-                            "text": "due diligence ambiental para aquisições",
+                            "text": "investigação ambiental para aquisições",
                             "marks": [
                                   "link_1"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": ". Acesse nossa área de "
+                            "text": ". Outros conteúdos estão na área de "
                       },
                       {
                             "_type": "span",
-                            "text": "auditorias e compliance ambiental na Bahia",
+                            "text": "auditorias e conformidade ambiental na Bahia",
                             "marks": [
                                   "link_2"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e proteja sua planta industrial com total independência e excelência técnica."
+                            "text": "."
                       }
                 ]
           },
@@ -12681,7 +16757,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Auditoria Ambiental CEPRAM (FAQ)"
+                            "text": "Perguntas frequentes sobre auditoria ambiental CEPRAM (FAQ)"
                       }
                 ]
           },
@@ -12701,7 +16777,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O não envio do relatório de auditoria e do PAC acarreta a lavratura automática de auto de infração ambiental pelo INEMA com aplicação de multas pesadas, além do cancelamento da eficácia da Licença de Operação e comunicação imediata à Promotoria de Meio Ambiente do Ministério Público."
+                            "text": "O não envio do relatório de auditoria e do PAC no prazo é descumprimento de condicionante da LO e sujeita a empresa a auto de infração e multa pelo INEMA, além de comprometer a validade da licença e a sua renovação."
                       }
                 ]
           },
@@ -12721,7 +16797,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A empresa deve contratar consultorias ambientais independentes que comprovem registro ativo de sua equipe multidisciplinar no CREA ou CRBio, ausência de impedimento legal e experiência comprovada no escopo industrial a ser auditado."
+                            "text": "A empresa deve contratar consultorias ambientais independentes que comprovem registro ativo de sua equipe multidisciplinar no CREA ou no CRBio, ausência de impedimento legal e experiência no escopo industrial a ser auditado."
                       }
                 ]
           },
@@ -12731,7 +16807,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quem fiscaliza se o Plano de Ação Corretiva (PAC) está sendo cumprido?"
+                            "text": "Quem fiscaliza se o plano de ação corretiva (PAC) está sendo cumprido?"
                       }
                 ]
           },
@@ -12741,7 +16817,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O INEMA realiza vistorias periódicas de acompanhamento e exige relatórios semestrais de evolução física do PAC assinados pelo responsável técnico da planta fabril."
+                            "text": "O INEMA realiza vistorias periódicas de acompanhamento e exige relatórios semestrais de evolução física do PAC, assinados pelo responsável técnico da planta."
                       }
                 ]
           },
@@ -12761,28 +16837,96 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não. A ISO 14001 é uma certificação voluntária de sistema de gestão empresarial internacional, enquanto a auditoria do CEPRAM é uma imposição legal pública obrigatória pela legislação baiana, possuindo rito, penalidades e prazos próprios sob a tutela do Estado."
+                            "text": "Não. A ISO 14001 é uma certificação voluntária de sistema de gestão, enquanto a auditoria do CEPRAM é obrigação imposta pela legislação baiana, com rito, penalidades e prazos próprios sob a tutela do Estado."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Auditoria Ambiental CEPRAM na Bahia | Anjos Brandão",
-      metaDescription: "Saiba como realizar a auditoria ambiental CEPRAM na Bahia sem riscos. Escopo de conformidade de LO e Plano de Ação Corretiva (PAC). Solicite proposta.",
+      metaTitle: "Auditoria ambiental CEPRAM na Bahia | Anjos Brandão",
+      metaDescription: "Auditoria ambiental compulsória do CEPRAM na Bahia: quem é obrigado, escopo de conformidade da LO e Plano de Ação Corretiva (PAC). Solicite proposta.",
       keywords: ["auditoria ambiental CEPRAM na Bahia","resolucao cepram 3925 auditoria","plano de acao corretiva pac inema","auditoria compulsoria polo camacari","conformidade licenca de operacao lo","consultoria auditoria ambiental salvador"],
     },
   },
   {
     _id: 'post-10',
-    title: "Governança ESG e Mitigação de Riscos Ambientais em Obras e Indústrias na Bahia",
+    title: "Desde 2021, bancos são obrigados a gerenciar o risco ambiental de quem financiam",
     slug: "governanca-esg-mitigacao-riscos-ambientais",
-    excerpt: "Descubra como a governança ESG e a gestão integrada de passivos blindam grandes obras e indústrias contra embargos e atraem crédito verde na Bahia.",
+    excerpt: "Como a governança ESG ajuda obras e indústrias na Bahia a identificar riscos ambientais, cumprir condicionantes e atender exigências de financiadores.",
     publishedAt: '2026-09-08T21:05:48.000Z',
     estimatedReadTime: 12,
     featured: false,
     mainImageUrl: '/images/blog/post-10-esg-governanca-riscos.webp',
     mainImageAlt: "Reunião de diretoria executiva e equipe de campo analisando governança ESG riscos ambientais na Bahia",
-    mainImageCaption: "Alinhamento estratégico entre conselho executivo e engenharia ambiental para mitigação de riscos ESG na Bahia.",
+    mainImageCaption: "Diretoria e equipe de engenharia ambiental avaliando riscos ESG de obras na Bahia.",
     author: {
       name: "Patrícia Brandão",
       slug: "patricia-brandao",
@@ -12799,18 +16943,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A implementação de uma sólida "
+                            "text": "A "
                       },
                       {
                             "_type": "span",
-                            "text": "governança ESG riscos ambientais",
+                            "text": "governança ESG sobre riscos ambientais",
                             "marks": [
                                   "strong"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " tornou-se o principal divisor de águas entre empreendimentos de sucesso e empresas vulneráveis a embargos bilionários na Bahia. O tempo em que a área ambiental era vista apenas como um centro de custo burocrático e cartorário encerrou-se em definitivo. No cenário atual, fundos de investimento, bancos de fomento internacional (BNDES, BID, IFC) e órgãos reguladores exigem governança corporativa transparente, mensuração de impacto socioambiental e gestão antecipada de passivos."
+                            "text": " passou a pesar nas decisões de crédito, de investimento e de contratação de obras e indústrias na Bahia. A área ambiental deixou de ser tratada apenas como centro de custo e cumprimento de formalidades. Fundos de investimento, bancos de desenvolvimento (BNDES, BID, IFC) e órgãos reguladores pedem governança transparente, medição de impacto socioambiental e gestão antecipada de passivos."
                       }
                 ]
           },
@@ -12827,18 +16971,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Empreendimentos nos setores de infraestrutura, mineração, energia renovável e construção civil que negligenciam a matriz de materialidade ESG enfrentam cancelamento de linhas de crédito verde, judicialização pelo Ministério Público estadual e perda irremediável de reputação de mercado. Descubra como a "
+                            "text": "Empreendimentos de infraestrutura, mineração, energia renovável e construção civil que não identificam seus riscos ambientais materiais ficam expostos a restrições de crédito, a ações do Ministério Público estadual e a danos de reputação. Veja como a "
                       },
                       {
                             "_type": "span",
-                            "text": "auditoria de due diligence ambiental",
+                            "text": "investigação ambiental na compra de terrenos",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " identifica passivos ocultos antes que se transformem em escândalos operacionais."
+                            "text": " identifica passivos antes que eles se tornem problemas operacionais."
                       }
                 ]
           },
@@ -12848,7 +16992,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É Governança ESG na Mitigação de Riscos Ambientais?"
+                            "text": "O que é governança ESG na mitigação de riscos ambientais?"
                       }
                 ]
           },
@@ -12858,7 +17002,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A governança ESG na gestão ambiental é a integração de controles internos, compliance regulatório e políticas corporativas auditáveis destinadas a identificar, quantificar e mitigar impactos ecológicos e climáticos adversos antes que causem infrações operacionais ou danos econômicos aos negócios."
+                            "text": "Governança ESG na gestão ambiental é o conjunto de controles internos, rotinas de conformidade legal e políticas corporativas auditáveis usado para identificar, quantificar e reduzir impactos ambientais e climáticos antes que eles resultem em autuações ou perdas econômicas para o negócio."
                       }
                 ]
           },
@@ -12875,7 +17019,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No ambiente regulatório brasileiro, essa diretriz está consolidada pelas resoluções do Banco Central do Brasil (Resoluções CMN nº 4.943 e 4.945/2021 sobre Riscos Sociais, Ambientais e Climáticos), pelas diretrizes da CVM (Resolução 59/2021) e pela Política Nacional sobre Mudança do Clima. Na esfera regional, o INEMA e o CEPRAM exigem cada vez mais compromissos de sustentabilidade vinculados à emissão de licenças ordinárias. Consulte os ritos do "
+                            "text": "No Brasil, o tema aparece na regulação do Conselho Monetário Nacional e do Banco Central (Resoluções CMN nº 4.943 e 4.945/2021, sobre riscos sociais, ambientais e climáticos), na Resolução CVM 59/2021 e na Política Nacional sobre Mudança do Clima. Para o empreendedor, isso significa que as informações produzidas no licenciamento, como licenças, condicionantes e autuações, passam a ser lidas também por financiadores e investidores. Consulte as etapas do "
                       },
                       {
                             "_type": "span",
@@ -12886,7 +17030,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para integrar suas metas ESG aos marcos legais."
+                            "text": " para alinhar as metas ESG às exigências legais."
                       }
                 ]
           },
@@ -12894,7 +17038,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "_type": "callout",
                 "type": "legal",
                 "title": "Regulação do Sistema Financeiro Nacional",
-                "text": "As instituições financeiras são obrigadas pelo Banco Central a bloquear financiamentos de projetos que figurem em listas de embargos ambientais do INEMA ou IBAMA ou que não apresentem Plano de Gerenciamento de Riscos Climáticos estruturado."
+                "text": "As Resoluções CMN nº 4.943 e 4.945/2021 obrigam as instituições financeiras a gerenciar os riscos sociais, ambientais e climáticos das suas operações. Na análise de crédito, isso inclui a situação ambiental do tomador, como embargos registrados no INEMA ou no IBAMA e a validade das licenças."
           },
           {
                 "_type": "block",
@@ -12902,7 +17046,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Os Pilares da Matriz de Materialidade Ambiental e Climática"
+                            "text": "Riscos que compõem a matriz de materialidade ambiental e climática"
                       }
                 ]
           },
@@ -12912,7 +17056,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para que a governança ESG seja efetiva, a empresa deve mapear os riscos materiais que ameaçam a continuidade de suas operações:"
+                            "text": "Para que a governança ESG funcione, a empresa precisa mapear os riscos materiais que podem afetar a continuidade das suas operações. Os principais grupos são três:"
                       }
                 ]
           },
@@ -12922,7 +17066,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Riscos Físicos e Eventos Extremos"
+                            "text": "1. Riscos físicos e eventos extremos"
                       }
                 ]
           },
@@ -12932,7 +17076,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Avaliação da resiliência das instalações produtivas e canteiros frente às mudanças no regime pluviométrico da Bahia:"
+                            "text": "Avaliação da capacidade das instalações produtivas e dos canteiros de suportar mudanças no regime de chuvas da Bahia:"
                       }
                 ]
           },
@@ -12942,7 +17086,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Inundações e cheias históricas em bacias hidrográficas com canteiros instalados próximos a cursos d água."
+                            "text": "Inundações e cheias em bacias hidrográficas com canteiros instalados perto de cursos d'água."
                       }
                 ]
           },
@@ -12952,7 +17096,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Secas extremas e indisponibilidade de vazão outorgada em aquíferos e rios do semiárido baiano e oeste do estado."
+                            "text": "Secas prolongadas e redução da vazão disponível para outorga em aquíferos e rios do semiárido baiano e do oeste do estado."
                       }
                 ]
           },
@@ -12962,7 +17106,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estabilidade geotécnica de taludes e barragens de contenção sob precipitações torrenciais concentradas."
+                            "text": "Estabilidade geotécnica de taludes e barragens de contenção sob chuvas intensas e concentradas."
                       }
                 ]
           },
@@ -12972,7 +17116,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Riscos Regulatórios e de Compliance Legal"
+                            "text": "2. Riscos regulatórios e de conformidade legal"
                       }
                 ]
           },
@@ -12982,7 +17126,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Mapeamento contínuo de novas legislações, portarias de fiscalização e prazos administrativos:"
+                            "text": "Acompanhamento contínuo de novas leis, portarias de fiscalização e prazos administrativos:"
                       }
                 ]
           },
@@ -12992,7 +17136,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Controle automatizado de condicionantes de LP, LI e LO para eliminar notificações de inadimplência."
+                            "text": "Controle sistematizado das condicionantes de LP, LI e LO, para evitar notificações por descumprimento de prazo."
                       }
                 ]
           },
@@ -13002,7 +17146,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cumprimento integral de compensações ambientais de fauna, flora e reposição florestal obrigatória."
+                            "text": "Cumprimento integral das compensações ambientais de fauna, flora e reposição florestal obrigatória."
                       }
                 ]
           },
@@ -13012,7 +17156,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Gestão rigorosa de resíduos perigosos e declarações eletrônicas no sistema SINIR e MTR Online."
+                            "text": "Gestão de resíduos perigosos e declarações eletrônicas no SINIR e no MTR Online."
                       }
                 ]
           },
@@ -13022,7 +17166,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Riscos de Litigância e Pressão de Stakeholders"
+                            "text": "3. Riscos de litígio e relação com as partes interessadas"
                       }
                 ]
           },
@@ -13032,7 +17176,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Interlocução transparente com comunidades tradicionais, quilombolas, pescadores e povos indígenas vizinhos às obras:"
+                            "text": "Diálogo transparente com comunidades tradicionais, quilombolas, pescadores e povos indígenas vizinhos às obras:"
                       }
                 ]
           },
@@ -13042,7 +17186,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Prevenção de conflitos fundiários e respeito aos termos de consultas prévias e informadas (Convenção OIT 169)."
+                            "text": "Prevenção de conflitos fundiários e respeito aos procedimentos de consulta prévia, livre e informada (Convenção OIT 169)."
                       }
                 ]
           },
@@ -13052,15 +17196,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Mitigação de ruídos, poeira fugitiva e impactos no tráfego local de carretas pesadas."
+                            "text": "Controle de ruído, poeira fugitiva e impactos do tráfego de carretas pesadas na vizinhança."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "O Custo Real da Judicialização",
-                "text": "A paralisação de uma obra de infraestrutura por ação civil pública proposta pelo Ministério Público pode gerar custos diários de mobilização superiores a R$ 300.000,00, além do risco de rescisão contratual com clientes públicos ou privados."
+                "title": "O custo da judicialização",
+                "text": "A paralisação de uma obra de infraestrutura por ação civil pública do Ministério Público gera custos de mobilização enquanto equipes e equipamentos ficam parados, além do risco de rescisão de contratos com clientes públicos ou privados."
           },
           {
                 "_type": "block",
@@ -13068,7 +17212,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Integração entre o Canteiro de Obras e o Conselho de Administração"
+                            "text": "Integração entre o canteiro de obras e o conselho de administração"
                       }
                 ]
           },
@@ -13078,7 +17222,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O maior desafio das corporações é conectar a realidade de campo às deliberações do conselho administrativo:"
+                            "text": "Um dos desafios das empresas é levar a realidade de campo às decisões do conselho de administração. Algumas práticas ajudam a fazer essa ligação:"
                       }
                 ]
           },
@@ -13088,7 +17232,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "KPIs ambientais em tempo real: Implantação de dashboards gerenciais monitorando consumo específico de água por metro quadrado construído, índice de reciclagem de resíduos sólidos (PGRS) e emissões de gases de efeito estufa (Escopos 1 e 2)."
+                            "text": "Indicadores ambientais atualizados: Painéis gerenciais com consumo de água por metro quadrado construído, índice de reciclagem de resíduos sólidos (PGRS) e emissões de gases de efeito estufa (Escopos 1 e 2)."
                       }
                 ]
           },
@@ -13098,7 +17242,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Auditorias periódicas independentes: Realização de inspeções técnicas semestrais com emissão de relatórios de não-conformidade diretamente à diretoria executiva."
+                            "text": "Auditorias independentes periódicas: Inspeções técnicas semestrais com relatórios de não conformidade enviados diretamente à diretoria executiva."
                       }
                 ]
           },
@@ -13108,7 +17252,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cultura de reporte transparente: Estímulo a quase-acidentes ambientais relatados pelos colaboradores de campo sem caráter punitivo, fomentando a melhoria contínua dos processos."
+                            "text": "Reporte sem punição: Incentivo ao registro de quase-acidentes ambientais pelos colaboradores de campo, sem caráter punitivo, para corrigir processos antes que um dano aconteça."
                       }
                 ]
           },
@@ -13118,7 +17262,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Due Diligence Contínua de Subcontratados: Auditoria permanente sobre transportadores de resíduos, concreteiras e fornecedores de madeira, garantindo que nenhum elo da cadeia produtiva opere sem licença válida no INEMA."
+                            "text": "Avaliação contínua de subcontratados: Verificação periódica de transportadores de resíduos, concreteiras e fornecedores de madeira, para confirmar que todos operam com licença válida no INEMA."
                       }
                 ]
           },
@@ -13128,7 +17272,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A consolidação dessa governança exige a criação de canais anônimos de denúncia e comitês de crise preparados para acionamento imediato caso ocorra vazamento acidental de combustíveis, carreamento de sedimentos para mananciais ou autuações por fiscais ambientais."
+                            "text": "Essa estrutura se completa com canais anônimos de denúncia e com um comitê de crise preparado para agir em caso de vazamento acidental de combustível, carreamento de sedimentos para mananciais ou autuação por fiscais ambientais. O comitê deve ter responsáveis definidos, contatos atualizados e um roteiro de comunicação com o órgão ambiental."
                       }
                 ]
           },
@@ -13138,7 +17282,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Acesso a Crédito Verde e Financiamentos com Descontos em Taxas"
+                            "text": "Acesso a crédito verde e financiamentos com critérios socioambientais"
                       }
                 ]
           },
@@ -13155,7 +17299,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Projetos que comprovam conformidade rigorosa com os Princípios do Equador e critérios da Taxonomia Sustentável Brasileira acessam debêntures incentivadas de infraestrutura (Green Bonds) e financiamentos bancários com taxas de juros até 1,5% inferiores à média de mercado. O gerenciamento impecável do "
+                            "text": "Projetos que comprovam conformidade com os Princípios do Equador e com os critérios da Taxonomia Sustentável Brasileira podem acessar títulos verdes e linhas de financiamento com condições vinculadas ao desempenho socioambiental. A gestão consistente do "
                       },
                       {
                             "_type": "span",
@@ -13166,7 +17310,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e a economia circular credenciam a empresa aos mais seletos fundos ESG globais."
+                            "text": " e as práticas de economia circular ajudam a demonstrar esse desempenho a fundos e financiadores que adotam critérios ESG."
                       }
                 ]
           },
@@ -13176,7 +17320,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como a Consultoria Anjos Brandão Estrutura a Governança ESG da sua Empresa"
+                            "text": "Como a Anjos Brandão atua em governança ESG"
                       }
                 ]
           },
@@ -13192,7 +17336,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       {
                             "_key": "link_1",
                             "_type": "link",
-                            "href": "/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao"
+                            "href": "/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema"
                       },
                       {
                             "_key": "link_2",
@@ -13203,7 +17347,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Com profissionais gabaritados em engenharia, auditoria de processos e compliance ambiental, a "
+                            "text": "A "
                       },
                       {
                             "_type": "span",
@@ -13214,29 +17358,29 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " desenha matrizes de riscos customizadas, implanta planos de gestão de condicionantes e realiza "
+                            "text": " monta matrizes de risco ajustadas a cada operação, implanta planos de gestão de condicionantes e "
                       },
                       {
                             "_type": "span",
-                            "text": "auditorias ambientais compulsórias do CEPRAM",
+                            "text": "acompanha a renovação de licenças de operação",
                             "marks": [
                                   "link_1"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": ". Navegue por nossa seção de "
+                            "text": ". Outros textos sobre o tema estão na seção de "
                       },
                       {
                             "_type": "span",
-                            "text": "consultoria em ESG e compliance",
+                            "text": "consultoria em ESG e conformidade",
                             "marks": [
                                   "link_2"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " para proteger seu negócio."
+                            "text": "."
                       }
                 ]
           },
@@ -13246,7 +17390,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Governança ESG e Riscos Ambientais (FAQ)"
+                            "text": "Perguntas frequentes sobre governança ESG e riscos ambientais (FAQ)"
                       }
                 ]
           },
@@ -13266,7 +17410,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O cumprimento da lei (compliance) é reativo e busca apenas evitar multas e infrações. A governança ESG é proativa, estratégica e voltada a gerar valor econômico sustentável a longo prazo, otimizando o uso de insumos, antecipando riscos climáticos e atraindo investidores exigentes."
+                            "text": "O cumprimento da lei (conformidade legal) tem como foco evitar multas e infrações. A governança ESG vai além: antecipa riscos climáticos, reduz o consumo de insumos e organiza as informações que investidores e financiadores pedem, com o objetivo de gerar valor econômico no longo prazo."
                       }
                 ]
           },
@@ -13286,7 +17430,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sim. Construtoras e prestadores de serviços de médio porte que atuam como subcontratados de grandes corporações ou que buscam financiamento em bancos já são avaliados por checklists ESG de seus contratantes, sob risco de desqualificação em licitações privadas."
+                            "text": "Sim. Construtoras e prestadoras de serviço de médio porte que atuam como subcontratadas de grandes empresas, ou que buscam financiamento bancário, já são avaliadas por listas de verificação ESG dos contratantes e podem ser desclassificadas em concorrências privadas."
                       }
                 ]
           },
@@ -13306,7 +17450,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O INEMA analisa o histórico de conformidade do empreendedor no SEIA, a celeridade no atendimento de notificações e a qualidade técnica dos estudos, o que pode acelerar a tramitação de novos requerimentos e facilitar a renovação de licenças."
+                            "text": "O INEMA analisa o histórico de conformidade do empreendedor no SEIA, o atendimento às notificações dentro do prazo e a qualidade técnica dos estudos apresentados. Um histórico regular tende a facilitar a análise de novos requerimentos e de renovações de licença."
                       }
                 ]
           },
@@ -13326,7 +17470,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A divulgação de dados ambientais falsos ou maquiados em relatórios de sustentabilidade sujeita a empresa a processos sancionatórios na CVM, perda imediata de selos e certificações, multas do PROCON por publicidade enganosa e responsabilização civil e criminal dos administradores por falsidade ideológica perante o Ministério Público."
+                            "text": "A divulgação de dados ambientais falsos ou distorcidos em relatórios de sustentabilidade pode sujeitar a empresa a processos sancionadores na CVM, à perda de selos e certificações, a multas do PROCON por publicidade enganosa e à responsabilização civil e criminal dos administradores."
                       }
                 ]
           },
@@ -13346,22 +17490,90 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se um comitê multidisciplinar integrado por um diretor estatutário, o gestor de engenharia e operações, a assessoria jurídica e a liderança da consultoria ambiental técnica contratada."
+                            "text": "Recomenda-se um comitê multidisciplinar formado por um diretor estatutário, o gestor de engenharia e operações, a assessoria jurídica e a liderança da consultoria ambiental contratada."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4943"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CMN nº 4.943/2021, gerenciamento de riscos sociais, ambientais e climáticos",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Banco Central do Brasil)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4945"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CMN nº 4.945/2021, política de responsabilidade social, ambiental e climática",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Banco Central do Brasil)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Governança ESG e Mitigação de Riscos Ambientais em Obras",
-      metaDescription: "Descubra como a governança ESG e a gestão integrada de passivos blindam grandes obras e indústrias contra embargos e atraem crédito verde na Bahia.",
+      metaTitle: "Governança ESG e mitigação de riscos ambientais em obras",
+      metaDescription: "Como a governança ESG ajuda obras e indústrias na Bahia a identificar riscos ambientais, cumprir condicionantes e atender exigências de financiadores.",
       keywords: ["governança ESG riscos ambientais","compliance ambiental obras bahia","matriz de materialidade esg inema","credito verde financimento sustentavel","mitigacao de passivos ambientais","principios do equador engenharia"],
     },
   },
   {
     _id: 'post-1',
-    title: "Guia do Licenciamento Ambiental no INEMA (Bahia): Da LP à LO sem embargos",
+    title: "Licenciamento no INEMA: cada fase, da LP à LO, tem estudos e condicionantes próprios",
     slug: "guia-licenciamento-ambiental-inema-bahia",
-    excerpt: "Guia definitivo sobre o licenciamento ambiental no INEMA na Bahia. Conheça as etapas LP, LI e LO, prazos, estudos exigidos e como evitar embargos na sua obra.",
+    excerpt: "Etapas do licenciamento ambiental no INEMA (LP, LI e LO), modalidades simplificadas, estudos exigidos e acompanhamento de condicionantes na Bahia.",
     publishedAt: '2026-08-18T20:12:32.000Z',
     estimatedReadTime: 10,
     featured: false,
@@ -13384,7 +17596,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O processo de licenciamento ambiental inema bahia representa a espinha dorsal regulatória para a implantação e operação de qualquer empreendimento produtivo no estado. Seja na construção civil pesada, no setor industrial, em complexos logísticos, na mineração ou em parques de energia solar e eólica, obter as licenças ambientais no prazo correto é o fator determinante que viabiliza o cronograma executivo e assegura total segurança jurídica aos investidores."
+                            "text": "O licenciamento ambiental no INEMA é a etapa regulatória que antecede a implantação e a operação de empreendimentos na Bahia. Na construção civil, na indústria, em centros logísticos, na mineração e em parques de energia solar e eólica, a data de emissão de cada licença condiciona o cronograma da obra e dá segurança jurídica a quem investe no projeto."
                       }
                 ]
           },
@@ -13394,7 +17606,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Historicamente, a condução inadequada de processos de licenciamento ambiental inema bahia, com falhas na instrução processual do SEIA (Sistema Estadual de Informações Ambientais e de Recursos Hídricos) ou estudos ambientais incompletos, acarreta atrasos de meses no cronograma de obras, notificações punitivas e riscos severos de embargo. Este guia técnico detalha o passo a passo completo das etapas de Licença Prévia (LP), Licença de Instalação (LI) e Licença de Operação (LO), além de apresentar estratégias práticas para o cumprimento contínuo de condicionantes."
+                            "text": "Falhas na instrução do processo no SEIA (Sistema Estadual de Informações Ambientais e de Recursos Hídricos) e estudos ambientais incompletos costumam gerar pedidos de complementação, atrasos de meses no cronograma, notificações e, quando há intervenção sem licença, embargo. A seguir, descrevemos as etapas de Licença Prévia (LP), Licença de Instalação (LI) e Licença de Operação (LO) e a forma de acompanhar as condicionantes depois da emissão."
                       }
                 ]
           },
@@ -13404,7 +17616,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É o Licenciamento Ambiental e Quando É Obrigatório na Bahia?"
+                            "text": "O que é o licenciamento ambiental e quando é obrigatório na Bahia"
                       }
                 ]
           },
@@ -13414,7 +17626,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O licenciamento ambiental é um procedimento administrativo complexo pelo qual o órgão ambiental competente, no âmbito estadual baiano o Instituto do Meio Ambiente e Recursos Hídricos (INEMA), licencia a localização, instalação, ampliação e a operação de empreendimentos e atividades utilizadoras de recursos ambientais, consideradas efetiva ou potencialmente poluidoras."
+                            "text": "O licenciamento ambiental é o procedimento administrativo pelo qual o órgão ambiental competente, no âmbito estadual baiano o Instituto do Meio Ambiente e Recursos Hídricos (INEMA), licencia a localização, a instalação, a ampliação e a operação de empreendimentos e atividades que utilizam recursos ambientais e são consideradas efetiva ou potencialmente poluidoras."
                       }
                 ]
           },
@@ -13424,14 +17636,14 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Na Bahia, o licenciamento ambiental inema bahia é regido primordialmente pela Lei Estadual nº 10.431/2006, regulamentada pelo Decreto Estadual nº 14.024/2012, em perfeita harmonia com a Política Nacional do Meio Ambiente (Lei Federal nº 6.938/1981) e a Resolução CONAMA nº 237/1997. Qualquer atividade que promova intervenção física no solo, nos recursos hídricos ou na vegetação nativa está legalmente sujeita ao crivo prévio do órgão ambiental."
+                            "text": "Na Bahia, o licenciamento é regido pela Lei Estadual nº 10.431/2006, regulamentada pelo Decreto Estadual nº 14.024/2012, em conjunto com a Política Nacional do Meio Ambiente (Lei Federal nº 6.938/1981) e a Resolução CONAMA nº 237/1997. Atividades que promovem intervenção física no solo, nos recursos hídricos ou na vegetação nativa estão sujeitas à análise prévia do órgão ambiental. O enquadramento da atividade define se o processo segue o rito ordinário ou uma das modalidades simplificadas descritas mais adiante."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Base Legal Estadual",
+                "title": "Base legal estadual",
                 "text": "A Lei Estadual nº 10.431/2006 e o Decreto nº 14.024/2012 definem as classes de empreendimentos (Classes 1 a 6) com base no porte da atividade e no seu potencial poluidor, determinando o tipo de estudo e o rito processual exigido no SEIA."
           },
           {
@@ -13440,7 +17652,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As Três Fases do Rito Ordinário Trifásico: LP, LI e LO"
+                            "text": "As três fases do rito ordinário: LP, LI e LO"
                       }
                 ]
           },
@@ -13450,7 +17662,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O rito ordinário é o modelo mais completo de controle ambiental, estruturado em três marcos administrativos sucessivos que acompanham o ciclo de vida do empreendimento:"
+                            "text": "O rito ordinário é o modelo mais completo de controle ambiental. Ele se organiza em três licenças sucessivas, que acompanham o ciclo de vida do empreendimento, do planejamento ao funcionamento. Cada licença traz condicionantes que precisam estar atendidas para que a seguinte seja requerida, de modo que um atraso numa fase se reflete nas demais."
                       }
                 ]
           },
@@ -13460,7 +17672,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Licença Prévia (LP): Viabilidade Locacional e Ambiental"
+                            "text": "1. Licença Prévia (LP): viabilidade locacional e ambiental"
                       }
                 ]
           },
@@ -13470,7 +17682,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Licença Prévia é concedida na fase preliminar do planejamento do projeto. Ela não autoriza nenhuma intervenção física no terreno, mas atesta que a localização escolhida é ambientalmente viável e estabelece os requisitos básicos e condicionantes a serem atendidos nas próximas etapas."
+                            "text": "A Licença Prévia é concedida na fase preliminar do planejamento. Ela não autoriza nenhuma intervenção física no terreno, mas atesta que a localização escolhida é ambientalmente viável e estabelece os requisitos básicos e as condicionantes a serem atendidos nas próximas etapas."
                       }
                 ]
           },
@@ -13510,7 +17722,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Licença de Instalação (LI): Liberação das Obras e Canteiro"
+                            "text": "2. Licença de Instalação (LI): liberação das obras e canteiro"
                       }
                 ]
           },
@@ -13520,7 +17732,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Licença de Instalação autoriza o início efetivo das obras de construção civil, serviços de terraplenagem, abertura de acessos e montagem das estruturas e equipamentos de controle ambiental. Ela é concedida após a aprovação detalhada do Plano de Controle Ambiental (PCA) e a comprovação do atendimento das condicionantes fixadas na LP."
+                            "text": "A Licença de Instalação autoriza o início efetivo das obras de construção civil, dos serviços de terraplenagem, da abertura de acessos e da montagem das estruturas e dos equipamentos de controle ambiental. Ela é concedida depois da aprovação do Plano de Controle Ambiental (PCA) e da comprovação do atendimento das condicionantes fixadas na LP."
                       }
                 ]
           },
@@ -13560,7 +17772,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Licença de Operação (LO): Autorização para o Funcionamento"
+                            "text": "3. Licença de Operação (LO): autorização para o funcionamento"
                       }
                 ]
           },
@@ -13570,7 +17782,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Licença de Operação autoriza o início das atividades produtivas ou comerciais do empreendimento. Sua emissão é precedida de rigorosa vistoria in loco realizada pelos técnicos do INEMA, com o objetivo de constatar se todas as medidas mitigadoras previstas no PCA foram implantadas com sucesso e se os padrões de emissão estão dentro dos limites normativos."
+                            "text": "A Licença de Operação autoriza o início das atividades produtivas ou comerciais do empreendimento. Sua emissão é precedida de vistoria no local pelos técnicos do INEMA, que verificam se as medidas mitigadoras previstas no PCA foram implantadas e se os padrões de emissão estão dentro dos limites normativos."
                       }
                 ]
           },
@@ -13597,7 +17809,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Atenção Rigorosa ao Prazo de 120 Dias da Renovação da LO",
+                "title": "Prazo de 120 dias para pedir a renovação da LO",
                 "text": "A renovação da Licença de Operação deve ser formalmente requerida com antecedência mínima de 120 dias antes do seu vencimento (Art. 14, § 4º da LC 140/2011). Isso assegura a prorrogação automática da validade da LO até a decisão final do INEMA."
           },
           {
@@ -13606,7 +17818,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modalidades Especiais e Simplificadas de Licenciamento na Bahia"
+                            "text": "Modalidades especiais e simplificadas de licenciamento na Bahia"
                       }
                 ]
           },
@@ -13616,7 +17828,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para otimizar o fluxo de análise de atividades com menor potencial de degradação, o INEMA disponibiliza ritos diferenciados:"
+                            "text": "Para atividades com menor potencial de degradação, o INEMA adota ritos diferenciados, que reduzem o número de etapas sem dispensar o controle ambiental:"
                       }
                 ]
           },
@@ -13626,7 +17838,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licença por Adesão e Compromisso (LAC): Procedimento totalmente eletrônico destinado a atividades de baixo e médio impacto pré-definidas em regulamento, concedido mediante declaração de adesão aos termos técnicos do órgão."
+                            "text": "Licença por Adesão e Compromisso (LAC): Procedimento eletrônico destinado a atividades de baixo e médio impacto definidas em regulamento, concedido mediante declaração de adesão aos termos técnicos do órgão."
                       }
                 ]
           },
@@ -13636,7 +17848,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licença de Regularização (LOR): Modalidade destinada a empreendimentos que já foram instalados ou estão em plena operação sem licença ambiental prévia, exigindo diagnóstico aprofundado de passivos."
+                            "text": "Licença de regularização (LOR): Modalidade destinada a empreendimentos que já foram instalados ou estão em operação sem licença ambiental prévia, com diagnóstico detalhado de passivos."
                       }
                 ]
           },
@@ -13646,7 +17858,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Licença Ambiental Simplificada (LS): Concedida em etapa única para empreendimentos de pequeno porte e baixo impacto ambiental."
+                            "text": "Licença ambiental simplificada (LS): Concedida em etapa única para empreendimentos de pequeno porte e baixo impacto ambiental."
                       }
                 ]
           },
@@ -13666,7 +17878,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estudos Ambientais Exigidos nos Processos do INEMA"
+                            "text": "Estudos ambientais exigidos nos processos do INEMA"
                       }
                 ]
           },
@@ -13676,7 +17888,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A qualidade técnica e o rigor metodológico dos estudos protocolados no SEIA determinam a velocidade de tramitação do processo. Os principais estudos exigidos pelo INEMA englobam:"
+                            "text": "A qualidade técnica dos estudos protocolados no SEIA influencia diretamente o tempo de tramitação: estudos incompletos geram pedidos de complementação, que alongam o processo. Os principais estudos exigidos pelo INEMA são:"
                       }
                 ]
           },
@@ -13716,7 +17928,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Inventário Florestal e Projeto de Resgate de Fauna: Documentos mandatórios para obtenção da Autorização de Supressão de Vegetação (ASV)."
+                            "text": "Inventário florestal e projeto de resgate de fauna: Documentos obrigatórios para a obtenção da Autorização de Supressão de Vegetação (ASV)."
                       }
                 ]
           },
@@ -13726,7 +17938,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Gestão de Condicionantes: Como Prevenir Notificações e Embargos"
+                            "text": "Gestão de condicionantes depois da emissão da licença"
                       }
                 ]
           },
@@ -13736,7 +17948,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Um dos maiores erros cometidos por empresas é considerar o licenciamento concluído com a emissão do documento no SEIA. Na realidade, a licença ambiental é um pacto contínuo composto por dezenas de condicionantes técnicas que possuem prazos específicos de cumprimento (mensais, semestrais ou anuais)."
+                            "text": "Um erro frequente é considerar o licenciamento concluído com a emissão do documento no SEIA. A licença ambiental vem acompanhada de condicionantes técnicas com prazos próprios de cumprimento, que podem ser mensais, semestrais ou anuais, e o atendimento delas é verificado ao longo de toda a vigência."
                       }
                 ]
           },
@@ -13746,7 +17958,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A falta de envio tempestivo de laudos de monitoramento de efluentes, relatórios de destinação de resíduos ou comprovantes de compensação florestal gera notificações automáticas do INEMA, aplicação de multas diárias e bloqueio de novos pedidos de licença."
+                            "text": "A falta de envio, no prazo, de laudos de monitoramento de efluentes, relatórios de destinação de resíduos ou comprovantes de compensação florestal pode gerar notificações do INEMA, autos de infração com multa e dificuldades na renovação da licença, já que o histórico de cumprimento das condicionantes é avaliado nesse momento."
                       }
                 ]
           },
@@ -13756,15 +17968,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A metodologia de gestão da Anjos Brandão implementa uma matriz de monitoramento contínuo de condicionantes, com auditorias preventivas periódicas e protocolos formais que garantem tranquilidade operacional aos gestores."
+                            "text": "Na Anjos Brandão, esse acompanhamento é feito com uma matriz de condicionantes que relaciona cada obrigação ao seu prazo e ao comprovante protocolado, revisada em auditorias internas periódicas. Assim, o gestor sabe com antecedência o que vence em cada mês e o que já foi entregue ao órgão."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Vantagem da Assessoria Preventiva Especializada",
-                "text": "Contratar uma consultoria ambiental sediada na Bahia com presença técnica in loco no INEMA reduz os prazos médios de tramitação em até 45%, eliminando indeferimentos por inconformidades documentais."
+                "title": "Acompanhamento técnico local",
+                "text": "Uma consultoria com equipe na Bahia acompanha o processo no SEIA, responde às notificações técnicas do INEMA dentro dos prazos e reduz o risco de indeferimento por falhas documentais."
           },
           {
                 "_type": "block",
@@ -13772,7 +17984,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Licenciamento Ambiental no INEMA (FAQ)"
+                            "text": "Perguntas frequentes sobre licenciamento ambiental no INEMA (FAQ)"
                       }
                 ]
           },
@@ -13792,7 +18004,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Processos simplificados (LAC e LS) podem ser emitidos entre poucos dias e 30 dias. Já processos ordinários trifásicos com estudos ambientais detalhados (RCA/PCA ou EIA/RIMA) levam, em média, de 6 a 18 meses, dependendo da celeridade nas respostas a eventuais notificações técnicas."
+                            "text": "Processos simplificados (LAC e LS) costumam ser concluídos entre poucos dias e 30 dias. Já processos ordinários com estudos ambientais detalhados (RCA/PCA ou EIA/RIMA) levam, em média, de 6 a 18 meses, conforme a rapidez nas respostas às notificações técnicas."
                       }
                 ]
           },
@@ -13812,7 +18024,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Operar sem LO válida configura crime ambiental tipificado no Artigo 60 da Lei Federal nº 9.605/1998 (Lei de Crimes Ambientais), passível de pena de detenção de um a seis meses, multas administrativas que podem atingir R$ 10 milhões e embargo imediato do estabelecimento."
+                            "text": "Operar sem LO válida é crime ambiental previsto no Artigo 60 da Lei Federal nº 9.605/1998 (Lei de Crimes Ambientais), com pena de detenção de um a seis meses ou multa, ou ambas. Na esfera administrativa, cabem multas que podem atingir R$ 10 milhões e o embargo do estabelecimento."
                       }
                 ]
           },
@@ -13855,25 +18067,165 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": "A consulta é realizada diretamente no portal do SEIA (Sistema Estadual de Informações Ambientais e de Recursos Hídricos) mediante o número do processo ambiental ou CNPJ do empreendedor requerente."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=237"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 237/1997, licenciamento ambiental",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Licenciamento Ambiental INEMA Bahia: Guia Completo LP LI LO",
-      metaDescription: "Guia definitivo do licenciamento ambiental no INEMA na Bahia. Conheça as etapas LP, LI e LO, prazos, estudos e como evitar embargos na sua obra.",
+      metaTitle: "Licenciamento ambiental no INEMA: etapas LP, LI e LO",
+      metaDescription: "Etapas do licenciamento ambiental no INEMA (LP, LI e LO), prazos de validade, estudos exigidos e acompanhamento das condicionantes da licença.",
       keywords: ["licenciamento ambiental inema bahia","licenciamento ambiental na bahia","licença prévia LP inema","licença de instalação LI bahia","licença de operação LO inema","SEIA inema processo ambiental"],
     },
   },
   {
     _id: 'post-8',
-    title: "Passagem de Fauna em Rodovias e Grandes Obras: Estratégias e Exigências do INEMA",
+    title: "Passagem de fauna em rodovia só funciona com cerca direcionadora e monitoramento",
     slug: "passagem-de-fauna-monitoramento-obras-infraestrutura",
-    excerpt: "Guia técnico sobre passagens de fauna, viadutos verdes e monitoramento biótico em rodovias na Bahia. Evite embargos com engenharia ambiental integrada.",
+    excerpt: "Tipos de passagem de fauna, cercas direcionadoras e monitoramento exigidos pelo INEMA em rodovias e ferrovias na Bahia.",
     publishedAt: '2026-09-08T21:04:48.000Z',
     estimatedReadTime: 12,
     featured: false,
     mainImageUrl: '/images/blog/post-8-passagem-fauna-infraestrutura.webp',
     mainImageAlt: "Passagem de fauna monumental e viaduto ecológico integrado em floresta tropical na Bahia",
-    mainImageCaption: "Estrutura de conectividade ecológica e viaduto verde para travessia segura de fauna silvestre em rodovia.",
+    mainImageCaption: "Estrutura de conectividade ecológica e viaduto verde para travessia de fauna silvestre em rodovia.",
     author: {
       name: "Patrícia Brandão",
       slug: "patricia-brandao",
@@ -13894,14 +18246,14 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": "passagem de fauna rodovias",
+                            "text": "passagens de fauna em rodovias",
                             "marks": [
                                   "strong"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e em ferrovias constitui uma das medidas mitigadoras mais rigorosas e determinantes no licenciamento ambiental de obras lineares na Bahia. O seccionamento de maciços florestais contínuos pela abertura de faixas de domínio gera o temido efeito de borda, isola populações reprodutivas e eleva drasticamente os índices de atropelamento de animais silvestres ameaçados de extinção. Integrar estruturas seguras de transposição é requisito técnico inegociável perante o INEMA e o IBAMA."
+                            "text": " e ferrovias é uma das principais medidas mitigadoras no licenciamento ambiental de obras lineares na Bahia. A abertura da faixa de domínio secciona maciços florestais contínuos, cria efeito de borda, isola populações reprodutivas e aumenta os atropelamentos de animais silvestres, inclusive de espécies ameaçadas de extinção. Por isso, o INEMA e o IBAMA costumam exigir que o projeto da obra preveja estruturas de travessia para a fauna."
                       }
                 ]
           },
@@ -13918,7 +18270,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Durante as vistorias de conformidade para a concessão da Licença de Instalação (LI) e da Licença de Operação (LO), os analistas ambientais fiscalizam com precisão se os projetos executivos contemplam passagens aéreas e subterrâneas com eficácia comprovada. Obras que desconsideram a modelagem de conectividade de paisagem sofrem notificações gravíssimas, aplicação de multas diárias e paralisações operacionais. Acesse nosso "
+                            "text": "Nas vistorias que antecedem a Licença de Instalação (LI) e a Licença de Operação (LO), os analistas verificam se o projeto executivo prevê passagens aéreas e subterrâneas e se há meios de comprovar que elas são usadas pelos animais. Projetos que não consideram a conectividade da paisagem ficam sujeitos a notificações, multas e paralisação das frentes de obra. Veja o nosso "
                       },
                       {
                             "_type": "span",
@@ -13929,7 +18281,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para estruturar as frentes da sua obra em conformidade normativa."
+                            "text": " para organizar as frentes da obra de acordo com as normas aplicáveis."
                       }
                 ]
           },
@@ -13939,7 +18291,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que São Passagens de Fauna e Qual a sua Função no Licenciamento?"
+                            "text": "O que são passagens de fauna e qual a sua função no licenciamento?"
                       }
                 ]
           },
@@ -13949,7 +18301,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A passagem de fauna em rodovias é uma estrutura de engenharia projetada para viabilizar a travessia segura de animais silvestres sobre ou sob pistas de tráfego, mitigando a mortalidade por atropelamento e restabelecendo o fluxo gênico entre fragmentos ecológicos isolados por obras lineares na Bahia."
+                            "text": "A passagem de fauna é uma estrutura de engenharia que permite a travessia de animais silvestres sobre ou sob a pista. Ela reduz a mortalidade por atropelamento e restabelece o fluxo gênico entre fragmentos de vegetação que a rodovia ou a ferrovia separou. Sem essa ligação, as populações de cada lado da via ficam isoladas e tendem a perder diversidade genética ao longo das gerações."
                       }
                 ]
           },
@@ -13966,7 +18318,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No arcabouço regulatório estadual e federal, essas estruturas são regidas pela Lei Federal nº 6.938/1981 (Política Nacional do Meio Ambiente), Lei Federal nº 5.197/1967 (Proteção à Fauna), Instrução Normativa IBAMA nº 03/2014 e pela Lei Estadual da Bahia nº 10.431/2006. Todo o detalhamento construtivo e o cronograma de instalação devem estar integrados ao Plano Básico Ambiental (PBA) e alinhados às condicionantes do "
+                            "text": "Essas estruturas se apoiam na Lei Federal nº 6.938/1981 (Política Nacional do Meio Ambiente), na Lei Federal nº 5.197/1967 (Proteção à Fauna) e na Lei Estadual da Bahia nº 10.431/2006. O detalhamento construtivo e o cronograma de instalação devem constar do Plano Básico Ambiental (PBA) e seguir as condicionantes do "
                       },
                       {
                             "_type": "span",
@@ -13984,8 +18336,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Exigência Técnica nas Condicionantes de LI e LO",
-                "text": "A liberação da Licença de Operação em rodovias concessionadas e ferrovias na Bahia fica condicionada à validação em campo da eficácia das passagens instaladas, comprovada mediante relatórios sazonais de monitoramento biótico protocolados no sistema SEIA."
+                "title": "Exigência técnica nas condicionantes de LI e LO",
+                "text": "Em rodovias concessionadas e ferrovias na Bahia, a Licença de Operação costuma ficar condicionada à comprovação, em campo, de que as passagens instaladas são usadas pela fauna. Essa comprovação é feita por relatórios sazonais de monitoramento biótico protocolados no sistema SEIA."
           },
           {
                 "_type": "block",
@@ -13993,7 +18345,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Tipologias Estruturais de Passagens de Fauna na Infraestrutura"
+                            "text": "Tipologias de passagens de fauna em obras de infraestrutura"
                       }
                 ]
           },
@@ -14003,7 +18355,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A seleção da tipologia construtiva ideal não admite improvisos e deve decorrer de estudos pretéritos de mastozoologia, herpetologia e ornitologia:"
+                            "text": "A escolha do tipo de passagem deve partir de levantamentos prévios de mastozoologia, herpetologia e ornitologia, que indicam quais espécies usam a área, por onde se deslocam e em que épocas do ano:"
                       }
                 ]
           },
@@ -14013,7 +18365,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Overpasses (Viadutos Verdes e Pontes Ecológicas Monumentais)"
+                            "text": "1. Passagens superiores (viadutos verdes e pontes ecológicas)"
                       }
                 ]
           },
@@ -14023,7 +18375,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Trata-se de estruturas monumentais sobrepostas às pistas de rolamento, recobertas por solo orgânico (topsoil), arbustos e árvores de pequeno e médio porte:"
+                            "text": "São estruturas construídas sobre as pistas de rolamento e recobertas com a camada superficial do solo, arbustos e árvores de pequeno e médio porte, de modo a reproduzir o ambiente das margens:"
                       }
                 ]
           },
@@ -14033,7 +18385,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Público-alvo biótico: Médios e grandes mamíferos (onça-parda, anta, cervídeos, lobo-guará, jaguatirica) que rejeitam transitar por ambientes escuros ou tubulares."
+                            "text": "Público-alvo biótico: Médios e grandes mamíferos (onça-parda, anta, cervídeos, lobo-guará, jaguatirica) que evitam ambientes escuros ou tubulares."
                       }
                 ]
           },
@@ -14043,7 +18395,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Critérios de engenharia: Largura útil de 30 a 60 metros, com taludes laterais suaves e instalação de barreiras visuais e acústicas para atenuar o brilho dos faróis e o ruído de frenagem dos veículos pesados."
+                            "text": "Critérios de engenharia: Largura útil de 30 a 60 metros, taludes laterais suaves e barreiras visuais e acústicas que reduzem o brilho dos faróis e o ruído de frenagem dos veículos pesados."
                       }
                 ]
           },
@@ -14053,7 +18405,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Integração de paisagem: Conexão direta com as matas ciliares e fragmentos protegidos por Reservas Legais ou APPs."
+                            "text": "Integração de paisagem: Conexão direta com as matas ciliares e com fragmentos protegidos como Reserva Legal ou APP."
                       }
                 ]
           },
@@ -14063,7 +18415,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Underpasses (Túneis e Passagens Inferiores Adaptadas)"
+                            "text": "2. Passagens inferiores (túneis e galerias adaptadas)"
                       }
                 ]
           },
@@ -14093,7 +18445,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Banqueta seca elevada: Adaptação técnica indispensável que cria passarelas secas nas laterais de bueiros hidráulicos, permitindo que a fauna atravesse mesmo durante os períodos de chuvas torrenciais."
+                            "text": "Banqueta seca elevada: Passarela seca construída nas laterais dos bueiros hidráulicos, que permite a travessia mesmo quando a galeria está conduzindo água no período chuvoso."
                       }
                 ]
           },
@@ -14103,7 +18455,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Substrato e ambientação: Fundo natural de solo e brita graduada com plantio de arbustos atrativos nas embocaduras para orientar a entrada dos animais."
+                            "text": "Substrato e ambientação: Fundo de solo natural e brita graduada, com plantio de arbustos nas embocaduras para orientar a entrada dos animais."
                       }
                 ]
           },
@@ -14113,7 +18465,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Passagens de Dossel (Passarelas Aéreas e Cordas Estruturadas)"
+                            "text": "3. Passagens de dossel (passarelas aéreas e cordas estruturadas)"
                       }
                 ]
           },
@@ -14123,7 +18475,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sistemas suspensos ancorados em postes de concreto ou árvores de grande porte nas margens da rodovia:"
+                            "text": "Sistemas suspensos ancorados em postes de concreto ou em árvores de grande porte nas margens da via:"
                       }
                 ]
           },
@@ -14143,15 +18495,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Materiais e segurança: Malhas entrelaçadas de cabos de aço galvanizado com revestimento plástico UV e cordas sintéticas reforçadas, projetadas para resistir a rajadas de vento sem oscilação excessiva."
+                            "text": "Materiais e segurança: Malhas de cabos de aço galvanizado com revestimento plástico resistente a UV e cordas sintéticas reforçadas, dimensionadas para resistir a rajadas de vento sem oscilação excessiva."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "A armadilha dos bueiros sem banqueta seca",
-                "text": "Projetar bueiros convencionais sem banquetas secas elevadas inutiliza a passagem durante quase seis meses por ano na Bahia. Isso motiva notificações imediatas de não conformidade expedidas pelos fiscais do INEMA."
+                "title": "Bueiros sem banqueta seca",
+                "text": "Bueiros convencionais sem banqueta seca elevada ficam inutilizáveis pela fauna durante o período chuvoso, quando a galeria está ocupada pela água. A falha costuma ser apontada como não conformidade nas vistorias do INEMA."
           },
           {
                 "_type": "block",
@@ -14159,7 +18511,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cercas Direcionadoras e Barreiras Antifuga: O Segredo da Eficiência"
+                            "text": "Cercas direcionadoras e barreiras antifuga"
                       }
                 ]
           },
@@ -14169,7 +18521,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Uma passagem de fauna, por mais moderna que seja, torna-se inútil se os animais não forem direcionados até a sua embocadura. A instalação de cercas direcionadoras (funnel fences) ao longo da faixa de domínio é o componente mais crítico do projeto executivo:"
+                            "text": "Sem cercas que conduzam os animais até a embocadura, a passagem de fauna tem uso reduzido, por melhor que seja a estrutura. Os animais seguem suas rotas habituais e continuam cruzando a pista nos mesmos pontos. Por isso, as cercas direcionadoras instaladas ao longo da faixa de domínio são parte central do projeto executivo:"
                       }
                 ]
           },
@@ -14179,7 +18531,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Extensão e angulação: As cercas devem se estender por no mínimo 500 a 1.000 metros em cada margem da passagem, afunilando gradualmente em direção à embocadura para capturar as rotas de forrageamento."
+                            "text": "Extensão e angulação: As cercas devem se estender por no mínimo 500 a 1.000 metros em cada margem da passagem, afunilando gradualmente em direção à embocadura para interceptar as rotas de forrageamento."
                       }
                 ]
           },
@@ -14189,7 +18541,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Malha enterrada: Para conter tatus, pacas e canídeos que escavam sob a cerca, a tela galvanizada deve possuir enterramento vertical de 40 a 50 cm no solo com dobra horizontal de 30 cm voltada para o interior da mata."
+                            "text": "Malha enterrada: Para conter tatus, pacas e canídeos que escavam sob a cerca, a tela galvanizada deve ser enterrada de 40 a 50 cm no solo, com dobra horizontal de 30 cm voltada para o lado da mata."
                       }
                 ]
           },
@@ -14199,7 +18551,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dispositivos de escape (One-Way Gates): Caso um animal salte ou consiga transpor a barreira e entre na pista, ele deve encontrar rampas de escape em terra ou portões unidirecionais que permitam sua saída para fora da rodovia, impedindo o retorno."
+                            "text": "Dispositivos de saída unidirecional: Se um animal saltar ou transpuser a barreira e chegar à pista, precisa encontrar rampas de escape em terra ou portões unidirecionais que permitam a saída da rodovia e impeçam o retorno."
                       }
                 ]
           },
@@ -14209,7 +18561,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Metodologia de Monitoramento Biótico e Afugentamento em Obra"
+                            "text": "Metodologia de monitoramento biótico e afugentamento em obra"
                       }
                 ]
           },
@@ -14226,7 +18578,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A aprovação das condicionantes da LO exige um rigoroso monitoramento antes, durante e após a implantação física do empreendimento. Antes do desmatamento inicial, é obrigatório realizar o inventário prévio em consonância com a "
+                            "text": "As condicionantes da LO pedem monitoramento antes, durante e depois da implantação física do empreendimento. Antes do desmatamento inicial, é obrigatório realizar o inventário prévio, em conformidade com a "
                       },
                       {
                             "_type": "span",
@@ -14237,7 +18589,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e os protocolos de afugentamento de campo."
+                            "text": " e com os protocolos de afugentamento de campo."
                       }
                 ]
           },
@@ -14254,7 +18606,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Durante as frentes de terraplenagem, biólogos especializados acompanham o corte da vegetação aplicando os procedimentos descritos em nosso "
+                            "text": "Durante a terraplenagem, biólogos acompanham o corte da vegetação seguindo os procedimentos descritos no nosso "
                       },
                       {
                             "_type": "span",
@@ -14265,7 +18617,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Na fase pós-obra, a efetividade da transposição é auditada por armadilhas fotográficas com sensores infravermelhos (camera traps) operando 24 horas por dia."
+                            "text": ". Depois da obra, o uso efetivo das passagens é verificado com armadilhas fotográficas com sensor infravermelho, que operam 24 horas por dia."
                       }
                 ]
           },
@@ -14275,7 +18627,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Os dados brutos são processados por softwares especializados em ecologia de estradas (como o SIRIEMA), calculando a taxa de transposição com sucesso, a identificação taxonômica das espécies e a redução percentual da mortalidade rodoviária frente à linha de base original."
+                            "text": "Os registros são processados em softwares de ecologia de estradas, como o SIRIEMA, que calculam a taxa de travessias bem-sucedidas, identificam as espécies e comparam a mortalidade na rodovia com a linha de base anterior à obra. É essa comparação que permite ao órgão avaliar se a medida mitigadora cumpriu a função prevista no licenciamento. Sem a linha de base, o relatório descreve a estrutura instalada, mas não demonstra o resultado."
                       }
                 ]
           },
@@ -14285,7 +18637,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Casos Práticos em Rodovias e Ferrovias da Bahia"
+                            "text": "Diferenças por bioma em rodovias e ferrovias da Bahia"
                       }
                 ]
           },
@@ -14295,7 +18647,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No território baiano, os desafios variam profundamente de acordo com o bioma em intervenção:"
+                            "text": "Na Bahia, as soluções variam conforme o bioma atravessado pela obra:"
                       }
                 ]
           },
@@ -14305,7 +18657,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Litoral Norte e Mata Atlântica (BA-099 e BR-101): Foco intensivo em passagens de dossel para primatas e túneis para anfíbios em áreas de brejo e restinga úmida."
+                            "text": "Litoral Norte e Mata Atlântica (BA-099 e BR-101): Prioridade para passagens de dossel para primatas e túneis para anfíbios em áreas de brejo e restinga úmida."
                       }
                 ]
           },
@@ -14315,7 +18667,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Caatinga e Chapada Diamantina (BR-242 e trechos da FIOL): Demanda prioritária de túneis inferiores para tatus, tamanduás e carnívoros, exigindo estruturas com sombreamento térmico para mitigar o calor extremo do pavimento asfáltico."
+                            "text": "Caatinga e Chapada Diamantina (BR-242 e trechos da FIOL): Prioridade para túneis inferiores para tatus, tamanduás e carnívoros, com sombreamento nas embocaduras para atenuar o calor do pavimento asfáltico."
                       }
                 ]
           },
@@ -14325,7 +18677,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cerrado do Oeste Baiano (BR-020 e BR-135): Necessidade de viadutos verdes monumentais capazes de suportar a movimentação contínua de grandes herbívoros e predadores de topo de cadeia alimentar."
+                            "text": "Cerrado do oeste baiano (BR-020 e BR-135): Maior demanda por viadutos verdes, adequados ao deslocamento de grandes herbívoros e predadores de topo de cadeia alimentar."
                       }
                 ]
           },
@@ -14335,7 +18687,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como a Consultoria Anjos Brandão Viabiliza sua Obra Linear"
+                            "text": "Como a Anjos Brandão atua em passagens de fauna"
                       }
                 ]
           },
@@ -14357,7 +18709,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Com corpo técnico multidisciplinar de engenheiros civis, ambientais e biólogos especialistas em ecologia de paisagem, a "
+                            "text": "A "
                       },
                       {
                             "_type": "span",
@@ -14368,7 +18720,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " entrega projetos executivos completos de passagens de fauna, estudos de atropelamento, protocolos no SEIA e relatórios auditáveis. Conheça também nossas soluções integradas no segmento de "
+                            "text": ", formada por engenheiros civis e ambientais e por biólogos com experiência em ecologia de paisagem, elabora projetos executivos de passagens de fauna, estudos de atropelamento, protocolos no SEIA e relatórios de monitoramento. Veja também nossos conteúdos sobre "
                       },
                       {
                             "_type": "span",
@@ -14379,7 +18731,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para blindar seus projetos contra embargos e paralisações operacionais."
+                            "text": "."
                       }
                 ]
           },
@@ -14389,7 +18741,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Passagem de Fauna em Rodovias (FAQ)"
+                            "text": "Perguntas frequentes sobre passagem de fauna em rodovias (FAQ)"
                       }
                 ]
           },
@@ -14409,7 +18761,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não obrigatoriamente viadutos verdes monumentais. A imposição de viadutos verdes recai sobre áreas de alta sensibilidade ecológica, zonas de amortecimento de Unidades de Conservação ou rotas de grandes mamíferos. Na maioria dos trechos, a combinação de túneis inferiores com banquetas secas e passagens aéreas de dossel atende integralmente às exigências do INEMA e do IBAMA."
+                            "text": "Não. Viadutos verdes costumam ser exigidos em áreas de alta sensibilidade ecológica, em zonas de amortecimento de Unidades de Conservação ou em rotas de grandes mamíferos. Na maior parte dos trechos, a combinação de túneis inferiores com banquetas secas e passagens aéreas de dossel atende às exigências do INEMA e do IBAMA."
                       }
                 ]
           },
@@ -14429,7 +18781,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Em média, o órgão ambiental estipula nas condicionantes da LO o monitoramento contínuo por no mínimo 2 a 5 anos, com apresentação semestral ou anual dos relatórios consolidados de eficácia."
+                            "text": "Em geral, as condicionantes da LO fixam monitoramento contínuo de no mínimo 2 a 5 anos, com relatórios consolidados semestrais ou anuais sobre o uso das passagens."
                       }
                 ]
           },
@@ -14449,7 +18801,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O descumprimento de condicionante ambiental configura infração gravíssima sob o Decreto Federal nº 6.514/2008 e Lei de Crimes Ambientais (Lei 9.605/1998), acarretando multas diárias que podem atingir dezenas de milhões de reais e a suspensão imediata da Licença de Operação."
+                            "text": "O descumprimento de condicionante ambiental é infração prevista no Decreto Federal nº 6.514/2008 e na Lei de Crimes Ambientais (Lei 9.605/1998). As consequências incluem multa, que pode ser aplicada por dia enquanto a irregularidade persistir, e a suspensão da Licença de Operação."
                       }
                 ]
           },
@@ -14469,22 +18821,138 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Biólogos, engenheiros ambientais, médicos veterinários e engenheiros florestais com comprovada especialização em ecologia de estradas e ART ou TRT ativa junto ao CRBio, CREA ou CRMV."
+                            "text": "Biólogos, engenheiros ambientais, médicos veterinários e engenheiros florestais com experiência comprovada em ecologia de estradas e ART ou TRT ativa junto ao CRBio, CREA ou CRMV."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.938/1981, Política Nacional do Meio Ambiente",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l5197.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 5.197/1967, proteção à fauna",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Passagem de Fauna em Rodovias na Bahia | Anjos Brandão",
-      metaDescription: "Guia técnico sobre passagens de fauna e monitoramento biótico em obras de infraestrutura na Bahia. Conheça as exigências do INEMA e evite embargos.",
+      metaTitle: "Passagem de fauna em rodovias na Bahia | Anjos Brandão",
+      metaDescription: "Passagens de fauna e monitoramento biótico em obras de infraestrutura na Bahia: tipos de estrutura, cercas direcionadoras e exigências do INEMA.",
       keywords: ["passagem de fauna rodovias","passagem de fauna infraestrutura bahia","monitoramento de fauna inema","viadutos verdes corredor ecologico","afugentamento e resgate de fauna obra","licenciamento ambiental obras lineares"],
     },
   },
   {
     _id: 'post-2',
-    title: "PGRS na Construção Civil: Como Reduzir Custos e Garantir Conformidade",
+    title: "O gerador responde pelos resíduos da obra: como montar o PGRS da construção civil",
     slug: "pgrs-construcao-civil-reducao-custos-conformidade",
-    excerpt: "Aprenda a estruturar o PGRS na construção civil, classificar resíduos Classe A a D conforme o CONAMA 307 e economizar na destinação de RCC.",
+    excerpt: "Como estruturar o PGRS da obra (PGRCC na Resolução CONAMA 307), classificar os resíduos das Classes A a D e reduzir gastos com a destinação de RCC.",
     publishedAt: '2026-08-18T20:11:32.000Z',
     estimatedReadTime: 10,
     featured: false,
@@ -14507,7 +18975,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A implementação eficiente do PGRS na construção civil consolidou-se como um divisor de águas na gestão moderna de canteiros de obras. Se no passado a gestão de entulho era tratada apenas como um custo residual ou mero descarte em caçambas, hoje o Plano de Gerenciamento de Resíduos Sólidos representa uma poderosa alavanca de redução de custos operacionais, aumento de produtividade e atendimento rigoroso aos requisitos ESG das grandes incorporadoras e construtoras."
+                            "text": "O plano de gerenciamento de resíduos mudou a forma de gerir o canteiro de obras. Durante muito tempo o entulho foi tratado como custo residual, resolvido com caçambas e descarte. Hoje o PGRS na construção civil organiza a segregação, o transporte e a destinação dos resíduos, ajuda a reduzir o desperdício de materiais e atende aos requisitos ambientais e de ESG que incorporadoras e construtoras passaram a cobrar de suas obras."
                       }
                 ]
           },
@@ -14517,7 +18985,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Empreendimentos que não possuem um PGRS na construção civil estruturado enfrentam desperdício descontrolado de insumos, autuações frequentes de secretarias municipais de meio ambiente e do INEMA, paralisação de frentes de trabalho e impossibilidade de obter o Habite-se final. Neste artigo completo, abordamos as normas vigentes, a classificação dos resíduos conforme a Resolução CONAMA nº 307/2002 e as melhores práticas para transformar sobras em economia real."
+                            "text": "Obras sem um plano estruturado tendem a desperdiçar insumos e ficam sujeitas a autuações das secretarias municipais de meio ambiente e do INEMA, à paralisação de frentes de trabalho e a dificuldades na obtenção do Habite-se nos municípios que exigem a comprovação da destinação dos resíduos. Este artigo apresenta as normas aplicáveis, a classificação dos resíduos conforme a Resolução CONAMA nº 307/2002 e as práticas de canteiro que reduzem o custo de destinação."
                       }
                 ]
           },
@@ -14527,7 +18995,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É o PGRS e Qual Sua Base Legal na Construção Civil?"
+                            "text": "O que é o PGRS e qual sua base legal na construção civil"
                       }
                 ]
           },
@@ -14537,7 +19005,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O PGRS na construção civil (frequentemente denominado PGRCC - Plano de Gerenciamento de Resíduos da Construção Civil) é um documento técnico detalhado que diagnostica, quantifica e estabelece procedimentos operacionais para todas as etapas do manejo de resíduos: geração, minimização, triagem na fonte, acondicionamento, armazenamento temporário, transporte e destinação final ambientalmente licenciada."
+                            "text": "A Resolução CONAMA nº 307/2002 chama esse documento de Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC). Neste artigo usamos PGRS, sigla pela qual o plano costuma ser chamado nas obras, mas o nome dado pela norma é PGRCC. Trata-se de um documento técnico que diagnostica e quantifica os resíduos e estabelece procedimentos para todas as etapas do manejo: geração, minimização, triagem na fonte, acondicionamento, armazenamento temporário, transporte e destinação final em locais licenciados."
                       }
                 ]
           },
@@ -14547,7 +19015,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O arcabouço normativo que torna o PGRS mandatório no Brasil é composto por:"
+                            "text": "A obrigação de elaborar e seguir o plano decorre do seguinte conjunto de normas:"
                       }
                 ]
           },
@@ -14557,7 +19025,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Lei Federal nº 12.305/2010: Institui a Política Nacional de Resíduos Sólidos (PNRS), consagrando o princípio da responsabilidade compartilhada pelo ciclo de vida dos produtos e a proibição de descarte de resíduos em locais não autorizados."
+                            "text": "Lei federal nº 12.305/2010: Institui a Política Nacional de Resíduos Sólidos (PNRS), consagrando o princípio da responsabilidade compartilhada pelo ciclo de vida dos produtos e a proibição de descarte de resíduos em locais não autorizados."
                       }
                 ]
           },
@@ -14567,7 +19035,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resolução CONAMA nº 307/2002 (e alterações das Resoluções 348/2004, 431/2011 e 448/2012): Estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil, atribuindo aos geradores a responsabilidade integral pelo seu manejo."
+                            "text": "Resolução CONAMA nº 307/2002 (e alterações das Resoluções 348/2004, 431/2011 e 448/2012): Estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil, prevê o PGRCC e atribui aos geradores a responsabilidade pelo manejo dos resíduos."
                       }
                 ]
           },
@@ -14584,8 +19052,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Responsabilidade Legal Objetiva do Gerador",
-                "text": "O Artigo 3º da Resolução CONAMA 307 determina que os geradores de resíduos da construção civil são diretamente responsáveis pelo gerenciamento dos resíduos, respondendo civil, penal e administrativamente por qualquer destinação inadequada."
+                "title": "Responsabilidade do gerador",
+                "text": "A Resolução CONAMA 307 atribui aos geradores de resíduos da construção civil a responsabilidade pelo gerenciamento desses resíduos. Em caso de destinação inadequada, o gerador pode responder nas esferas civil, penal e administrativa."
           },
           {
                 "_type": "block",
@@ -14593,7 +19061,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Classificação Normativa dos Resíduos da Construção Civil (Classes A a D)"
+                            "text": "Classificação dos resíduos da construção civil (Classes A a D)"
                       }
                 ]
           },
@@ -14603,7 +19071,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para que o PGRS na construção civil produza resultados práticos, a equipe de engenharia e os operários do canteiro devem dominar a segregação dos materiais em quatro classes fundamentais:"
+                            "text": "Para que o plano funcione no dia a dia, a equipe de engenharia e os operários precisam saber separar os materiais nas quatro classes definidas pela resolução. A classe determina a forma de acondicionamento e o destino permitido para cada material, e a mistura entre classes compromete o reaproveitamento."
                       }
                 ]
           },
@@ -14613,7 +19081,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos Classe A: Reutilizáveis e Recicláveis como Agregados"
+                            "text": "Resíduos Classe A: reutilizáveis e recicláveis como agregados"
                       }
                 ]
           },
@@ -14653,7 +19121,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos Classe B: Recicláveis para Outras Destinações Comerciais"
+                            "text": "Resíduos Classe B: recicláveis para outras destinações"
                       }
                 ]
           },
@@ -14673,7 +19141,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Potencial de reaproveitamento: Segregação limpa para comercialização com usinas de reciclagem ou doação a cooperativas de catadores credenciadas, gerando receita acessória para o empreendimento."
+                            "text": "Potencial de reaproveitamento: Segregação limpa para comercialização com recicladores ou doação a cooperativas de catadores credenciadas, o que pode gerar receita para o empreendimento."
                       }
                 ]
           },
@@ -14683,7 +19151,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos Classe C: Resíduos sem Tecnologia Econômica de Reciclagem"
+                            "text": "Resíduos Classe C: resíduos sem tecnologia econômica de reciclagem"
                       }
                 ]
           },
@@ -14693,7 +19161,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Materiais para os quais ainda não foram desenvolvidas tecnologias comercialmente viáveis de recuperação em larga escala, como placas de gesso acartonado contaminadas com impurezas, fitas isolantes, mantas asfálticas residuais e embalagens multicamadas."
+                            "text": "Materiais para os quais ainda não há tecnologia comercialmente viável de recuperação em larga escala, como fitas isolantes, mantas asfálticas residuais e embalagens multicamadas."
                       }
                 ]
           },
@@ -14713,7 +19181,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos Classe D: Resíduos Perigosos do Canteiro"
+                            "text": "Resíduos Classe D: resíduos perigosos do canteiro"
                       }
                 ]
           },
@@ -14723,7 +19191,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resíduos perigosos oriundos do processo de construção ou reformas, tais como tintas, solventes, óleos lubrificantes de maquinário, vernizes, estopas contaminadas com graxa, solventes desengraxantes, lâmpadas fluorescentes e telhas de fibrocimento com amianto."
+                            "text": "Resíduos perigosos oriundos do processo de construção ou de reformas, tais como tintas, solventes, óleos lubrificantes de maquinário, vernizes, estopas contaminadas com graxa, lâmpadas fluorescentes e telhas de fibrocimento com amianto."
                       }
                 ]
           },
@@ -14740,7 +19208,7 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Proibição de Bota-Foras Clandestinos e Queima",
+                "title": "Proibição de bota-foras clandestinos e queima",
                 "text": "É expressamente vedada a disposição de resíduos de construção em corpos hídricos, encostas, áreas de preservação permanente ou terrenos baldios, bem como a queima de madeira tratada ou plástico a céu aberto."
           },
           {
@@ -14749,7 +19217,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como o PGRS Reduz Custos Diretos no Canteiro de Obras"
+                            "text": "Como o PGRS reduz custos diretos no canteiro"
                       }
                 ]
           },
@@ -14759,7 +19227,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A aplicação rigorosa do PGRS na construção civil gera economia financeira comprovada em diversas frentes da obra:"
+                            "text": "Aplicado no dia a dia, o plano reduz custos em várias frentes da obra:"
                       }
                 ]
           },
@@ -14769,7 +19237,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Redução de Gastos com Caçambas: A compactação e segregação correta evitam o transporte de espaços vazios (ar) nas caçambas, reduzindo o número total de viagens pagas à transportadora em até 40%."
+                            "text": "Menos caçambas: A segregação correta e a compactação dos materiais evitam pagar pelo transporte de espaço vazio e reduzem o número de viagens contratadas com a transportadora."
                       }
                 ]
           },
@@ -14779,7 +19247,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Britagem Móvel e Reuso de Concreto: O processamento de sobras de concreto e alvenaria in loco transforma entulho em brita corrida e bica corrida para pavimentação, eliminando a compra de agregados virgens de pedreiras."
+                            "text": "Britagem móvel e reuso de concreto: O processamento de sobras de concreto e alvenaria no canteiro transforma entulho em brita corrida e bica corrida para pavimentação, o que reduz a compra de agregados de pedreira."
                       }
                 ]
           },
@@ -14789,7 +19257,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Venda de Sucata Metálica e Papelão: A venda periódica de sobras de aço de armação e embalagens de papelão gera recursos que subsidiam treinamentos de segurança da equipe de campo."
+                            "text": "Venda de sucata metálica e papelão: A venda periódica de sobras de aço de armação e de embalagens de papelão gera receita que pode ser reinvestida na própria obra, por exemplo em treinamentos da equipe de campo."
                       }
                 ]
           },
@@ -14799,7 +19267,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Prevenção de Multas e Paralisações: Elimina o risco de autos de infração de órgãos fiscalizadores e garante agilidade na emissão do Habite-se municipal."
+                            "text": "Prevenção de multas e paralisações: A documentação em dia reduz o risco de autos de infração e facilita a comprovação da destinação quando ela é exigida para o Habite-se municipal."
                       }
                 ]
           },
@@ -14809,7 +19277,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "MTR Online e Rastreabilidade Total no SINIR"
+                            "text": "MTR online e rastreabilidade no SINIR"
                       }
                 ]
           },
@@ -14819,15 +19287,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Com a obrigatoriedade nacional do Sistema MTR Online integrado ao SINIR, toda saída de caçamba ou caminhão do canteiro de obras exige a emissão prévia do manifesto digital. As construtoras devem manter arquivados os Certificados de Destinação Final (CDF) emitidos pelos receptores dos resíduos para fins de comprovação perante auditorias de certificação ISO 14001 e órgãos municipais."
+                            "text": "Com a obrigatoriedade nacional do Sistema MTR Online, integrado ao SINIR, toda saída de caçamba ou caminhão do canteiro exige a emissão prévia do manifesto digital. As construtoras devem manter arquivados os Certificados de Destinação Final (CDF) emitidos pelos receptores dos resíduos, que servem de comprovação em auditorias de certificação ISO 14001 e perante os órgãos municipais. O conjunto de manifestos e certificados também permite conferir, ao fim da obra, se os volumes destinados correspondem ao que foi previsto no plano."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Treinamento e Cultura de Canteiro Limpo",
-                "text": "O segredo da segregação eficiente é a educação dos encarregados e serventes. A instalação de estações de coleta bem sinalizadas e a inclusão do tema nos Diálogos Diários de Segurança (DDS) reduzem drasticamente a mistura indevida de resíduos."
+                "title": "Treinamento e cultura de canteiro limpo",
+                "text": "A segregação depende sobretudo da orientação de encarregados e serventes. Estações de coleta bem sinalizadas e a inclusão do tema nos Diálogos Diários de Segurança (DDS) reduzem a mistura indevida de resíduos."
           },
           {
                 "_type": "block",
@@ -14835,7 +19303,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre PGRS na Construção Civil (FAQ)"
+                            "text": "Perguntas frequentes sobre PGRS na construção civil (FAQ)"
                       }
                 ]
           },
@@ -14855,7 +19323,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Pequenas reformas com geração de resíduos insignificantes são regidas pelos serviços públicos municipais de coleta de entulho. No entanto, obras de médio e grande porte, edificações verticais, loteamentos e demolições exigem obrigatoriamente o PGRS protocolado e aprovado com ART."
+                            "text": "Pequenas reformas com geração reduzida de resíduos são atendidas pelos serviços públicos municipais de coleta de entulho. Já obras de médio e grande porte, edificações verticais, loteamentos e demolições exigem o plano protocolado e aprovado, com ART."
                       }
                 ]
           },
@@ -14875,7 +19343,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O PGRS permanece válido durante todo o período de execução física da obra. Se houver alterações substanciais no projeto arquitetônico, aumento de área construída ou mudanças no método construtivo, o plano deve sofrer revisão técnica."
+                            "text": "O PGRS permanece válido durante todo o período de execução física da obra. Se houver alterações substanciais no projeto arquitetônico, aumento de área construída ou mudanças no método construtivo, o plano deve passar por revisão técnica."
                       }
                 ]
           },
@@ -14915,22 +19383,66 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O transporte e descarte sem MTR configura infração ambiental gravíssima, sujeitando a construtora e o transportador à apreensão do veículo, embargo da obra e autuação com multas pesadas."
+                            "text": "O transporte e o descarte sem MTR constituem infração ambiental e sujeitam a construtora e o transportador a autos de infração com multa e, conforme o caso, à apreensão do veículo e ao embargo da obra."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=305"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 307/2002, resíduos da construção civil",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "PGRS na Construção Civil: Redução de Custos e Normas",
-      metaDescription: "Aprenda a estruturar o PGRS na construção civil, classificar resíduos Classe A a D conforme o CONAMA 307 e economizar na destinação de RCC.",
+      metaTitle: "PGRS na construção civil: redução de custos e normas",
+      metaDescription: "Como estruturar o PGRS da obra (PGRCC na Resolução CONAMA 307), classificar os resíduos das Classes A a D e reduzir gastos com a destinação de RCC.",
       keywords: ["PGRS na construção civil","PGRS construção civil","gestão de resíduos RCC bahia","classificação conama 307","reduzir custos caçamba entulho","plano gerenciamento resíduos obra"],
     },
   },
   {
     _id: 'post-11',
-    title: "Licenciamento Ambiental de Parques Solares e Eólicos na Bahia: Ritos e Exigências do INEMA",
+    title: "Parque solar ou eólico na Bahia: a linha de transmissão exige licença própria",
     slug: "licenciamento-ambiental-energia-solar-eolica-bahia",
-    excerpt: "Guia prático do licenciamento de parques solares e eólicos na Bahia. Conheça as etapas no SEIA, estudos bióticos e evite atrasos. Fale conosco.",
+    excerpt: "Etapas do licenciamento de parques solares e eólicos na Bahia: estudos de fauna, LP, LI e LO no SEIA e licença própria da linha de transmissão.",
     publishedAt: '2026-09-08T21:03:48.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -14953,18 +19465,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A obtenção do "
+                            "text": "O "
                       },
                       {
                             "_type": "span",
-                            "text": "licenciamento ambiental energia solar bahia",
+                            "text": "licenciamento ambiental de usinas solares",
                             "marks": [
                                   "strong"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e dos complexos eólicos é a pedra angular para investidores e desenvolvedores que buscam viabilizar usinas geradoras no estado líder em transição energética no Brasil. Com radiação solar privilegiada no semiárido e ventos constantes e unidirecionais no Vale do São Francisco e Sudoeste baiano, a Bahia atrai bilhões de reais em novos empreendimentos. No entanto, a complexidade dos ritos no SEIA e o rigor dos estudos bióticos exigidos pelo INEMA exigem planejamento técnico refinado."
+                            "text": " e de complexos eólicos é etapa central para quem desenvolve projetos de geração na Bahia, um dos principais estados do país em energia eólica e solar. A radiação solar do semiárido e os ventos constantes e unidirecionais do Vale do São Francisco e do Sudoeste baiano atraem novos empreendimentos ao estado. Os ritos no SEIA e os estudos bióticos exigidos pelo INEMA, porém, pedem planejamento técnico desde a fase de prospecção das áreas."
                       }
                 ]
           },
@@ -14981,18 +19493,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Falhas na caracterização de fragmentos florestais ou no mapeamento de corredores de avifauna causam atrasos que comprometem a entrada em operação comercial (COD) pactuada junto à CCEE e ANEEL. Acesse nosso "
+                            "text": "Falhas na caracterização de fragmentos florestais ou no mapeamento das rotas de aves causam atrasos que podem comprometer a data de entrada em operação comercial (COD) pactuada junto à CCEE e à ANEEL. Veja o nosso "
                       },
                       {
                             "_type": "span",
-                            "text": "guia definitivo de licenciamento ambiental no INEMA",
+                            "text": "guia de licenciamento ambiental no INEMA",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " para conhecer todas as etapas regulatórias estaduais."
+                            "text": " com as etapas do processo estadual."
                       }
                 ]
           },
@@ -15002,7 +19514,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como Funciona o Licenciamento de Energias Renováveis na Bahia?"
+                            "text": "Como funciona o licenciamento de energias renováveis na Bahia?"
                       }
                 ]
           },
@@ -15012,7 +19524,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O licenciamento de parques solares e eólicos no INEMA é o processo administrativo que autoriza a localização, implantação e operação de usinas geradoras, subestações e linhas de transmissão, avaliando impactos na Caatinga e Cerrado, supressão vegetal e rotas de fauna com condicionantes no SEIA."
+                            "text": "O licenciamento de parques solares e eólicos no INEMA é o processo administrativo que autoriza a localização, a implantação e a operação de usinas geradoras, subestações e linhas de transmissão. Nele são avaliados os impactos sobre a Caatinga e o Cerrado, a supressão de vegetação e as rotas de fauna, que resultam em condicionantes registradas no SEIA."
                       }
                 ]
           },
@@ -15029,7 +19541,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A disciplina legal é regida pela Lei Estadual nº 10.431/2006, pelo Decreto Estadual nº 14.024/2012 e por resoluções específicas do Conselho Estadual do Meio Ambiente (CEPRAM), em consonância com as Resoluções CONAMA nº 237/1997 e 462/2014 (específica para energia eólica terrestre). Todo o processo tramita obrigatoriamente pelo sistema SEIA, exigindo prévia "
+                            "text": "A base legal é a Lei Estadual nº 10.431/2006, o Decreto Estadual nº 14.024/2012 e resoluções específicas do Conselho Estadual do Meio Ambiente (CEPRAM), em conjunto com as Resoluções CONAMA nº 237/1997 e 462/2014 (específica para energia eólica em superfície terrestre). O processo tramita pelo sistema SEIA e depende de prévia "
                       },
                       {
                             "_type": "span",
@@ -15040,15 +19552,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para a limpeza dos módulos geradores."
+                            "text": " para a limpeza das áreas dos módulos geradores."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Resolução CONAMA 462/2014 para Complexos Eólicos",
-                "text": "Empreendimentos eólicos em áreas de baixo impacto ambiental podem tramitar mediante Relatório Ambiental Simplificado (RAS). Entretanto, usinas localizadas em áreas de preservação, zonas de pouso de aves migratórias ou ecossistemas dunares exigem obrigatoriamente EIA/RIMA completo com audiências públicas."
+                "title": "Resolução CONAMA 462/2014 para complexos eólicos",
+                "text": "Empreendimentos eólicos em áreas de baixo impacto ambiental podem tramitar com Relatório Ambiental Simplificado (RAS). Usinas localizadas em áreas de preservação, zonas de pouso de aves migratórias ou ecossistemas de dunas exigem EIA/RIMA completo, com audiências públicas."
           },
           {
                 "_type": "block",
@@ -15056,7 +19568,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ritos Processuais: Do Estudo Prévio à Licença de Operação"
+                            "text": "Ritos processuais: do estudo prévio à Licença de Operação"
                       }
                 ]
           },
@@ -15066,7 +19578,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O ciclo de licenciamento de um parque renovável na Bahia costuma se estruturar em três etapas sucessivas:"
+                            "text": "O licenciamento de um parque renovável na Bahia costuma seguir três etapas sucessivas, cada uma com estudos e exigências próprios:"
                       }
                 ]
           },
@@ -15076,7 +19588,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Licença Prévia (LP): Viabilidade Locacional e Estudos Bióticos"
+                            "text": "1. Licença Prévia (LP): viabilidade locacional e estudos bióticos"
                       }
                 ]
           },
@@ -15086,7 +19598,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Momento de atestar que a poligonal do complexo energético não interfere em Unidades de Conservação de Proteção Integral ou terras quilombolas e indígenas:"
+                            "text": "Nesta fase, verifica-se se a poligonal do complexo interfere em Unidades de Conservação de Proteção Integral ou em territórios quilombolas e indígenas:"
                       }
                 ]
           },
@@ -15096,7 +19608,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estudos de Avifauna e Quirópteros: Campanhas contínuas de 12 meses (abrangendo período de seca e período chuvoso) com pontos de escuta, redes de neblina e detectores de ultrassom bioacústico."
+                            "text": "Estudos de avifauna e quirópteros: Campanhas ao longo de 12 meses, cobrindo o período seco e o chuvoso, com pontos de escuta, redes de neblina e detectores bioacústicos de ultrassom."
                       }
                 ]
           },
@@ -15106,7 +19618,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Zoneamento de Risco de Colisão: Modelagem da trajetória de voo de aves migratórias em relação ao raio de giro das pás dos aerogeradores."
+                            "text": "Zoneamento de risco de colisão: Modelagem das trajetórias de voo de aves migratórias em relação ao raio de giro das pás dos aerogeradores."
                       }
                 ]
           },
@@ -15116,7 +19628,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Efeito Lago Fotovoltaico (Lake Effect): Avaliação da atração de aves aquáticas e insetos sobre as placas solares fotovoltaicas brilhantes em áreas áridas."
+                            "text": "Efeito lago fotovoltaico: Avaliação da atração de aves aquáticas e insetos pelas superfícies refletoras das placas em áreas áridas, que podem ser confundidas com espelhos d'água."
                       }
                 ]
           },
@@ -15126,7 +19638,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Licença de Instalação (LI): Liberação dos Canteiros e Praças de Montagem"
+                            "text": "2. Licença de Instalação (LI): liberação dos canteiros e praças de montagem"
                       }
                 ]
           },
@@ -15136,7 +19648,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A concessão da LI autoriza o início das obras de terraplenagem, abertura de estradas de serviço, fundações de concreto armado e montagem eletromecânica:"
+                            "text": "A LI autoriza o início da terraplenagem, a abertura de estradas de serviço, as fundações de concreto armado e a montagem eletromecânica:"
                       }
                 ]
           },
@@ -15146,7 +19658,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Apresentação do Plano de Controle Ambiental (PCA) detalhando drenagem perimetral e controle de erosão."
+                            "text": "Apresentação do Plano de Controle Ambiental (PCA), com o detalhamento da drenagem perimetral e do controle de erosão."
                       }
                 ]
           },
@@ -15176,7 +19688,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Licença de Operação (LO): Liberação para Geração e Injeção no SIN"
+                            "text": "3. Licença de Operação (LO): liberação para geração e injeção no SIN"
                       }
                 ]
           },
@@ -15186,7 +19698,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Autorização concedida após vistoria dos técnicos do INEMA para constatar o cumprimento das condicionantes de engenharia:"
+                            "text": "Concedida após vistoria dos técnicos do INEMA que confirma o cumprimento das condicionantes:"
                       }
                 ]
           },
@@ -15196,7 +19708,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Instalação de sinalizadores noturnos e sistemas de parada automática (curtailment) de aerogeradores durante a passagem de bandos de aves migratórias."
+                            "text": "Sinalização noturna e sistemas de parada programada dos aerogeradores durante a passagem de bandos de aves migratórias."
                       }
                 ]
           },
@@ -15216,15 +19728,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Protocolo dos contratos de destinação e reciclagem de resíduos sólidos industriais gerados na montagem."
+                            "text": "Protocolo dos contratos de destinação e reciclagem dos resíduos sólidos industriais gerados na montagem."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "O Risco das Linhas de Transmissão de Conexão",
-                "text": "Muitos desenvolvedores licenciam o parque e esquecem que a linha de transmissão de alta tensão e a subestação de conexão demandam processos ambientais próprios, cujo atraso inviabiliza o escoamento da energia gerada."
+                "title": "Linhas de transmissão de conexão",
+                "text": "É comum licenciar o parque e deixar para depois a linha de transmissão de alta tensão e a subestação de conexão, que exigem processos ambientais próprios. O atraso nessas licenças impede o escoamento da energia gerada, mesmo com o parque pronto."
           },
           {
                 "_type": "block",
@@ -15232,7 +19744,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estudos Ambientais Específicos Exigidos pelo INEMA"
+                            "text": "Estudos ambientais específicos exigidos pelo INEMA"
                       }
                 ]
           },
@@ -15249,7 +19761,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A aprovação célere no SEIA depende da consistência metodológica dos laudos protocolados. Os estudos do meio biótico devem ser articulados com levantamentos fitossociológicos apurados durante o "
+                            "text": "A análise no SEIA depende da consistência metodológica dos estudos protocolados. Os estudos do meio biótico devem ser articulados com os levantamentos fitossociológicos do "
                       },
                       {
                             "_type": "span",
@@ -15260,7 +19772,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ", identificando espécies imunes ao corte ou protegidas por lei."
+                            "text": ", que identificam espécies imunes ao corte ou protegidas por lei. Quando os dois levantamentos usam a mesma base cartográfica, o órgão consegue cruzar vegetação e fauna com menos pedidos de complementação."
                       }
                 ]
           },
@@ -15277,7 +19789,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para o componente de fauna, a experiência com "
+                            "text": "No componente de fauna, a experiência com "
                       },
                       {
                             "_type": "span",
@@ -15288,7 +19800,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é primordial para dimensionar desviadores de voo e prever protocolos de emergência para resgate de animais peçonhentos durante as escavações de fundação das torres."
+                            "text": " ajuda a dimensionar os desviadores de voo e a prever protocolos de emergência para resgate de animais peçonhentos durante as escavações das fundações das torres."
                       }
                 ]
           },
@@ -15298,7 +19810,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Impactos Socioeconômicos e Gestão Fundiária no Semiárido"
+                            "text": "Impactos socioeconômicos e gestão fundiária no semiárido"
                       }
                 ]
           },
@@ -15308,7 +19820,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A implantação de parques no sertão baiano envolve extensas áreas arrendadas de pequenos posseiros e comunidades tradicionais:"
+                            "text": "A implantação de parques no sertão baiano envolve grandes áreas arrendadas de pequenos posseiros e de comunidades tradicionais, o que exige atenção à relação com a vizinhança:"
                       }
                 ]
           },
@@ -15318,7 +19830,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Audiências públicas e oficinas participativas para esclarecer impactos sonoros, poeira e geração de empregos locais."
+                            "text": "Audiências públicas e oficinas participativas para esclarecer impactos de ruído e poeira e a geração de empregos locais."
                       }
                 ]
           },
@@ -15328,7 +19840,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Planos de convivência e compensação social alinhados às diretrizes do Banco Mundial e IFC (International Finance Corporation)."
+                            "text": "Planos de convivência e compensação social alinhados às diretrizes do Banco Mundial e da IFC (International Finance Corporation)."
                       }
                 ]
           },
@@ -15338,7 +19850,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Programas de educação ambiental direcionados a operadores de canteiro e comunidades circunvizinhas."
+                            "text": "Programas de educação ambiental direcionados a operadores de canteiro e comunidades vizinhas."
                       }
                 ]
           },
@@ -15348,7 +19860,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que a Consultoria Anjos Brandão É Parceria Estratégica"
+                            "text": "Como a Anjos Brandão atua no licenciamento de renováveis"
                       }
                 ]
           },
@@ -15375,7 +19887,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Com sede em Salvador e ampla presença operacional em todo o interior baiano, a "
+                            "text": "Com sede em Salvador e atuação no interior do estado, a "
                       },
                       {
                             "_type": "span",
@@ -15386,7 +19898,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " coordena processos completos de licenciamento de usinas solares e eólicas, unindo engenharia geotécnica, estudos de fauna e "
+                            "text": " coordena processos de licenciamento de usinas solares e eólicas, com engenharia geotécnica, estudos de fauna e "
                       },
                       {
                             "_type": "span",
@@ -15397,7 +19909,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Conte com nossos especialistas no segmento de "
+                            "text": ". Mais conteúdo sobre o tema está na seção de "
                       },
                       {
                             "_type": "span",
@@ -15408,7 +19920,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para garantir a viabilidade do seu cronograma de geração."
+                            "text": "."
                       }
                 ]
           },
@@ -15418,7 +19930,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Licenciamento Solar e Eólico (FAQ)"
+                            "text": "Perguntas frequentes sobre licenciamento solar e eólico (FAQ)"
                       }
                 ]
           },
@@ -15438,7 +19950,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se iniciar os estudos de avifauna e quirópteros com no mínimo 12 a 18 meses de antecedência, cobrindo integralmente os ciclos sazonais de seca e chuva exigidos pelo termo de referência do INEMA."
+                            "text": "Recomenda-se iniciar os estudos de avifauna e quirópteros com no mínimo 12 a 18 meses de antecedência, para cobrir os ciclos sazonais de seca e chuva exigidos pelo termo de referência do INEMA. Começar mais tarde costuma empurrar o protocolo da LP para depois da data desejada."
                       }
                 ]
           },
@@ -15458,7 +19970,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Apenas quando o empreendimento for enquadrado na exigência de EIA/RIMA (geralmente usinas com ocupação territorial superior a centenas de hectares em áreas sensíveis ou com necessidade de remoção involuntária de comunidades). Na maioria dos casos em áreas antropizadas, o licenciamento tramita via RCA/PCA ou RAS."
+                            "text": "Apenas quando o empreendimento for enquadrado na exigência de EIA/RIMA, em geral usinas que ocupam centenas de hectares em áreas sensíveis ou que exigem remoção involuntária de comunidades. Na maioria dos casos em áreas já antropizadas, o licenciamento tramita com RCA/PCA ou RAS."
                       }
                 ]
           },
@@ -15478,7 +19990,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O operador do parque deve registrar o evento imediatamente no livro de registro biótico do empreendimento, recolher a carcaça seguindo a cadeia de custódia e notificar o INEMA e o IBAMA dentro do prazo fixado na licença, sob pena de suspensão da operação da turbina envolvida."
+                            "text": "O operador do parque deve registrar o evento no livro de registro biótico do empreendimento, recolher a carcaça seguindo a cadeia de custódia e notificar o INEMA e o IBAMA no prazo fixado na licença. O descumprimento desse procedimento sujeita o operador às sanções previstas na licença e na legislação ambiental."
                       }
                 ]
           },
@@ -15498,22 +20010,138 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sim. O licenciamento de linhas de transmissão compartilhadas (consórcios de geradores) é amplamente incentivado pelo INEMA para evitar a fragmentação desnecessária de faixas de servidão paralelas na Caatinga e Cerrado."
+                            "text": "Sim. O licenciamento de linhas de transmissão compartilhadas por consórcios de geradores evita faixas de servidão paralelas e a fragmentação desnecessária da Caatinga e do Cerrado."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=237"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 237/1997, licenciamento ambiental",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=677"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 462/2014, licenciamento de energia eólica",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Licenciamento Ambiental Solar e Eólica na Bahia: Guia INEMA",
-      metaDescription: "Guia prático do licenciamento de parques solares e eólicos na Bahia. Conheça as etapas no SEIA, estudos bióticos e evite atrasos. Fale conosco.",
+      metaTitle: "Licenciamento ambiental solar e eólica na Bahia: guia INEMA",
+      metaDescription: "Etapas do licenciamento de parques solares e eólicos na Bahia: estudos de fauna, LP, LI e LO no SEIA e licença própria da linha de transmissão.",
       keywords: ["licenciamento ambiental energia solar bahia","licenciamento parque eolico inema","estudos bioticos avifauna eolica","resolucao cepram renovaveis bahia","SEIA energia renovavel semiárido","ASV parque solar fotovoltaico"],
     },
   },
   {
     _id: 'post-3',
-    title: "Inventário Florestal e ASV: Estratégias para Supressão Vegetal Segura",
+    title: "Sem inventário florestal aprovado, o INEMA não emite a ASV",
     slug: "inventario-florestal-asv-supressao-vegetal-segura",
-    excerpt: "Guia completo de inventário florestal e Autorização de Supressão Vegetal (ASV) no INEMA. Evite embargos com levantamento fitossociológico de precisão.",
+    excerpt: "Como o inventário florestal fundamenta a Autorização de Supressão de Vegetação (ASV) no INEMA: metodologia de campo, PAF, compensação e prazos.",
     publishedAt: '2026-08-18T20:10:32.000Z',
     estimatedReadTime: 10,
     featured: false,
@@ -15536,7 +20164,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A condução de um inventário florestal e ASV (Autorização de Supressão de Vegetação) é a etapa inicial mais crítica para o sucesso de obras que necessitam de intervenção direta em terrenos com cobertura vegetal nativa. Na Bahia, estado marcado por uma transição ecológica rica entre os biomas Mata Atlântica, Cerrado e Caatinga, a realização de limpeza de terreno ou terraplenagem sem a prévia autorização dos órgãos ambientais configura crime grave e paralisação compulsória do empreendimento."
+                            "text": "O inventário florestal é a primeira etapa técnica para obter a ASV (Autorização de Supressão de Vegetação) em obras que precisam intervir em terrenos com vegetação nativa. Na Bahia, onde há transição entre Mata Atlântica, Cerrado e Caatinga, a limpeza de terreno ou a terraplenagem sem autorização prévia do órgão ambiental configura crime ambiental e leva à paralisação do empreendimento."
                       }
                 ]
           },
@@ -15546,7 +20174,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para viabilizar a liberação das frentes de serviço perante o INEMA ou o IBAMA, a equipe técnica deve apresentar um estudo dendrométrico e fitossociológico de altíssima precisão metodológica. Neste guia aprofundado, explicamos os parâmetros legais da Lei da Mata Atlântica, os cálculos estatísticos de cubagem de madeira, o Plano de Aproveitamento Florestal (PAF) e a integração obrigatória com o resgate de fauna e flora."
+                            "text": "Para liberar as frentes de serviço perante o INEMA ou o IBAMA, a equipe técnica precisa apresentar um estudo dendrométrico e fitossociológico com precisão estatística compatível com as exigências do órgão. Este artigo trata dos parâmetros da Lei da Mata Atlântica, do cálculo do volume de madeira, do Plano de Aproveitamento Florestal (PAF) e da integração com o resgate de fauna e flora."
                       }
                 ]
           },
@@ -15556,7 +20184,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É o Inventário Florestal e Qual Sua Função na Emissão da ASV?"
+                            "text": "O que é o inventário florestal e qual sua função na emissão da ASV"
                       }
                 ]
           },
@@ -15566,7 +20194,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O inventário florestal e ASV constituem um binômio técnico inseparável. O inventário florestal é o levantamento detalhado, quantitativo e qualitativo, de todos os estratos vegetais presentes na área diretamente afetada pelo empreendimento. Ele diagnostica a composição florística, densidade de indivíduos por hectare, diâmetro à altura do peito (DAP), altura comercial e total, volume de biomassa lenhosa e a presença de espécies protegidas por lei."
+                            "text": "Inventário florestal e ASV andam juntos. O inventário é o levantamento quantitativo e qualitativo dos estratos vegetais presentes na área diretamente afetada pelo empreendimento. Ele descreve a composição florística, a densidade de indivíduos por hectare, o diâmetro à altura do peito (DAP), as alturas comercial e total, o volume de biomassa lenhosa e a presença de espécies protegidas por lei."
                       }
                 ]
           },
@@ -15576,7 +20204,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sem o inventário florestal aprovado, o órgão ambiental não possui subsídios técnicos para expedir a Autorização de Supressão de Vegetação (ASV). O inventário permite ao INEMA:"
+                            "text": "Sem o inventário aprovado, o órgão ambiental não tem base técnica para expedir a Autorização de Supressão de Vegetação (ASV). O inventário permite ao INEMA:"
                       }
                 ]
           },
@@ -15586,7 +20214,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Avaliar o grau de impacto ambiental e fitofisionômico da intervenção na microbacia hidrográfica;"
+                            "text": "Avaliar o impacto da intervenção sobre a vegetação e a fitofisionomia da microbacia hidrográfica;"
                       }
                 ]
           },
@@ -15606,7 +20234,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quantificar o volume volumétrico exato de madeira nativa a ser aproveitado ou destinado;"
+                            "text": "Quantificar o volume de madeira nativa a ser aproveitado ou destinado;"
                       }
                 ]
           },
@@ -15616,15 +20244,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dimensionar as medidas compensatórias de reposição florestal e projetos de compensação ambiental obrigatória."
+                            "text": "Dimensionar a reposição florestal e a compensação ambiental exigidas."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Lei da Mata Atlântica (Lei Federal nº 11.428/2006)",
-                "text": "A legislação estabelece critérios severos para intervenção no Bioma Mata Atlântica, classificando a vegetação secundária nos estágios inicial, médio e avançado de regeneração. Em estágio avançado, o corte só é autorizado em casos comprovados de utilidade pública ou interesse social."
+                "title": "Lei da Mata Atlântica (Lei nº 11.428/2006)",
+                "text": "A lei estabelece critérios específicos para intervenção no Bioma Mata Atlântica e classifica a vegetação secundária nos estágios inicial, médio e avançado de regeneração. Pelo art. 14, a supressão de vegetação primária e secundária em estágio avançado só pode ser autorizada em caso de utilidade pública; a secundária em estágio médio, nos casos de utilidade pública e de interesse social."
           },
           {
                 "_type": "block",
@@ -15632,7 +20260,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Metodologia do Levantamento Fitossociológico de Campo"
+                            "text": "Metodologia do levantamento fitossociológico de campo"
                       }
                 ]
           },
@@ -15642,7 +20270,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para que o inventário seja deferido pelo INEMA sem exigências de complementação amostral, a metodologia de campo deve obedecer a normas científicas consolidadas:"
+                            "text": "Para que o inventário seja aceito pelo INEMA sem pedido de complementação amostral, a metodologia de campo deve seguir procedimentos científicos consolidados:"
                       }
                 ]
           },
@@ -15652,7 +20280,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Desenho Amostral e Precisão Estatística"
+                            "text": "1. Desenho amostral e precisão estatística"
                       }
                 ]
           },
@@ -15662,7 +20290,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Emprega-se comumente a amostragem casual simples ou estratificada em parcelas fixas georreferenciadas (geralmente de 10x20m ou 20x50m) distribuídas representativamente por toda a poligonal do imóvel. O erro amostral admitido pelos órgãos fiscalizadores não pode ultrapassar 10% para um nível de probabilidade estatística de 95%."
+                            "text": "Emprega-se comumente a amostragem casual simples ou estratificada em parcelas fixas georreferenciadas (geralmente de 10x20m ou 20x50m) distribuídas de forma representativa por toda a poligonal do imóvel. O erro amostral admitido pelos órgãos fiscalizadores não pode ultrapassar 10% para um nível de probabilidade estatística de 95%. Se a variabilidade da vegetação for maior que a prevista, é preciso lançar parcelas adicionais até atingir essa precisão."
                       }
                 ]
           },
@@ -15672,7 +20300,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Mensuração Dendrométrica e Cubagem de Madeira"
+                            "text": "2. Mensuração dendrométrica e cubagem de madeira"
                       }
                 ]
           },
@@ -15682,7 +20310,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Todos os indivíduos arbóreos que atendem ao nível de inclusão (usualmente DAP ≥ 5,0 cm a 1,30 m do solo) são medidos com suta ou fita diamétrica. As alturas são estimadas com hipsômetro a laser ou clinômetro. As fórmulas alométricas ajustadas regionalmente calculam o volume de madeira comercial (m³) e lenha (stéreo)."
+                            "text": "Todos os indivíduos arbóreos que atendem ao nível de inclusão (usualmente DAP ≥ 5,0 cm a 1,30 m do solo) são medidos com suta ou fita diamétrica. As alturas são estimadas com hipsômetro a laser ou clinômetro. Fórmulas alométricas ajustadas regionalmente calculam o volume de madeira comercial (m³) e de lenha (estéreo)."
                       }
                 ]
           },
@@ -15692,7 +20320,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Identificação Taxonômica e Botânica"
+                            "text": "3. Identificação taxonômica e botânica"
                       }
                 ]
           },
@@ -15702,15 +20330,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Botânicos e mateiros experientes identificam as famílias, gêneros e espécies no local, coletando material fértil (flores e frutos) para herborização quando necessário. É feita a checagem rigorosa quanto à presença de espécies imunes ao corte (como Castanheira, Pau-Brasil, Pequizeiro) e espécies ameaçadas (Portaria MMA nº 148/2022)."
+                            "text": "Botânicos e mateiros identificam famílias, gêneros e espécies no local e coletam material fértil (flores e frutos) para herborização quando necessário. Nessa etapa se verifica a presença de espécies imunes ao corte por norma específica e de espécies ameaçadas de extinção, conforme a lista nacional publicada pela Portaria GM/MMA nº 1.783/2026, que podem restringir ou condicionar a supressão."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Supressão Sem ASV Configura Crime Ambiental Gravíssimo",
-                "text": "A supressão de vegetação nativa sem a devida ASV emitida pelo INEMA é enquadrada nos Artigos 38, 38-A e 39 da Lei nº 9.605/1998, com penas de reclusão de um a três anos, multas que variam de R$ 5.000 a R$ 50.000 por hectare e obrigação civil perpétua de recuperação da área degradada."
+                "title": "Supressão sem ASV é crime ambiental",
+                "text": "A supressão de vegetação nativa sem a ASV emitida pelo INEMA é enquadrada nos Artigos 38, 38-A e 39 da Lei nº 9.605/1998, com penas de detenção de um a três anos, multas que variam de R$ 5.000 a R$ 50.000 por hectare e obrigação civil de recuperar a área degradada."
           },
           {
                 "_type": "block",
@@ -15718,7 +20346,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Elaboração do Plano de Aproveitamento Florestal (PAF)"
+                            "text": "Elaboração do plano de aproveitamento florestal (PAF)"
                       }
                 ]
           },
@@ -15728,7 +20356,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Anexo ao inventário florestal, o Plano de Aproveitamento Florestal (PAF) detalha como será feita a destinação de toda a madeira e biomassa suprimida:"
+                            "text": "Anexo ao inventário florestal, o Plano de Aproveitamento Florestal (PAF) detalha a destinação de toda a madeira e biomassa suprimidas:"
                       }
                 ]
           },
@@ -15738,7 +20366,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Uso Interno na Obra ou Propriedade: Utilização de troncos para estacas, mourões de cercamento, pontilhões e lenha, devidamente registrados no órgão;"
+                            "text": "Uso interno na obra ou propriedade: Utilização de troncos para estacas, mourões de cercamento, pontilhões e lenha, devidamente registrados no órgão;"
                       }
                 ]
           },
@@ -15748,7 +20376,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Comercialização Externa: Exige a emissão obrigatória do Documento de Origem Florestal (DOF / Sistema DOF+ Rastreabilidade) para transporte rodoviário regular;"
+                            "text": "Comercialização externa: Exige a emissão obrigatória do Documento de Origem Florestal (DOF / Sistema DOF+ Rastreabilidade) para transporte rodoviário regular;"
                       }
                 ]
           },
@@ -15758,7 +20386,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Aproveitamento de Resíduos: Trituração de galhos e copas no local para incorporação como serapilheira e matéria orgânica no solo, auxiliando no controle de processos erosivos."
+                            "text": "Aproveitamento de resíduos: Trituração de galhos e copas no local para incorporação como serapilheira e matéria orgânica no solo, auxiliando no controle de processos erosivos."
                       }
                 ]
           },
@@ -15768,7 +20396,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Projetos de Compensação Ambiental e Reposição Florestal"
+                            "text": "Compensação ambiental e reposição florestal"
                       }
                 ]
           },
@@ -15778,7 +20406,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A compensação ambiental é a contrapartida ecológica legal pela supressão autorizada. Conforme o Decreto Estadual da Bahia nº 14.024/2012 e a Lei nº 11.428/2006, o empreendedor deve formalizar um Termo de Compromisso de Compensação Florestal (TCCF), executando o plantio e a manutenção de mudas nativas por no mínimo 3 a 5 anos até o estabelecimento do dossel florestal."
+                            "text": "A compensação ambiental é a contrapartida exigida pela supressão autorizada. Na Mata Atlântica, a regra está no art. 17 da Lei nº 11.428/2006: o corte ou a supressão de vegetação primária ou secundária nos estágios médio ou avançado de regeneração fica condicionado à destinação de área equivalente à extensão da área desmatada, com as mesmas características ecológicas, na mesma bacia hidrográfica e, sempre que possível, na mesma microbacia."
                       }
                 ]
           },
@@ -15788,7 +20416,17 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Anjos Brandão elabora o Projeto Técnico de Reconstituição de Flora (PTRF), selecionando espécies pioneiras, secundárias e climácicas adaptadas à fitofisionomia regional (Mata Atlântica de Tabuleiros, Restinga ou Caatinga Hiperxerófila)."
+                            "text": "Se o órgão ambiental verificar que essa compensação é impossível, o § 1º do mesmo artigo exige a reposição florestal com espécies nativas em área equivalente à desmatada, também na mesma bacia hidrográfica. O compromisso é formalizado em Termo de Compromisso de Compensação Florestal (TCCF), conforme o Decreto Estadual nº 14.024/2012, e, quando envolve plantio, inclui a manutenção das mudas nativas por no mínimo 3 a 5 anos, até o estabelecimento do dossel florestal."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A Anjos Brandão elabora o Projeto Técnico de Reconstituição de Flora (PTRF), com espécies pioneiras, secundárias e climácicas adaptadas à fitofisionomia regional (Mata Atlântica de Tabuleiros, Restinga ou Caatinga Hiperxerófila)."
                       }
                 ]
           },
@@ -15798,7 +20436,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Integração Operacional com o Resgate de Fauna e Flora"
+                            "text": "Integração operacional com o resgate de fauna e flora"
                       }
                 ]
           },
@@ -15808,15 +20446,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A concessão da ASV impõe condicionantes ambientais imediatas. Antes que os tratores esteira e motosserristas iniciem a derrubada das árvores, biólogos especializados realizam a varredura para afugentamento da fauna silvestre e executam o resgate de epífitas (orquídeas, bromélias e cactos) para viveiros de transplante."
+                            "text": "A ASV traz condicionantes que precisam ser cumpridas antes do corte. Antes que tratores de esteira e motosserristas iniciem a derrubada, biólogos fazem a varredura para afugentamento da fauna silvestre e o resgate de epífitas (orquídeas, bromélias e cactos), que seguem para viveiros e depois são transplantadas."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Tecnologia GIS e Voo com Drones RTK",
-                "text": "A utilização de drones de alta resolução com receptores RTK permite o mapeamento de copas em 3D e a quantificação preliminar de clareiras, acelerando o tempo de processamento do inventário florestal e ASV junto aos técnicos do INEMA."
+                "title": "Tecnologia GIS e voo com drones RTK",
+                "text": "Drones com receptores RTK permitem mapear copas em 3D e quantificar clareiras de forma preliminar, o que ajuda a planejar a amostragem de campo e reduz o tempo de processamento do inventário florestal."
           },
           {
                 "_type": "block",
@@ -15824,7 +20462,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Inventário Florestal e ASV (FAQ)"
+                            "text": "Perguntas frequentes sobre inventário florestal e ASV (FAQ)"
                       }
                 ]
           },
@@ -15854,7 +20492,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que é a Reposição Florestal Obrigatória?"
+                            "text": "O que é a reposição florestal obrigatória?"
                       }
                 ]
           },
@@ -15914,7 +20552,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Qual a proporção de área exigida para compensação florestal na Mata Atlântica?"
+                            "text": "Qual a área exigida para compensação na Mata Atlântica?"
                       }
                 ]
           },
@@ -15924,28 +20562,144 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A proporção varia conforme o estágio sucessional: em estágio inicial costuma ser de 1:1 (um hectare plantado para cada suprimido), em estágio médio varia de 1:2 a 1:3, e em estágio avançado pode chegar a 1:4 com preservação de remanescentes equivalentes."
+                            "text": "Para corte ou supressão de vegetação primária ou secundária em estágio médio ou avançado de regeneração, o art. 17 da Lei nº 11.428/2006 exige a destinação de área equivalente à extensão da área desmatada, com as mesmas características ecológicas e na mesma bacia hidrográfica. A lei federal não fixa proporções diferentes por estágio sucessional: a referência é a extensão da área suprimida."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/10/2026&jornal=515&pagina=55"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria GM/MMA nº 1.783/2026, lista nacional da flora ameaçada de extinção",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial da União)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Inventário Florestal e ASV na Bahia: Guia Completo e Normas",
-      metaDescription: "Guia completo de inventário florestal e Autorização de Supressão Vegetal (ASV) no INEMA. Evite embargos com levantamento fitossociológico.",
+      metaTitle: "Inventário florestal e ASV na Bahia: metodologia e normas",
+      metaDescription: "Inventário florestal e Autorização de Supressão de Vegetação (ASV) no INEMA: levantamento fitossociológico, cubagem, PAF e compensação na Mata Atlântica.",
       keywords: ["inventário florestal e ASV","inventário florestal bahia","autorização de supressão de vegetação ASV","levantamento fitossociológico inema","cubagem de madeira nativa bahia","lei da mata atlântica supressão"],
     },
   },
   {
     _id: 'post-9',
-    title: "Resgate de Germoplasma e Flora Nativa: Da Coleta ao Cumprimento de PRAD no INEMA",
+    title: "O resgate de germoplasma começa antes da supressão e abastece o PRAD",
     slug: "resgate-de-germoplasma-flora-nativa-prad-inema",
-    excerpt: "Veja como estruturar o resgate de flora nativa e o cumprimento de PRAD para atender com rigor às exigências do INEMA na Bahia. Fale conosco.",
+    excerpt: "Como planejar o resgate de germoplasma e flora nativa, do mapeamento de matrizes ao viveiro, e usar o material no PRAD exigido pelo INEMA.",
     publishedAt: '2026-09-08T21:02:48.000Z',
     estimatedReadTime: 12,
     featured: false,
     mainImageUrl: '/images/blog/post-9-resgate-germoplasma-flora-prad.webp',
     mainImageAlt: "Viveiro de mudas florestais nativas para resgate de germoplasma bahia e cumprimento de PRAD",
-    mainImageCaption: "Infraestrutura de viveiro técnico e aclimatação de espécies nativas resgatadas para recuperação florestal na Bahia.",
+    mainImageCaption: "Viveiro técnico e aclimatação de espécies nativas resgatadas para recuperação florestal na Bahia.",
     author: {
       name: "Patrícia Brandão",
       slug: "patricia-brandao",
@@ -15962,18 +20716,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A execução do "
+                            "text": "O "
                       },
                       {
                             "_type": "span",
-                            "text": "resgate de germoplasma bahia",
+                            "text": "resgate de germoplasma",
                             "marks": [
                                   "strong"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e o salvamento de flora nativa são etapas compulsórias que antecedem qualquer intervenção florestal autorizada no estado. Mais do que atender a uma exigência burocrática da Autorização de Supressão de Vegetação (ASV), o resgate genético assegura que o patrimônio botânico autóctone de ecossistemas únicos como a Mata Atlântica de Tabuleiros, o Cerrado e a Caatinga baiana seja coletado, aclimatado e reaplicado na recuperação de áreas degradadas pelo próprio empreendimento."
+                            "text": " e o salvamento de flora nativa são etapas exigidas, em regra, antes da supressão de vegetação autorizada na Bahia. Além de cumprir a condicionante da Autorização de Supressão de Vegetação (ASV), o resgate permite que o material genético de formações como a Mata Atlântica de Tabuleiros, o Cerrado e a Caatinga baiana seja coletado, aclimatado e reaplicado na recuperação das áreas degradadas pelo próprio empreendimento."
                       }
                 ]
           },
@@ -15990,7 +20744,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O descumprimento das diretrizes de salvamento florestal ou a implantação de viveiros inadequados acarreta o indeferimento imediato dos relatórios de condicionantes e a retenção da caução ambiental depositada no órgão fiscalizador. Entenda como nossa consultoria em "
+                            "text": "Falhas no salvamento florestal ou viveiros mal estruturados levam à reprovação dos relatórios de condicionantes e obrigam o empreendedor a refazer etapas. Veja como nossa consultoria em "
                       },
                       {
                             "_type": "span",
@@ -16001,7 +20755,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " mapeia as matrizes de sementes com rigor métrico antes da entrada das motosserras."
+                            "text": " mapeia as árvores matrizes de sementes antes do início do corte, quando ainda é possível escolher os melhores indivíduos de cada espécie."
                       }
                 ]
           },
@@ -16011,7 +20765,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É Resgate de Germoplasma e Quando É Exigido pelo INEMA?"
+                            "text": "O que é resgate de germoplasma e quando é exigido pelo INEMA?"
                       }
                 ]
           },
@@ -16021,7 +20775,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O resgate de germoplasma florestal consiste na coleta sistemática de sementes, estacas, plântulas, propágulos vegetativos e epífitas em áreas autorizadas para supressão, transferindo esse material genético para viveiros especializados a fim de produzir mudas para reflorestamento e quitação de PRAD."
+                            "text": "O resgate de germoplasma florestal é a coleta sistemática de sementes, estacas, plântulas, propágulos vegetativos e epífitas em áreas autorizadas para supressão. O material segue para viveiros, onde são produzidas as mudas usadas no reflorestamento e no cumprimento do PRAD."
                       }
                 ]
           },
@@ -16038,7 +20792,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Na Bahia, o procedimento é disciplinado pela Lei Estadual nº 10.431/2006, pelo Decreto Estadual nº 14.024/2012 e pela Resolução CONAMA nº 429/2010. O INEMA vincula a aprovação do Plano de Trabalho de Supressão à comprovação de que o empreendedor mobilizará equipe botânica qualificada antes e durante o desmatamento, sob supervisão formal com ART registrada. Conheça as exigências legais da "
+                            "text": "Na Bahia, o procedimento se apoia na Lei Estadual nº 10.431/2006 e no Decreto Estadual nº 14.024/2012. O INEMA vincula a aprovação do Plano de Trabalho de Supressão à comprovação de que o empreendedor mobilizará equipe botânica qualificada antes e durante o desmatamento, sob responsabilidade técnica formal, com ART registrada. Veja as exigências legais da "
                       },
                       {
                             "_type": "span",
@@ -16056,8 +20810,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Marco Legal da Reposição Florestal Obrigatória",
-                "text": "A quitação do Termo de Compromisso de Compensação Florestal (TCCF) exige comprovação de origem genética das mudas plantadas. Utilizar sementes não adaptadas ao ecossistema local enseja a reprovação sumária do PRAD pelo corpo técnico do INEMA."
+                "title": "Reposição florestal e origem das mudas",
+                "text": "Na quitação do Termo de Compromisso de Compensação Florestal (TCCF), o INEMA verifica a origem genética das mudas plantadas. Mudas produzidas com sementes não adaptadas ao ecossistema local podem levar à reprovação do PRAD pelo corpo técnico do órgão."
           },
           {
                 "_type": "block",
@@ -16065,7 +20819,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Fases Operacionais do Programa de Resgate de Flora Nativa"
+                            "text": "Fases operacionais do programa de resgate de flora nativa"
                       }
                 ]
           },
@@ -16075,7 +20829,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O sucesso biológico e financeiro do resgate florestal repousa sobre uma metodologia sequencial em campo:"
+                            "text": "O programa de resgate segue uma sequência de etapas em campo, e cada uma depende da anterior:"
                       }
                 ]
           },
@@ -16085,7 +20839,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Mapeamento e Marcação Georreferenciada de Árvores Matrizes"
+                            "text": "1. Mapeamento e marcação georreferenciada de árvores matrizes"
                       }
                 ]
           },
@@ -16095,7 +20849,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Antes de qualquer corte mecânico, a equipe de engenheiros florestais e botânicos percorre a poligonal realizando a identificação dendrológica minuciosa:"
+                            "text": "Antes de qualquer corte mecânico, engenheiros florestais e botânicos percorrem a poligonal e fazem a identificação dendrológica das espécies em campo:"
                       }
                 ]
           },
@@ -16105,7 +20859,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Seleção fenotípica: Marcação com plaquetas numeradas de alumínio de árvores sadias, de fuste reto, copa vigorosa e ausência de fitopatógenos visíveis."
+                            "text": "Seleção fenotípica: Marcação, com plaquetas numeradas de alumínio, de árvores sadias, de fuste reto, copa vigorosa e sem sinais visíveis de fitopatógenos."
                       }
                 ]
           },
@@ -16115,7 +20869,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Variabilidade genética: Amostragem de no mínimo 15 a 20 matrizes por espécie-alvo, espaçadas por distâncias superiores a 50 metros para evitar consanguinidade na coleta de sementes."
+                            "text": "Variabilidade genética: Amostragem de no mínimo 15 a 20 matrizes por espécie-alvo, distantes mais de 50 metros entre si, para evitar a consanguinidade nas sementes coletadas."
                       }
                 ]
           },
@@ -16125,7 +20879,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Foco em espécies ameaçadas e imunes ao corte: Registro prioritário de espécies da Portaria MMA nº 148/2022 e do Decreto Estadual baiano (como braúna, jacarandá-da-bahia, jequitibá-rosa e aroeira-do-sertão)."
+                            "text": "Espécies ameaçadas e imunes ao corte: Registro prioritário das espécies listadas na Portaria GM/MMA nº 1.783/2026 e das protegidas pela legislação estadual, como braúna, jacarandá-da-bahia, jequitibá-rosa e aroeira-do-sertão."
                       }
                 ]
           },
@@ -16135,7 +20889,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Coleta de Sementes, Frutos e Propágulos Vegetativos"
+                            "text": "2. Coleta de sementes, frutos e propágulos vegetativos"
                       }
                 ]
           },
@@ -16145,7 +20899,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A coleta segue o calendário fenológico de floração e frutificação de cada bioma baiano, empregando podões articulados, escalada segura e lonas coletoras sob a projeção da copa:"
+                            "text": "A coleta segue o calendário fenológico de floração e frutificação de cada bioma baiano, com podões articulados, escalada com equipamento de segurança e lonas coletoras sob a projeção da copa:"
                       }
                 ]
           },
@@ -16155,7 +20909,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Beneficiamento e triagem: Despolpamento imediato de frutos carnosos para impedir a fermentação das sementes e ataque de fungos patogênicos."
+                            "text": "Beneficiamento e triagem: Despolpamento dos frutos carnosos logo após a coleta, para evitar a fermentação das sementes e o ataque de fungos."
                       }
                 ]
           },
@@ -16165,7 +20919,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Secagem e teste de viabilidade: Mensuração de teor de umidade, quebra de dormência tegumentar (escarificação mecânica ou química) e testes de germinação em canteiros de areia lavada esterilizada."
+                            "text": "Secagem e teste de viabilidade: Medição do teor de umidade, quebra de dormência tegumentar (escarificação mecânica ou química) e testes de germinação em canteiros de areia lavada esterilizada."
                       }
                 ]
           },
@@ -16175,7 +20929,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Armazenamento controlado: Acondicionamento em câmara fria com temperatura e umidade relativa monitoradas para preservar o vigor embrionário de espécies recalcitrantes."
+                            "text": "Armazenamento controlado: Acondicionamento em câmara fria, com temperatura e umidade relativa monitoradas, para conservar o vigor das sementes, inclusive das espécies recalcitrantes, que são mais sensíveis à perda de umidade."
                       }
                 ]
           },
@@ -16185,7 +20939,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Salvamento de Epífitas, Bromélias, Orquídeas e Cactáceas"
+                            "text": "3. Salvamento de epífitas, bromélias, orquídeas e cactáceas"
                       }
                 ]
           },
@@ -16195,7 +20949,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A vegetação de sub-bosque e epifitismo abriga uma biodiversidade ímpar que deve ser resgatada antes da derrubada das árvores de dossel:"
+                            "text": "O sub-bosque e as epífitas concentram parte relevante da diversidade vegetal da área e precisam ser resgatados antes da derrubada das árvores do dossel, que os sustentam:"
                       }
                 ]
           },
@@ -16205,7 +20959,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Manejo cuidadoso: Desprendimento manual de orquídeas, bromélias e cactos com uso de canivetes botânicos esterilizados, sem lesionar o sistema radicular."
+                            "text": "Manejo: Retirada manual de orquídeas, bromélias e cactos com canivetes botânicos esterilizados, sem ferir o sistema radicular."
                       }
                 ]
           },
@@ -16215,15 +20969,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Acondicionamento e transporte: Caixas plásticas perfuradas e higienizadas, com umidificação constante até a chegada ao viveiro de canteiro."
+                            "text": "Acondicionamento e transporte: Caixas plásticas perfuradas e higienizadas, com umidificação constante até a chegada ao viveiro."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Oportunidade do Resgate de Topsoil",
-                "text": "A raspagem e estocagem dos primeiros 15 a 20 cm de solo superficial (topsoil) resgata o banco autóctone de sementes e micorrizas benéficas, reduzindo em até 50% os custos de adubação e plantio do PRAD."
+                "title": "Resgate da camada superficial do solo",
+                "text": "A raspagem e a estocagem dos primeiros 15 a 20 cm do solo preservam o banco de sementes nativas e as micorrizas da área. Espalhada depois sobre as áreas do PRAD, essa camada acelera a regeneração e reduz a necessidade de adubação e de plantio."
           },
           {
                 "_type": "block",
@@ -16231,7 +20985,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estruturação de Viveiros de Aclimatação em Canteiros de Obras"
+                            "text": "Viveiros de aclimatação nos canteiros de obras"
                       }
                 ]
           },
@@ -16241,7 +20995,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A montagem de uma estrutura de viveiro temporário próximo às frentes de obra assegura taxa de pegamento superior a 90%:"
+                            "text": "Um viveiro temporário próximo às frentes de obra encurta o transporte do material resgatado, reduz as perdas no caminho e melhora a taxa de pegamento das mudas no campo:"
                       }
                 ]
           },
@@ -16251,7 +21005,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sombreamento técnico: Cobertura com telas de monofilamento com bloqueio solar de 50% a 70%, permitindo aclimatação gradual à radiação plena."
+                            "text": "Sombreamento técnico: Telas de monofilamento com bloqueio solar de 50% a 70%, que permitem a aclimatação gradual à radiação plena."
                       }
                 ]
           },
@@ -16261,7 +21015,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Substrato balanceado: Mistura de solo local, matéria orgânica curtida, casca de arroz carbonizada e hidrogel polimérico para retenção de umidade durante os veranicos do semiárido baiano."
+                            "text": "Substrato: Mistura de solo local, matéria orgânica curtida, casca de arroz carbonizada e hidrogel polimérico para reter umidade durante os veranicos do semiárido baiano."
                       }
                 ]
           },
@@ -16271,7 +21025,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Rustificação pré-plantio: Redução escalonada da irrigação e exposição direta ao sol nas últimas 3 semanas antes do plantio nas áreas de talude e bacias."
+                            "text": "Rustificação pré-plantio: Redução escalonada da irrigação e exposição direta ao sol nas últimas 3 semanas antes do plantio nas áreas de talude e bacias, para que a muda chegue ao campo adaptada às condições que vai encontrar."
                       }
                 ]
           },
@@ -16281,7 +21035,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Integração com o PRAD e Indicadores do INEMA para Baixa Definitiva"
+                            "text": "Integração com o PRAD e indicadores do INEMA para quitação do termo"
                       }
                 ]
           },
@@ -16298,7 +21052,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O germoplasma resgatado abastece diretamente as intervenções de "
+                            "text": "O germoplasma resgatado abastece as intervenções de "
                       },
                       {
                             "_type": "span",
@@ -16309,7 +21063,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " exigidas no Plano de Recuperação de Áreas Degradadas (PRAD). Para conceder a quitação formal do termo de compromisso, o INEMA audita critérios objetivos em campo:"
+                            "text": " previstas no Plano de Recuperação de Áreas Degradadas (PRAD). Para dar quitação ao termo de compromisso, o INEMA verifica em campo critérios objetivos, e todos dependem da qualidade das mudas produzidas a partir do resgate:"
                       }
                 ]
           },
@@ -16319,7 +21073,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Densidade populacional mínima de 1.100 a 1.660 indivíduos por hectare nas áreas reflorestadas."
+                            "text": "Densidade mínima de 1.100 a 1.660 indivíduos por hectare nas áreas reflorestadas."
                       }
                 ]
           },
@@ -16329,7 +21083,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Riqueza florística com representatividade balanceada entre grupos funcionais (espécies pioneiras, secundárias iniciais e clímax)."
+                            "text": "Riqueza florística com representação equilibrada dos grupos funcionais (espécies pioneiras, secundárias iniciais e clímax)."
                       }
                 ]
           },
@@ -16339,7 +21093,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Índice de sobrevivência superior a 85% após o terceiro ano de implantação, comprovado por levantamentos de parcelas permanentes."
+                            "text": "Índice de sobrevivência superior a 85% após o terceiro ano de implantação, comprovado por levantamentos em parcelas permanentes."
                       }
                 ]
           },
@@ -16359,7 +21113,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que Contratar a Assessoria Botânica da Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua no resgate de flora"
                       }
                 ]
           },
@@ -16381,7 +21135,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Anjos Brandão dispõe de botânicos experientes em taxonomia de campo, veículos 4x4 equipados para resgate florestal e vivência consolidada junto aos comitês técnicos do INEMA. Estruturamos viveiros, gerenciamos relatórios no SEIA e articulamos as ações de resgate com nossa consultoria em "
+                            "text": "A Anjos Brandão conta com botânicos com experiência em taxonomia de campo e com veículos 4x4 equipados para o resgate florestal. Estruturamos viveiros, acompanhamos os relatórios no SEIA e articulamos o resgate com nossa consultoria em "
                       },
                       {
                             "_type": "span",
@@ -16392,7 +21146,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ". Solicite uma proposta com a "
+                            "text": ". Para solicitar uma proposta, fale com a "
                       },
                       {
                             "_type": "span",
@@ -16403,7 +21157,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para sua empresa."
+                            "text": "."
                       }
                 ]
           },
@@ -16413,7 +21167,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Resgate de Germoplasma e Flora (FAQ)"
+                            "text": "Perguntas frequentes sobre resgate de germoplasma e flora (FAQ)"
                       }
                 ]
           },
@@ -16433,7 +21187,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não. A legislação baiana exige expressamente o resgate local de germoplasma para garantir a preservação ecotípica da área suprimida. A compra de mudas comerciais só é admitida pelo INEMA em caráter complementar e desde que o produtor comprove idoneidade genética e inscrição no RENASEM (Registro Nacional de Sementes e Mudas)."
+                            "text": "Em regra, não. Quando a ASV prevê o resgate de germoplasma, a compra de mudas não o substitui, porque o objetivo é preservar os ecótipos da área suprimida. O INEMA costuma admitir mudas comerciais apenas em caráter complementar, desde que o produtor comprove a procedência genética e a inscrição no RENASEM (Registro Nacional de Sementes e Mudas)."
                       }
                 ]
           },
@@ -16453,7 +21207,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As epífitas saudáveis são aclimatadas em viveiro sombreado e posteriormente reintroduzidas em árvores de Áreas de Preservação Permanente (APP) ou Reservas Legais do próprio imóvel, ou ainda doadas a jardins botânicos e herbários cadastrados."
+                            "text": "As epífitas saudáveis são aclimatadas em viveiro sombreado e depois reintroduzidas em árvores de Áreas de Preservação Permanente (APP) ou de Reserva Legal do próprio imóvel, ou doadas a jardins botânicos e herbários cadastrados."
                       }
                 ]
           },
@@ -16473,7 +21227,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se iniciar o monitoramento fenológico de 6 a 12 meses antes do início da supressão vegetal, abrangendo os ciclos de frutificação das diferentes espécies da região."
+                            "text": "Recomenda-se iniciar o monitoramento fenológico de 6 a 12 meses antes da supressão vegetal, para cobrir os ciclos de frutificação das diferentes espécies da região. Espécies que frutificam fora desse intervalo podem ser resgatadas por estacas, plântulas ou outros propágulos."
                       }
                 ]
           },
@@ -16493,20 +21247,112 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Engenheiros florestais, engenheiros agrônomos ou biólogos botânicos registrados no CREA ou CRBio, com ART de execução técnica averbada no processo ambiental."
+                            "text": "Engenheiros florestais, engenheiros agrônomos ou biólogos botânicos registrados no CREA ou no CRBio, com ART de execução técnica averbada no processo ambiental."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/10/2026&jornal=515&pagina=55"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria GM/MMA nº 1.783/2026, lista nacional da flora ameaçada de extinção",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial da União)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Resgate de Germoplasma e Flora Nativa: Guia PRAD INEMA",
-      metaDescription: "Veja como planejar o resgate de flora nativa e o cumprimento de PRAD para atender com rigor às exigências do INEMA na Bahia. Fale conosco.",
+      metaTitle: "Resgate de germoplasma e flora nativa: guia PRAD INEMA",
+      metaDescription: "Resgate de germoplasma e flora nativa na Bahia: mapeamento de matrizes, coleta, viveiro e uso das mudas no PRAD exigido pelo INEMA.",
       keywords: ["resgate de germoplasma bahia","resgate de flora nativa inema","viveiro de mudas nativas bahia","cumprimento de prad inema seia","salvamento de epifitas bromelias","compensacao florestal reposicao"],
     },
   },
   {
     _id: 'post-4',
-    title: "Renovação de Licença de Operação (LO): Prazos, Documentos e Como Evitar a Paralisação de Atividades",
+    title: "A renovação da LO deve ser pedida 120 dias antes do vencimento",
     slug: "renovacao-licenca-operacao-lo-prazos-documentos-inema",
     excerpt: "Guia prático para renovação da Licença de Operação (LO) no INEMA. Conheça a regra dos 120 dias da LC 140/2011, documentos e condicionantes.",
     publishedAt: '2026-08-27T14:03:23.000Z',
@@ -16531,7 +21377,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O processo de renovação de licença de operação LO é o marco regulatório mais sensível para a continuidade dos negócios de indústrias, polos petroquímicos, usinas, mineradoras, centros de distribuição logística e empresas de infraestrutura na Bahia. Ao contrário das licenças de concepção e obras (LP e LI), a Licença de Operação tem vigência temporária e sua prorrogação depende da comprovação cabal de que a empresa manteve conformidade técnica ininterrupta durante todo o período anterior."
+                            "text": "A renovação da Licença de Operação (LO) é um dos momentos mais sensíveis para a continuidade de indústrias, polos petroquímicos, usinas, mineradoras, centros de distribuição e empresas de infraestrutura na Bahia. Diferentemente da LP e da LI, ligadas à concepção e à obra, a LO acompanha o funcionamento do empreendimento, tem vigência limitada e sua renovação depende de a empresa demonstrar que cumpriu as condicionantes ao longo de todo o período anterior."
                       }
                 ]
           },
@@ -16541,7 +21387,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A perda de prazos de renovação de licença de operação LO ou o acúmulo de condicionantes não atendidas representa um risco financeiro e operacional colossal. A empresa perde o direito à prorrogação automática, entra em regime de ilegalidade e fica exposta a embargos fiscais, multas severas e corte imediato de financiamentos bancários. Neste guia, esclarecemos a regra dos 120 dias, a documentação obrigatória perante o INEMA e como organizar uma auditoria de pré-renovação."
+                            "text": "Perder o prazo de renovação ou acumular condicionantes não atendidas tem consequências legais concretas: a empresa perde a prorrogação automática prevista em lei, passa a operar sem licença válida depois do vencimento e fica sujeita a autuação, embargo e responsabilização criminal. A seguir, explicamos a regra dos 120 dias, a documentação exigida pelo INEMA e a organização de uma auditoria de pré-renovação."
                       }
                 ]
           },
@@ -16551,7 +21397,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Regra dos 120 Dias da Lei Complementar nº 140/2011 em Detalhes"
+                            "text": "A regra dos 120 dias da Lei Complementar nº 140/2011"
                       }
                 ]
           },
@@ -16561,7 +21407,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O pilar fundamental da segurança jurídica na renovação de licença de operação LO reside no Artigo 14, § 4º da Lei Complementar Federal nº 140/2011:"
+                            "text": "A base da segurança jurídica na renovação da LO está no Artigo 14, § 4º da Lei Complementar Federal nº 140/2011:"
                       }
                 ]
           },
@@ -16577,17 +21423,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Essa regra federal assegura que, protocolado o pedido de renovação dentro do prazo fatal de 120 dias antes do vencimento impresso no documento, a licença em vigor continua 100% válida e eficaz perante bancos, seguradoras, clientes e órgãos fiscalizadores, mesmo que o INEMA leve meses para concluir a análise técnica e emitir o novo certificado."
-                      }
-                ]
-          },
-          {
-                "_type": "block",
-                "style": "h2",
-                "children": [
-                      {
-                            "_type": "span",
-                            "text": "O Que Acontece se o Pedido For Protocolado com Menos de 120 Dias?"
+                            "text": "Pela regra federal, se o pedido for protocolado com pelo menos 120 dias de antecedência em relação ao vencimento indicado na licença, a LO em vigor fica automaticamente prorrogada até a manifestação definitiva do órgão ambiental, mesmo que o INEMA leve meses para concluir a análise técnica e emitir a nova licença. Durante esse período, o comprovante do protocolo tempestivo é o documento que demonstra a regularidade da operação em fiscalizações e auditorias."
                       }
                 ]
           },
@@ -16597,7 +21433,27 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Caso a empresa protocole a solicitação de renovação com 119 dias, 60 dias ou na semana do vencimento, o benefício da prorrogação tácita automática é perdido. No dia imediatamente posterior ao vencimento da LO original, ocorrem impactos gravíssimos:"
+                            "text": "A contagem parte da data de validade fixada na própria licença, e não da data de emissão. Por isso, convém calcular o dia limite assim que a licença é recebida e registrá-lo no calendário da empresa, junto com os prazos das condicionantes."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que acontece se o pedido for protocolado com menos de 120 dias"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Se a empresa protocolar a renovação com 119 dias, 60 dias ou na semana do vencimento, perde a prorrogação automática. A licença continua válida até a data de vencimento, mas, a partir do dia seguinte, se o INEMA ainda não tiver decidido, as consequências são:"
                       }
                 ]
           },
@@ -16607,7 +21463,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estado de Ilegalidade Operacional: A empresa passa a operar formalmente de forma clandestina aos olhos da lei;"
+                            "text": "Operação sem licença válida: A atividade passa a funcionar em desacordo com a legislação ambiental, situação que pode ser constatada em qualquer fiscalização;"
                       }
                 ]
           },
@@ -16617,7 +21473,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cancelamento de Apólices de Seguro: Seguradoras recusam cobertura de sinistros de responsabilidade civil e risco operacional em instalações sem licença válida;"
+                            "text": "Sanções administrativas: O órgão ambiental pode lavrar auto de infração com multa e determinar o embargo ou a suspensão da atividade;"
                       }
                 ]
           },
@@ -16627,7 +21483,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Bloqueio de Financiamentos Bancários: Bancos públicos e privados (BNDES, Caixa, Banco do Nordeste, Desenbahia) suspendem contratos de crédito e liberam travas contratuais;"
+                            "text": "Responsabilidade penal: Operar sem licença é crime previsto no Artigo 60 da Lei nº 9.605/1998, como detalhado abaixo;"
                       }
                 ]
           },
@@ -16637,15 +21493,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perda de Certificações Internacionais: Emissão de Não Conformidades Maiores em auditorias de ISO 14001, ISO 9001 e normas de sustentabilidade ESG."
+                            "text": "Efeitos em contratos: Contratos de financiamento, apólices de seguro e certificações podem conter cláusulas que exigem licença ambiental válida, e convém verificá-las com o departamento jurídico."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Responsabilidade Criminal dos Administradores",
-                "text": "Operar sem licença ambiental válida é crime ambiental previsto no Artigo 60 da Lei Federal nº 9.605/1998, com responsabilização criminal dos diretores, gerentes e aplicação de multas diárias que podem comprometer a saúde financeira da empresa."
+                "title": "Responsabilidade criminal dos administradores",
+                "text": "Operar sem licença ambiental válida é crime previsto no Artigo 60 da Lei Federal nº 9.605/1998, punível com detenção de um a seis meses ou multa, ou ambas. Diretores e gerentes também podem ser responsabilizados criminalmente."
           },
           {
                 "_type": "block",
@@ -16653,7 +21509,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Checklist Completo de Documentos para a Renovação no INEMA"
+                            "text": "Lista de documentos para a renovação no INEMA"
                       }
                 ]
           },
@@ -16663,7 +21519,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A instrução do processo de renovação no SEIA do INEMA exige a montagem de um dossiê técnico robusto com comprovação de todas as obrigações assumidas:"
+                            "text": "O processo de renovação no SEIA é instruído com um dossiê técnico que comprova o cumprimento das obrigações assumidas na licença anterior:"
                       }
                 ]
           },
@@ -16673,7 +21529,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Relatório Consolidado de Cumprimento de Condicionantes (RCCC)"
+                            "text": "1. Relatório consolidado de cumprimento de condicionantes (RCCC)"
                       }
                 ]
           },
@@ -16683,7 +21539,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Elaborado por engenheiro ambiental com ART, o relatório analisa pormenorizadamente cada uma das condicionantes gerais e específicas da licença vencenda, apresentando laudos, fotografias, protocolos e planilhas comprobatórias."
+                            "text": "Elaborado por engenheiro ambiental com ART, o relatório analisa cada uma das condicionantes gerais e específicas da licença a vencer e apresenta laudos, fotografias, protocolos e planilhas que comprovam o atendimento. Condicionantes atendidas parcialmente ou com atraso também devem constar no relatório, com a explicação correspondente."
                       }
                 ]
           },
@@ -16693,7 +21549,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Laudos Laboratoriais de Monitoramento Ambiental (INMETRO)"
+                            "text": "2. Laudos laboratoriais de monitoramento ambiental (INMETRO)"
                       }
                 ]
           },
@@ -16733,7 +21589,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Rastreabilidade de Resíduos Sólidos e MTRs"
+                            "text": "3. Rastreabilidade de resíduos sólidos e MTRs"
                       }
                 ]
           },
@@ -16743,7 +21599,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Apresentação dos Manifestos de Transporte de Resíduos (MTR) digitais emitidos no SINIR, Certificados de Destinação Final (CDF) e da Declaração de Movimentação de Resíduos (DMR) dos últimos semestres."
+                            "text": "Apresentação dos Manifestos de Transporte de Resíduos (MTR) digitais emitidos no SINIR, dos Certificados de Destinação Final (CDF) e das Declarações de Movimentação de Resíduos (DMR) dos últimos trimestres."
                       }
                 ]
           },
@@ -16753,7 +21609,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Outorgas de Uso de Recursos Hídricos e Taxas Estaduais"
+                            "text": "4. Outorgas de uso de recursos hídricos e taxas estaduais"
                       }
                 ]
           },
@@ -16783,7 +21639,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estratégia Preventiva: Auditoria de Pré-Renovação 180 Dias Antes"
+                            "text": "Auditoria de pré-renovação 180 dias antes do vencimento"
                       }
                 ]
           },
@@ -16793,7 +21649,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para eliminar qualquer risco de perder o prazo de 120 dias, a Anjos Brandão recomenda iniciar a auditoria de pré-renovação com 180 dias de antecedência (ou seja, 60 dias antes da data limite de protocolo). Essa janela temporal viabiliza:"
+                            "text": "Para não correr o risco de perder o prazo de 120 dias, a Anjos Brandão recomenda iniciar a auditoria de pré-renovação com 180 dias de antecedência, ou seja, 60 dias antes da data limite de protocolo. Essa janela permite:"
                       }
                 ]
           },
@@ -16833,15 +21689,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Evitar que notificações de exigência travem o deferimento da nova licença ambiental."
+                            "text": "Reduzir o risco de que notificações de exigência atrasem o deferimento da nova licença ambiental."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Gestão Integrada de Condicionantes",
-                "text": "A Anjos Brandão assume o controle do calendário regulatório dos seus clientes, executando coletas periódicas e garantindo que o protocolo no INEMA seja efetuado com 130 dias de antecedência para segurança jurídica absoluta."
+                "title": "Gestão integrada de condicionantes",
+                "text": "A Anjos Brandão acompanha o calendário regulatório dos clientes, executa as coletas periódicas e programa o protocolo no INEMA com cerca de 130 dias de antecedência, deixando margem sobre o limite legal de 120 dias."
           },
           {
                 "_type": "block",
@@ -16849,7 +21705,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Renovação de Licença de Operação (FAQ)"
+                            "text": "Perguntas frequentes sobre renovação de Licença de Operação (FAQ)"
                       }
                 ]
           },
@@ -16929,7 +21785,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não. Uma licença já vencida sem protocolo no prazo dos 120 dias não pode ser prorrogada tacitamente. O empreendimento precisará requerer uma Licença de Regularização (LOR) ou novo processo ordinário."
+                            "text": "Não. Uma licença já vencida sem protocolo no prazo dos 120 dias não pode ser prorrogada tacitamente. O empreendimento precisará requerer uma Licença de Regularização (LOR) ou abrir novo processo ordinário."
                       }
                 ]
           },
@@ -16949,22 +21805,90 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Geralmente é realizada pelo menos uma vistoria técnica presencial dos analistas do INEMA durante a tramitação da renovação para checar a fidedignidade dos relatórios apresentados."
+                            "text": "Geralmente é realizada pelo menos uma vistoria técnica presencial dos analistas do INEMA durante a tramitação da renovação, para conferir a fidedignidade dos relatórios apresentados."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Renovação de Licença de Operação LO: Prazos e Regras INEMA",
+      metaTitle: "Renovação de Licença de Operação LO: prazos e regras INEMA",
       metaDescription: "Guia prático para renovação da Licença de Operação (LO) no INEMA. Conheça a regra dos 120 dias da LC 140/2011, documentos e condicionantes.",
       keywords: ["renovação de licença de operação LO","renovação de licença de operação inema","prazo 120 dias renovação LO","renovação LO bahia","gestão de condicionantes licença operação","evitar embargo licença inema"],
     },
   },
   {
     _id: 'post-12',
-    title: "Inventário Florestal Contínuo e Manejo: Redução de Custos de Compensação",
+    title: "O volume e o estágio sucessional medidos no inventário definem a compensação",
     slug: "inventario-florestal-continuo-manejo-reducao-custos",
-    excerpt: "Saiba como o inventário florestal contínuo otimiza o traçado de obras, reduz taxas de corte e custos de compensação no INEMA. Fale com especialistas.",
+    excerpt: "Como o inventário florestal contínuo mede volume e estágio sucessional e ajuda a ajustar traçados e a dimensionar a compensação florestal no INEMA.",
     publishedAt: '2026-09-08T21:01:48.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -16987,7 +21911,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A realização do "
+                            "text": "O "
                       },
                       {
                             "_type": "span",
@@ -16998,7 +21922,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " consolidou-se como uma das ferramentas mais estratégicas de inteligência ambiental para mineradoras, complexos logísticos, concessionárias de infraestrutura e agroindústrias na Bahia. Longe de ser apenas um relatório pontual para dar entrada em processos regulatórios, o monitoramento sistemático da dinâmica de crescimento, ingresso e mortalidade arbórea permite otimizar o planejamento de frentes de obra e reduzir despesas milionárias com compensações florestais."
+                            "text": " é usado por mineradoras, complexos logísticos, concessionárias de infraestrutura e agroindústrias na Bahia como ferramenta de planejamento ambiental. Diferente do relatório pontual feito para abrir um processo regulatório, o monitoramento periódico do crescimento, do ingresso e da mortalidade das árvores ajuda a planejar as frentes de obra e a dimensionar corretamente as compensações florestais."
                       }
                 ]
           },
@@ -17015,7 +21939,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Compreender com exatidão a densidade volumétrica da madeira e o estágio sucessional dos fragmentos (inicial, médio ou avançado) permite remanejar traçados executivos e evitar áreas protegidas pela Lei da Mata Atlântica (Lei nº 11.428/2006). Conheça as bases do nosso "
+                            "text": "Conhecer a densidade volumétrica da madeira e o estágio sucessional dos fragmentos (inicial, médio ou avançado) permite ajustar traçados executivos e evitar áreas protegidas pela Lei da Mata Atlântica (Lei nº 11.428/2006). Conheça o nosso "
                       },
                       {
                             "_type": "span",
@@ -17026,7 +21950,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para estruturar as medições de campo com precisão geodésica."
+                            "text": " para estruturar as medições de campo com georreferenciamento preciso."
                       }
                 ]
           },
@@ -17036,7 +21960,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É Inventário Florestal Contínuo e Qual sua Vantagem Financeira?"
+                            "text": "O que é inventário florestal contínuo e qual a sua relação com a compensação?"
                       }
                 ]
           },
@@ -17046,7 +21970,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O inventário florestal contínuo é o método estatístico de mensuração periódica de parcelas florestais fixas e permanentes ao longo do tempo, quantificando o incremento volumétrico de biomassa, a fixação de carbono e a regeneração natural de ecossistemas florestais na Bahia."
+                            "text": "O inventário florestal contínuo é o método estatístico de medição periódica de parcelas florestais fixas e permanentes. Ao longo do tempo, ele quantifica o incremento de volume e de biomassa, a fixação de carbono e a regeneração natural da floresta."
                       }
                 ]
           },
@@ -17063,7 +21987,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No âmbito do INEMA, as regras de reposição florestal e emissão da "
+                            "text": "No INEMA, as regras de reposição florestal e a emissão da "
                       },
                       {
                             "_type": "span",
@@ -17074,15 +21998,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " são balizadas pelo volume de madeira líquida aferido e pelo enquadramento fitossociológico dos estratos florestais. Quanto mais apurada for a base de dados do inventário, menores são as margens de erro de superdimensionamento de compensações cobradas nos Termos de Compromisso de Compensação Florestal (TCCF)."
+                            "text": " são balizadas pelo volume de madeira líquida aferido e pelo enquadramento fitossociológico dos estratos florestais. Quanto mais precisa a base de dados do inventário, menor a margem de erro e menor o risco de superdimensionar as compensações fixadas nos Termos de Compromisso de Compensação Florestal (TCCF)."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Estágios Sucessionais e a Lei da Mata Atlântica",
-                "text": "A supressão de vegetação em estágio avançado de regeneração primária na Mata Atlântica é expressamente vedada por lei para a maioria das atividades privadas, sendo admitida apenas em casos excepcionais de utilidade pública com compensação na proporção mínima de até 1:3."
+                "title": "Estágios sucessionais e a Lei da Mata Atlântica",
+                "text": "Na Mata Atlântica, o corte de vegetação primária ou secundária em estágio avançado de regeneração só é admitido em caráter excepcional, para obras, projetos ou atividades de utilidade pública, pesquisa científica e práticas preservacionistas (Lei nº 11.428/2006, arts. 20 e 21). A compensação exige a destinação de área equivalente à desmatada, com as mesmas características ecológicas e na mesma bacia hidrográfica (art. 17)."
           },
           {
                 "_type": "block",
@@ -17090,7 +22014,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Metodologia Estatística e Amostragem de Precisão em Campo"
+                            "text": "Metodologia estatística e amostragem em campo"
                       }
                 ]
           },
@@ -17100,7 +22024,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A consistência científica do inventário contínuo decorre do rigor em todas as fases da coleta de dados:"
+                            "text": "A consistência do inventário contínuo depende do controle em todas as fases da coleta de dados, da instalação das parcelas à remedição:"
                       }
                 ]
           },
@@ -17110,7 +22034,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Demarcação e Georreferenciamento de Parcelas Permanentes"
+                            "text": "1. Demarcação e georreferenciamento de parcelas permanentes"
                       }
                 ]
           },
@@ -17120,7 +22044,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Instalação de unidades amostrais padronizadas distribuídas estrategicamente na paisagem florestal:"
+                            "text": "Instalação de unidades amostrais padronizadas, distribuídas de forma a representar os diferentes estratos da paisagem florestal:"
                       }
                 ]
           },
@@ -17130,7 +22054,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dimensões das parcelas: Parcelas retangulares ou circulares de 500 a 1.000 m², demarcadas com estacas de PVC georreferenciadas via GPS RTK geodésico de alta precisão."
+                            "text": "Dimensões das parcelas: Parcelas retangulares ou circulares de 500 a 1.000 m², demarcadas com estacas de PVC georreferenciadas com GPS RTK geodésico."
                       }
                 ]
           },
@@ -17150,7 +22074,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ponto de medição fixo: Marcação com tinta indelével no fuste no ponto exato da fita diamétrica para evitar distorções nas remedições subsequentes."
+                            "text": "Ponto de medição fixo: Marcação com tinta indelével no fuste, no ponto exato da fita diamétrica, para que as remedições sejam feitas sempre na mesma altura e não distorçam o crescimento calculado."
                       }
                 ]
           },
@@ -17160,7 +22084,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Parâmetros Biométricos e Fitossociológicos Aferidos"
+                            "text": "2. Parâmetros biométricos e fitossociológicos aferidos"
                       }
                 ]
           },
@@ -17170,7 +22094,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Em cada campanha anual ou bienal, os engenheiros florestais registram parâmetros fundamentais:"
+                            "text": "Em cada campanha anual ou bienal, os engenheiros florestais registram os seguintes parâmetros:"
                       }
                 ]
           },
@@ -17180,7 +22104,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Incremento Médio Anual (IMA): Variação real do volume de madeira e biomassa por hectare ao ano."
+                            "text": "Incremento médio anual (IMA): Variação real do volume de madeira e de biomassa por hectare ao ano."
                       }
                 ]
           },
@@ -17190,7 +22114,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Taxa de Ingresso: Número de novos indivíduos jovens que atingiram o diâmetro mínimo de inclusão na parcela."
+                            "text": "Taxa de ingresso: Número de novos indivíduos jovens que atingiram o diâmetro mínimo de inclusão na parcela."
                       }
                 ]
           },
@@ -17200,7 +22124,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Mortalidade Natural e Senescência: Árvores tombadas por ventos ou mortas por causas naturais, calibrando o cálculo de biomassa acumulada."
+                            "text": "Mortalidade natural e senescência: Árvores tombadas por ventos ou mortas por causas naturais, que entram no cálculo da biomassa acumulada."
                       }
                 ]
           },
@@ -17210,15 +22134,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Riqueza e Diversidade Florística: Cálculo dos Índices de Shannon-Wiener e Equabilidade de Pielou."
+                            "text": "Riqueza e diversidade florística: Cálculo dos índices de Shannon-Wiener e de equabilidade de Pielou."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Integração de Tecnologia LiDAR e Drones",
-                "text": "O uso combinado de varredura laser LiDAR aerotransportada com parcelas terrestres permanentes reduz o tempo de campo em até 70% e eleva a precisão volumétrica para mais de 95%."
+                "title": "Integração de LiDAR e drones",
+                "text": "A varredura laser LiDAR aerotransportada, combinada com parcelas terrestres permanentes, reduz o tempo de campo e melhora a estimativa de volume em áreas extensas. As parcelas de campo continuam necessárias para calibrar os dados do sensor."
           },
           {
                 "_type": "block",
@@ -17226,7 +22150,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Como o Inventário Contínuo Reduz Custos de Obras na Prática"
+                            "text": "Como o inventário contínuo reduz custos de obra"
                       }
                 ]
           },
@@ -17236,7 +22160,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A utilização proativa dos dados de inventário florestal gera economia direta para as companhias:"
+                            "text": "Os dados do inventário florestal geram economia direta para as empresas em pontos como estes:"
                       }
                 ]
           },
@@ -17246,7 +22170,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ajuste fino de traçado em rodovias, dutos e linhas elétricas: Deslocar o eixo da obra em meros 30 ou 50 metros pode livrar um maciço arbóreo classificado como estágio médio/avançado, substituindo uma compensação cara por corte em área degradada."
+                            "text": "Ajuste de traçado em rodovias, dutos e linhas elétricas: Deslocar o eixo da obra em 30 ou 50 metros pode evitar um maciço classificado como estágio médio ou avançado e levar a supressão para área degradada, com compensação menor."
                       }
                 ]
           },
@@ -17256,7 +22180,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cálculo exato de volume de lenha e toras: Prevenção de recolhimento de taxas florestais excessivas calculadas com base em tabelas teóricas genéricas do órgão ambiental."
+                            "text": "Cálculo do volume de lenha e toras: Evita o recolhimento de taxas florestais calculadas com base em tabelas genéricas, que podem não refletir a floresta real."
                       }
                 ]
           },
@@ -17266,7 +22190,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Modelagem Hipsométrica e Volumétrica Calibrada: Aplicação de equações alométricas validadas para a flora regional baiana (como os modelos de Spurr e Schumacher-Hall), evitando distorções volumétricas que inflacionam o cálculo de reposição florestal."
+                            "text": "Modelagem hipsométrica e volumétrica calibrada: Equações ajustadas com dados da flora regional baiana (como os modelos de Spurr e Schumacher-Hall) evitam distorções que inflam o cálculo de reposição florestal."
                       }
                 ]
           },
@@ -17276,7 +22200,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Redução de custos de manutenção de PRAD: Uso das taxas reais de crescimento para validar o cumprimento de metas de revegetação perante o INEMA sem necessidade de replantios excedentes."
+                            "text": "Redução de custos de manutenção de PRAD: Uso das taxas reais de crescimento para demonstrar ao INEMA o cumprimento das metas de revegetação sem replantios além do necessário."
                       }
                 ]
           },
@@ -17286,7 +22210,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O monitoramento anual do banco de dados permite ainda planejar os cortes comerciais de madeira e a destinação de biomassa energética para olarias e caldeiras industriais, transformando o que seria entulho vegetal em receita operacional para o empreendimento."
+                            "text": "O acompanhamento anual da base de dados também permite planejar o aproveitamento comercial da madeira e a destinação da biomassa para olarias e caldeiras industriais. Assim, um material que seria descartado como resíduo vegetal passa a ter uso econômico, desde que a origem esteja registrada nos sistemas de controle florestal."
                       }
                 ]
           },
@@ -17296,7 +22220,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Conexão com Projetos de Crédito de Carbono e Restauração"
+                            "text": "Conexão com projetos de crédito de carbono e restauração"
                       }
                 ]
           },
@@ -17313,7 +22237,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As parcelas permanentes de inventário contínuo constituem a base científica para auditorias de projetos de crédito de carbono (Mercado Voluntário e REDD+). Aliadas às metodologias de "
+                            "text": "As parcelas permanentes do inventário contínuo servem de base técnica para auditorias de projetos de crédito de carbono (mercado voluntário e REDD+). Combinadas às práticas de "
                       },
                       {
                             "_type": "span",
@@ -17324,7 +22248,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ", a floresta em crescimento passa a ser valorada como ativo patrimonial no balanço corporativo."
+                            "text": ", permitem acompanhar a floresta em crescimento como um ativo mensurável da empresa."
                       }
                 ]
           },
@@ -17334,7 +22258,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que Confiar o Inventário Florestal à Anjos Brandão"
+                            "text": "Como a Anjos Brandão conduz o inventário florestal"
                       }
                 ]
           },
@@ -17367,7 +22291,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " utiliza instrumentos de última geração (dendrômetros a laser, GPS submétricos e softwares estatísticos de modelagem biométrica), entregando laudos sem pendências no SEIA. Veja também nossas soluções integradas em "
+                            "text": " trabalha com dendrômetros a laser, GPS submétrico e softwares estatísticos de modelagem biométrica, e acompanha os laudos no SEIA até a conclusão da análise. Veja também nossos conteúdos sobre "
                       },
                       {
                             "_type": "span",
@@ -17378,7 +22302,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para garantir tranquilidade jurídica ao seu projeto."
+                            "text": "."
                       }
                 ]
           },
@@ -17388,7 +22312,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Inventário Florestal Contínuo (FAQ)"
+                            "text": "Perguntas frequentes sobre inventário florestal contínuo (FAQ)"
                       }
                 ]
           },
@@ -17408,7 +22332,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se um intervalo de 1 a 2 anos entre cada medição. Em florestas tropicais de rápido crescimento ou áreas em fase inicial de restauração de PRAD, medições anuais são recomendadas para registrar o vigor da regeneração."
+                            "text": "Recomenda-se um intervalo de 1 a 2 anos entre as medições. Em florestas tropicais de crescimento rápido ou em áreas de PRAD em fase inicial de restauração, medições anuais registram melhor o vigor da regeneração."
                       }
                 ]
           },
@@ -17428,7 +22352,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As plaquetas devem permanecer instaladas durante todo o ciclo do programa de monitoramento aprovado pelo órgão ambiental, sendo substituídas em caso de descolamento ou crescimento do fuste."
+                            "text": "As plaquetas devem permanecer instaladas durante todo o ciclo do programa de monitoramento aprovado pelo órgão ambiental e ser substituídas em caso de descolamento ou de crescimento do fuste."
                       }
                 ]
           },
@@ -17448,7 +22372,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O termo de referência padrão do INEMA costuma exigir erro amostral máximo de 10% a 15% com probabilidade de 90% a 95% de confiança estatística no volume total do estrato florestal avaliado."
+                            "text": "O termo de referência padrão do INEMA costuma exigir erro amostral máximo de 10% a 15%, com probabilidade de 90% a 95% de confiança estatística, no volume total do estrato florestal avaliado."
                       }
                 ]
           },
@@ -17468,7 +22392,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O inventário florestal aprovado no INEMA é inserido no Sinaflor (Sistema Nacional de Controle da Origem dos Produtos Florestais) do IBAMA, gerando os créditos florestais eletrônicos exatos para emissão de guias do DOF (Documento de Origem Florestal) necessárias ao transporte legal da madeira."
+                            "text": "O inventário florestal aprovado no INEMA é inserido no Sinaflor (Sistema Nacional de Controle da Origem dos Produtos Florestais), do IBAMA, e gera os créditos florestais eletrônicos que permitem emitir o DOF (Documento de Origem Florestal), necessário ao transporte legal da madeira."
                       }
                 ]
           },
@@ -17488,20 +22412,64 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sim. Ele é o principal instrumento técnico para fundamentar planos de manejo florestal sustentável em áreas de Reserva Legal e comprovar a conservação florestal em cadastros do CAR (CEFIR na Bahia)."
+                            "text": "Sim. Ele é um dos principais instrumentos técnicos para fundamentar planos de manejo florestal sustentável em Reserva Legal e para comprovar a conservação da vegetação no CAR (CEFIR, na Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Inventário Florestal Contínuo e Manejo: Guia Técnico",
-      metaDescription: "Saiba como o inventário florestal contínuo otimiza o traçado de obras, reduz taxas de corte e custos de compensação no INEMA. Fale com especialistas.",
+      metaTitle: "Inventário florestal contínuo e manejo: guia técnico",
+      metaDescription: "Como o inventário florestal contínuo mede volume e estágio sucessional e ajuda a ajustar traçados e a dimensionar a compensação florestal no INEMA.",
       keywords: ["inventário florestal contínuo","parcelas permanentes mata atlantica","compensacao florestal inema tccf","biometria florestal reducao custos","estagio sucessional lei mata atlantica","amostragem estratificada fitossociologia"],
     },
   },
   {
     _id: 'post-5',
-    title: "Resgate de Fauna e Supressão Vegetal em Obras: Requisitos Legais, Equipe de Campo e Protocolos",
+    title: "O resgate de fauna é condicionante da ASV e acompanha cada frente de supressão",
     slug: "resgate-fauna-supressao-vegetal-requisitos-inema",
     excerpt: "Como estruturar o resgate e afugentamento de fauna na supressão vegetal de obras. Protocolos de campo, salvamento de flora e exigências do INEMA.",
     publishedAt: '2026-08-27T14:02:23.000Z',
@@ -17526,7 +22494,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A execução de programas técnicos de resgate de fauna na supressão vegetal é uma exigência mandatória estabelecida pelos órgãos ambientais em todo o território nacional. Empreendimentos de grande porte, como a implantação de parques solares, parques eólicos, loteamentos fechados, minerodutos, rodovias e linhas de transmissão de energia na Bahia, alteram profundamente a dinâmica dos ecossistemas locais e exigem a presença de biólogos e veterinários de campo durante toda a operação de máquinas pesadas."
+                            "text": "Programas de resgate de fauna na supressão vegetal são exigidos pelos órgãos ambientais como condição para o corte de vegetação nativa. Parques solares e eólicos, loteamentos, minerodutos, rodovias e linhas de transmissão de energia na Bahia alteram a dinâmica dos ambientes naturais afetados e, por isso, exigem biólogos e veterinários em campo durante toda a operação das máquinas pesadas."
                       }
                 ]
           },
@@ -17536,7 +22504,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A supressão descontrolada de árvores sem a prévia aplicação de medidas de resgate de fauna na supressão vegetal provoca a morte e o soterramento de animais silvestres, gerando autuações gravíssimas por crime ambiental e a suspensão imediata da Autorização de Supressão de Vegetação (ASV). Neste artigo, detalhamos os protocolos metodológicos de afugentamento, triagem veterinária, salvamento de flora e destinação ética dos animais."
+                            "text": "A supressão de árvores sem as medidas prévias de afugentamento e resgate provoca a morte e o soterramento de animais silvestres e pode resultar em autuação por crime ambiental e na suspensão da Autorização de Supressão de Vegetação (ASV). Este artigo descreve os protocolos de afugentamento, triagem veterinária, salvamento de flora e destinação dos animais."
                       }
                 ]
           },
@@ -17546,7 +22514,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Por Que o Resgate de Fauna É Obrigatório perante o INEMA e IBAMA?"
+                            "text": "Por que o resgate de fauna é obrigatório perante o INEMA e o IBAMA"
                       }
                 ]
           },
@@ -17556,7 +22524,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A fauna silvestre brasileira é protegida pela Lei Federal nº 5.197/1967 (Lei de Proteção à Fauna) e pela Lei de Crimes Ambientais (Lei nº 9.605/1998). Provocar danos físicos, morte ou estresse severo à fauna nativa sem a implementação das medidas mitigadoras pactuadas no licenciamento ambiental constitui ilícito penal e administrativo."
+                            "text": "A fauna silvestre brasileira é protegida pela Lei Federal nº 5.197/1967 (Lei de Proteção à Fauna) e pela Lei de Crimes Ambientais (Lei nº 9.605/1998). Causar danos físicos, morte ou estresse severo à fauna nativa sem as medidas mitigadoras previstas no licenciamento ambiental constitui ilícito penal e administrativo."
                       }
                 ]
           },
@@ -17566,7 +22534,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Programa de Afugentamento e Resgate de Fauna tem como objetivos centrais:"
+                            "text": "O Programa de Afugentamento e Resgate de Fauna tem como objetivos:"
                       }
                 ]
           },
@@ -17613,8 +22581,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Condicionante Expressa da ASV e Licença de Instalação",
-                "text": "O Plano de Trabalho de Fauna aprovado pelo INEMA é parte integrante da ASV. O início dos trabalhos de corte de vegetação sem a equipe biológica em campo acarreta o cancelamento cautelar da licença."
+                "title": "Condicionante da ASV e da Licença de Instalação",
+                "text": "O Plano de Trabalho de Fauna aprovado pelo INEMA integra a ASV. Iniciar o corte de vegetação sem a equipe de biologia em campo descumpre a autorização e pode levar à sua suspensão e à autuação do empreendedor."
           },
           {
                 "_type": "block",
@@ -17622,7 +22590,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As 4 Fases do Protocolo Operacional de Campo"
+                            "text": "As 4 fases do protocolo operacional de campo"
                       }
                 ]
           },
@@ -17632,7 +22600,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A operação de resgate exige uma integração diária e precisa entre a equipe biológica e os operadores de tratores e motosserras:"
+                            "text": "A operação de resgate exige coordenação diária entre a equipe de biologia e os operadores de tratores e motosserras. Antes de cada jornada, as duas equipes combinam o talhão a ser suprimido, a sequência do corte e os momentos de parada para inspeção:"
                       }
                 ]
           },
@@ -17642,7 +22610,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Varredura Prévia e Técnicas de Afugentamento Direcionado"
+                            "text": "1. Varredura prévia e técnicas de afugentamento direcionado"
                       }
                 ]
           },
@@ -17652,7 +22620,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Nas primeiras horas da manhã, antes do ligamento das máquinas pesadas, a equipe de biólogos e mateiros percorre a pé todo o talhão delimitado para o corte do dia. Utilizando técnicas sonoras e visuais controladas, estimula-se a fuga dos animais silvestres em direção aos fragmentos florestais vizinhos."
+                            "text": "Nas primeiras horas da manhã, antes de as máquinas serem ligadas, biólogos e mateiros percorrem a pé todo o talhão delimitado para o corte do dia. Com estímulos sonoros e visuais controlados, induzem a fuga dos animais silvestres em direção aos fragmentos de vegetação vizinhos. Por isso, o sentido do avanço do corte deve ser planejado para conduzir a fauna até esses fragmentos, e não para áreas isoladas."
                       }
                 ]
           },
@@ -17662,7 +22630,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Acompanhamento Contínuo da Derrubada das Árvores"
+                            "text": "2. Acompanhamento contínuo da derrubada das árvores"
                       }
                 ]
           },
@@ -17672,7 +22640,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Os biólogos posicionam-se nas laterais de segurança da frente de máquinas, acompanhando visualmente o tombamento de cada espécime arbóreo. Logo após a queda, a equipe inspeciona minuciosamente:"
+                            "text": "Os biólogos se posicionam nas laterais de segurança da frente de máquinas e acompanham a queda de cada árvore. Logo depois, a equipe inspeciona:"
                       }
                 ]
           },
@@ -17712,7 +22680,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Resgate Ativo e Triagem Médico-Veterinária"
+                            "text": "3. Resgate ativo e triagem médico-veterinária"
                       }
                 ]
           },
@@ -17722,7 +22690,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Animais encontrados são capturados com equipamentos de proteção individual e instrumentos especializados (pinças herpetológicas, laços puçá, ganchos e caixas de transporte ventiladas). No posto de atendimento de campo, passam por:"
+                            "text": "Os animais encontrados são capturados com equipamentos de proteção individual e instrumentos adequados a cada grupo (pinças herpetológicas, puçás, ganchos e caixas de transporte ventiladas). No posto de atendimento de campo, passam por:"
                       }
                 ]
           },
@@ -17732,7 +22700,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Identificação da espécie taxonômica e registro de coordenadas geográficas do resgate;"
+                            "text": "Identificação da espécie e registro das coordenadas geográficas do resgate;"
                       }
                 ]
           },
@@ -17762,7 +22730,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "4. Destinação Ética e Soltura Monitorada"
+                            "text": "4. Destinação ética e soltura monitorada"
                       }
                 ]
           },
@@ -17772,15 +22740,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Animais clinicamente saudáveis são soltos no mesmo dia em fragmentos de mata nativa contínuos e preservados (Áreas de Soltura ou Reservas Legais homologadas). Animais com ferimentos graves que necessitam de cirurgia ou reabilitação prolongada são encaminhados formalmente ao Centro de Triagem de Animais Silvestres (CETAS) do IBAMA ou INEMA."
+                            "text": "Animais clinicamente saudáveis são soltos no mesmo dia em fragmentos de mata nativa contínuos e preservados (Áreas de Soltura ou Reservas Legais homologadas). Animais com ferimentos graves, que precisam de cirurgia ou reabilitação prolongada, são encaminhados formalmente ao Centro de Triagem de Animais Silvestres (CETAS) do IBAMA ou do INEMA."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Procedimentos Especiais com Espécies Ameaçadas de Extinção",
-                "text": "A captura de espécimes constantes nas listas oficiais de espécies ameaçadas (MMA/IUCN) exige registro fotográfico detalhado, marcação com microchip ou anilha e envio de notificação técnica imediata ao órgão ambiental."
+                "title": "Procedimentos para espécies ameaçadas de extinção",
+                "text": "A captura de espécimes que constam nas listas oficiais de espécies ameaçadas (MMA/IUCN) exige registro fotográfico detalhado, marcação com microchip ou anilha e comunicação técnica ao órgão ambiental, nos termos do plano de trabalho aprovado."
           },
           {
                 "_type": "block",
@@ -17788,7 +22756,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Salvamento de Flora, Epífitas e Germoplasma Botânico"
+                            "text": "Salvamento de flora, epífitas e germoplasma botânico"
                       }
                 ]
           },
@@ -17798,7 +22766,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O resgate biótico abrange também a flora fixada nas árvores que serão abatidas:"
+                            "text": "O resgate abrange também a flora fixada nas árvores que serão derrubadas:"
                       }
                 ]
           },
@@ -17808,7 +22776,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resgate de Epífitas: Coleta cuidadosa de orquídeas, bromélias, cactos e pteridófitas aderidas aos troncos e galhos;"
+                            "text": "Resgate de epífitas: Coleta cuidadosa de orquídeas, bromélias, cactos e pteridófitas aderidas aos troncos e galhos;"
                       }
                 ]
           },
@@ -17818,7 +22786,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Aclimatação em Viveiro: Manutenção das plantas resgatadas em viveiros sombreados com rega controlada;"
+                            "text": "Aclimatação em viveiro: Manutenção das plantas resgatadas em viveiros sombreados com rega controlada;"
                       }
                 ]
           },
@@ -17828,7 +22796,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Transplante e Enriquecimento: Reintrodução das epífitas em áreas de compensação florestal ou corredores ecológicos da propriedade."
+                            "text": "Transplante e enriquecimento: Reintrodução das epífitas em áreas de compensação florestal ou corredores ecológicos da propriedade."
                       }
                 ]
           },
@@ -17838,7 +22806,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Equipamentos Obrigatórios e Infraestrutura de Apoio em Campo"
+                            "text": "Equipamentos e infraestrutura de apoio em campo"
                       }
                 ]
           },
@@ -17848,7 +22816,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para assegurar a integridade dos profissionais e dos espécimes resgatados, a equipe de biologia deve dispor de infraestrutura móvel completa no canteiro:"
+                            "text": "Para proteger os profissionais e os animais resgatados, a equipe de biologia precisa dispor de infraestrutura móvel no canteiro:"
                       }
                 ]
           },
@@ -17858,7 +22826,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Equipamentos de Proteção Individual (EPI): Perneiras de couro contra animais peçonhentos, luvas de raspa e nitrílicas, capacetes e óculos de proteção;"
+                            "text": "Equipamentos de proteção individual (EPI): Perneiras de couro contra animais peçonhentos, luvas de raspa e nitrílicas, capacetes e óculos de proteção;"
                       }
                 ]
           },
@@ -17868,7 +22836,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Instrumentos de Captura e Manejo: Pinças herpetológicas de alumínio aeronáutico, ganchos de serpente, puçás de nylon reforçado, cambões para mamíferos e caixas de transporte isotérmicas perfuradas;"
+                            "text": "Instrumentos de captura e manejo: Pinças herpetológicas, ganchos de serpente, puçás, cambões para mamíferos e caixas de transporte isotérmicas perfuradas;"
                       }
                 ]
           },
@@ -17878,15 +22846,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ambulatório Veterinário de Campanha: Módulos climatizados dotados de balança de precisão, foco cirúrgico portátil, kits de sutura, soro e medicamentos de emergência."
+                            "text": "Ambulatório veterinário de campanha: Módulos climatizados dotados de balança de precisão, foco cirúrgico portátil, kits de sutura, soro e medicamentos de emergência."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Harmonia entre Produtividade e Preservação",
-                "text": "A consultoria da Anjos Brandão atua com equipes experientes e ágeis que executam as vistorias de campo sem gerar atrasos no rendimento diário das frentes de terraplenagem e supressão."
+                "title": "Integração com o cronograma da obra",
+                "text": "A Anjos Brandão planeja a varredura e o resgate em conjunto com a frente de obra, para que a equipe de biologia anteceda o corte de cada talhão e as frentes de terraplenagem e supressão não precisem aguardar a vistoria."
           },
           {
                 "_type": "block",
@@ -17894,7 +22862,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Resgate de Fauna (FAQ)"
+                            "text": "Perguntas frequentes sobre resgate de fauna (FAQ)"
                       }
                 ]
           },
@@ -17934,7 +22902,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Serpentes peçonhentas (jararacas, cascavéis) e escorpiões são capturados com pinças apropriadas e podem ser doados a centros de pesquisa e produção de soro antiofídico ou soltos em áreas de preservação remotas e desabitadas."
+                            "text": "Serpentes peçonhentas (jararacas, cascavéis) e escorpiões são capturados com pinças apropriadas e podem ser doados a centros de pesquisa e produção de soro antiofídico ou soltos em áreas de preservação afastadas de núcleos habitados."
                       }
                 ]
           },
@@ -17997,19 +22965,87 @@ export const INITIAL_POSTS: PostDetail[] = [
                             "text": "Uma estrutura móvel climatizada contendo mesa cirúrgica básica, medicamentos de suporte (analgésicos, antibióticos, fluidoterapia), oxigenoterapia e caixas de contenção individualizadas."
                       }
                 ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l5197.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 5.197/1967, proteção à fauna",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
           }
     ],
     seo: {
-      metaTitle: "Resgate de Fauna na Supressão Vegetal: Protocolos e Leis",
+      metaTitle: "Resgate de fauna na supressão vegetal: protocolos e leis",
       metaDescription: "Como estruturar o resgate e afugentamento de fauna na supressão vegetal de obras. Protocolos de campo, salvamento de flora e exigências do INEMA.",
       keywords: ["resgate de fauna na supressão vegetal","resgate de fauna supressão vegetal","afugentamento de fauna obras bahia","condicionante fauna ASV inema","salvamento de flora epífitas","CETAS resgate de animais bahia"],
     },
   },
   {
     _id: 'post-13',
-    title: "Economia Circular e PGRS na Indústria Química e Pesada: Guia Prático",
+    title: "O PGRS da indústria química deve seguir a ordem de prioridade da PNRS",
     slug: "economia-circular-pgrs-industria-pesada-quimica",
-    excerpt: "Aprenda como aplicar a economia circular e otimizar o PGRS na indústria química e pesada, transformando resíduos industriais em ativos na Bahia.",
+    excerpt: "Economia circular no PGRS da indústria química e pesada na Bahia: ordem de prioridade da PNRS, coprocessamento, regeneração e aterro zero.",
     publishedAt: '2026-09-08T21:00:48.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -18032,18 +23068,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A transição para a "
+                            "text": "A adoção da "
                       },
                       {
                             "_type": "span",
-                            "text": "economia circular industria quimica",
+                            "text": "economia circular na indústria química",
                             "marks": [
                                   "strong"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e no setor industrial pesado é a resposta definitiva para conter os custos astronômicos de destinação final de passivos e blindar as operações contra o arrocho fiscalizatório na Bahia. Em centros estratégicos como o Polo Petroquímico de Camaçari e o Centro Industrial de Aratu (CIA), o modelo linear tradicional de extração, fabricação e descarte em aterros industriais tornou-se economicamente inviável e ambientalmente insustentável perante as metas ESG contemporâneas."
+                            "text": " e no setor industrial pesado reduz os custos de destinação final de resíduos e a exposição a autuações na Bahia. Em polos como o Polo Petroquímico de Camaçari e o Centro Industrial de Aratu (CIA), o modelo linear de extração, fabricação e descarte em aterro industrial fica cada vez mais caro e difícil de conciliar com as metas ESG das próprias empresas e dos seus clientes."
                       }
                 ]
           },
@@ -18060,7 +23096,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A implementação de conceitos modernos de simbiose industrial e reaproveitamento energético de subprodutos converte toneladas de resíduos perigosos em matérias-primas valiosas para outros setores produtivos. Conheça as bases do nosso "
+                            "text": "A simbiose industrial e o aproveitamento energético de subprodutos permitem que resíduos, inclusive perigosos, sejam usados como matéria-prima por outros setores produtivos. Para isso, é preciso conhecer a composição de cada resíduo, o volume gerado e as rotas de destinação licenciadas disponíveis. Veja o nosso "
                       },
                       {
                             "_type": "span",
@@ -18071,7 +23107,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para reestruturar as centrais de resíduos da sua planta industrial."
+                            "text": " para reorganizar a central de resíduos da sua planta industrial."
                       }
                 ]
           },
@@ -18081,7 +23117,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que É Economia Circular na Indústria Química e Pesada?"
+                            "text": "O que é economia circular na indústria química e pesada?"
                       }
                 ]
           },
@@ -18091,7 +23127,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A economia circular industrial é o sistema de produção que visa eliminar a geração de resíduos e poluição na fonte, mantendo produtos, subprodutos químicos e materiais em ciclos contínuos de uso, reciclagem e valorização energética no Polo de Camaçari e indústrias da Bahia."
+                            "text": "A economia circular industrial é o modelo de produção que busca eliminar a geração de resíduos e de poluição na origem, mantendo produtos, subprodutos químicos e materiais em ciclos de uso, reciclagem e aproveitamento energético, em vez de encaminhá-los ao aterro depois de um único uso."
                       }
                 ]
           },
@@ -18108,7 +23144,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No plano legal, a circularidade decorre dos princípios da Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010), do Decreto Federal nº 10.936/2022 e das portarias de controle ambiental do INEMA. Todo o fluxo de transferência de subprodutos deve estar registrado no sistema do "
+                            "text": "No plano legal, a circularidade decorre dos princípios da Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010), do Decreto Federal nº 10.936/2022 e das normas de controle ambiental do INEMA. A transferência de subprodutos deve ser registrada no sistema do "
                       },
                       {
                             "_type": "span",
@@ -18119,15 +23155,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ", assegurando total rastreabilidade jurídica."
+                            "text": ", o que permite rastrear cada carga da origem ao destino e comprovar a destinação em uma fiscalização."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Hierarquia Mandatória da PNRS",
-                "text": "O Artigo 9º da Lei nº 12.305/2010 impõe ordem de prioridade inegociável na gestão de resíduos: não geração, redução, reutilização, reciclagem, tratamento e, somente por fim, disposição final ambientalmente adequada de rejeitos em aterros."
+                "title": "Ordem de prioridade da PNRS",
+                "text": "O artigo 9º da Lei nº 12.305/2010 estabelece a ordem de prioridade na gestão de resíduos: não geração, redução, reutilização, reciclagem, tratamento e, por último, disposição final ambientalmente adequada dos rejeitos em aterros."
           },
           {
                 "_type": "block",
@@ -18135,7 +23171,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Rotas Tecnológicas de Valorização de Subprodutos Industriais"
+                            "text": "Rotas tecnológicas de valorização de subprodutos industriais"
                       }
                 ]
           },
@@ -18145,7 +23181,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A indústria química e metalomecânica baiana dispõe de rotas avançadas para converter custos em receitas:"
+                            "text": "A indústria química e metalomecânica da Bahia dispõe de rotas para transformar parte do custo de destinação em receita ou em economia de insumos. As três mais usadas são descritas a seguir:"
                       }
                 ]
           },
@@ -18155,7 +23191,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Coprocessamento em Fornos de Cimento (Clínquer)"
+                            "text": "1. Coprocessamento em fornos de cimento (clínquer)"
                       }
                 ]
           },
@@ -18165,7 +23201,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Destinação térmica de alto rendimento para resíduos de alto poder calorífico:"
+                            "text": "Destinação térmica para resíduos de alto poder calorífico, que passam a substituir parte do combustível do forno:"
                       }
                 ]
           },
@@ -18185,7 +23221,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Vantagem ecológica: Substituição do coque de petróleo fóssil pelo resíduo, destruição completa de compostos orgânicos voláteis (temperaturas > 1.450 °C) e incorporação mineral das cinzas à matriz do cimento sem geração de passivo residual."
+                            "text": "Vantagem ambiental: O resíduo substitui parte do coque de petróleo usado como combustível, os compostos orgânicos voláteis são destruídos pelas altas temperaturas do forno (acima de 1.450 °C) e as cinzas são incorporadas à matriz do cimento, sem gerar novo resíduo a destinar."
                       }
                 ]
           },
@@ -18195,7 +23231,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Regeneração de Solventes e Óleos Usados"
+                            "text": "2. Regeneração de solventes e óleos usados"
                       }
                 ]
           },
@@ -18215,7 +23251,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Destilação fracionada de solventes clorados e aromáticos utilizados em limpezas de reatores e tanques."
+                            "text": "Destilação fracionada de solventes clorados e aromáticos usados na limpeza de reatores e tanques, que retornam ao processo como insumo."
                       }
                 ]
           },
@@ -18225,7 +23261,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Refino de óleos lubrificantes industriais usados (OLUC), retornando às especificações de óleos básicos de primeiro refino em atendimento à Resolução CONAMA nº 362/2005."
+                            "text": "Rerrefino de óleos lubrificantes industriais usados ou contaminados (OLUC), que voltam às especificações de óleo básico de primeiro refino, em atendimento à Resolução CONAMA nº 362/2005."
                       }
                 ]
           },
@@ -18235,7 +23271,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Valorização de Escórias, Catalisadores e Cinzas de Caldeira"
+                            "text": "3. Valorização de escórias, catalisadores e cinzas de caldeira"
                       }
                 ]
           },
@@ -18245,7 +23281,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Reincorporação de resíduos inorgânicos na cadeia da construção civil e cerâmica pesada:"
+                            "text": "Reaproveitamento de resíduos inorgânicos na cadeia da construção civil e da cerâmica:"
                       }
                 ]
           },
@@ -18255,7 +23291,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Escórias siderúrgicas e de fundição aplicadas como agregados para pavimentação asfáltica e bases de concreto ecológico."
+                            "text": "Escórias siderúrgicas e de fundição aplicadas como agregado em pavimentação asfáltica e em bases de concreto."
                       }
                 ]
           },
@@ -18265,15 +23301,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recuperação hidrometalúrgica de metais nobres (níquel, cobalto, molibdênio e platina) presentes em catalisadores químicos exaustos."
+                            "text": "Recuperação hidrometalúrgica de metais de valor (níquel, cobalto, molibdênio e platina) presentes em catalisadores químicos exaustos."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "A armadilha da descaracterização ilegal",
-                "text": "Transformar um resíduo perigoso Classe I em subproduto exige aprovação formal do processo tecnológico no INEMA. A venda ou doação sem o laudo de desclassificação constitui crime ambiental sujeito a apreensão de cargas e multas severas."
+                "title": "Desclassificação de resíduo sem aprovação",
+                "text": "Para que um resíduo perigoso Classe I passe a ser tratado como subproduto, o processo tecnológico precisa de aprovação formal do INEMA. Vender ou doar o material sem essa aprovação pode configurar crime ambiental, com apreensão da carga e aplicação de multa."
           },
           {
                 "_type": "block",
@@ -18281,7 +23317,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Reestruturação de Pátios de Resíduos e Centrais de Triagem"
+                            "text": "Reestruturação de pátios de resíduos e centrais de triagem"
                       }
                 ]
           },
@@ -18291,7 +23327,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para operacionalizar a circularidade, a planta industrial deve padronizar seus pátios de armazenagem temporária:"
+                            "text": "Para pôr a circularidade em prática, a planta industrial precisa padronizar os pátios de armazenamento temporário. Resíduos misturados ou contaminados por armazenamento inadequado perdem valor e muitas vezes deixam de ser aceitos pelas rotas de reaproveitamento:"
                       }
                 ]
           },
@@ -18301,7 +23337,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Pisos impermeabilizados com geomembrana de PEAD e concreto polido resistente ao ataque químico de ácidos e bases."
+                            "text": "Pisos impermeabilizados com geomembrana de PEAD e concreto resistente ao ataque químico de ácidos e bases."
                       }
                 ]
           },
@@ -18311,7 +23347,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Bacias de contenção perimetrais com capacidade estipulada pela norma ABNT NBR 12.235 (110% do volume do maior tanque armazenado)."
+                            "text": "Bacias de contenção perimetrais com a capacidade prevista na norma ABNT NBR 12.235 (110% do volume do maior tanque armazenado)."
                       }
                 ]
           },
@@ -18321,7 +23357,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sistemas de drenagem segregada para águas pluviais limpas e canaletas estanques para coleta e tratamento de lixiviados industriais."
+                            "text": "Drenagem segregada, com águas pluviais limpas separadas das canaletas estanques que coletam os lixiviados industriais para tratamento."
                       }
                 ]
           },
@@ -18331,7 +23367,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Rotulagem e sinalização de risco em conformidade com as normas ABNT NBR 7500 e GHS (Globally Harmonized System)."
+                            "text": "Rotulagem e sinalização de risco conforme a ABNT NBR 7500 e o GHS (Sistema Globalmente Harmonizado de Classificação e Rotulagem de Produtos Químicos)."
                       }
                 ]
           },
@@ -18341,7 +23377,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A celebração de contratos de simbiose industrial entre plantas vizinhas no Polo de Camaçari exige auditorias técnicas prévias nas instalações receptoras. A empresa geradora deve certificar-se de que o parceiro possui Licença de Operação (LO) válida com escopo expressamente compatível para processamento daquele tipo de subproduto."
+                            "text": "Contratos de simbiose industrial entre plantas vizinhas no Polo de Camaçari pedem auditoria técnica prévia nas instalações que vão receber o material. A empresa geradora deve confirmar que o parceiro tem Licença de Operação (LO) válida, com escopo expressamente compatível com o processamento daquele tipo de subproduto, e guardar essa comprovação junto aos registros de MTR."
                       }
                 ]
           },
@@ -18351,7 +23387,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Metodologia Aterro Zero (Zero Waste to Landfill) na Bahia"
+                            "text": "Metodologia aterro zero na Bahia"
                       }
                 ]
           },
@@ -18368,7 +23404,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A meta de \"Aterro Zero\" consiste em desviar mais de 98% dos resíduos gerados das valas de aterros sanitários e industriais. Aliando auditorias de processo a programas de "
+                            "text": "A meta de aterro zero consiste em desviar mais de 98% dos resíduos gerados dos aterros sanitários e industriais. Combinada a auditorias de processo e a programas de "
                       },
                       {
                             "_type": "span",
@@ -18379,7 +23415,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": ", a empresa reduz em até 40% seus custos logísticos anuais e atrai investimentos de fundos focados em economia descarbonizada."
+                            "text": ", a meta exige medir com regularidade quanto de cada resíduo segue para reciclagem, coprocessamento, regeneração ou aterro, para que o índice de desvio possa ser comprovado em auditoria."
                       }
                 ]
           },
@@ -18389,7 +23425,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Assessoria em Engenharia de Resíduos da Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua na gestão de resíduos industriais"
                       }
                 ]
           },
@@ -18422,7 +23458,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " projeta centrais de resíduos industriais, elabora planos de gerenciamento e homologa destinadores finais auditados em toda a Bahia. Explore nossas publicações sobre "
+                            "text": " projeta centrais de resíduos industriais, elabora planos de gerenciamento e avalia destinadores finais em toda a Bahia. Outros textos sobre "
                       },
                       {
                             "_type": "span",
@@ -18433,7 +23469,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " para transformar seu passivo em vantagem competitiva."
+                            "text": " estão disponíveis no blog."
                       }
                 ]
           },
@@ -18443,7 +23479,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Economia Circular na Indústria (FAQ)"
+                            "text": "Perguntas frequentes sobre economia circular na indústria (FAQ)"
                       }
                 ]
           },
@@ -18463,7 +23499,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A reciclagem atua no final da cadeia (\"end-of-pipe\"), tentando reaproveitar o resíduo após ele ter sido gerado. A economia circular atua desde o ecodesign do produto e da rota química, repensando os processos produtivos para que nenhum resíduo seja gerado ou para que todo subproduto tenha aplicação industrial pré-definida."
+                            "text": "A reciclagem atua no fim da cadeia, reaproveitando o resíduo depois que ele já foi gerado. A economia circular começa antes, na concepção do produto e da rota química, e revê os processos para que o resíduo não seja gerado ou para que cada subproduto já tenha uma aplicação industrial definida. Na prática, as duas convivem: a reciclagem continua necessária para o que não pôde ser evitado na origem."
                       }
                 ]
           },
@@ -18483,7 +23519,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não. Resíduos contendo compostos organoclorados em concentrações elevadas, metais pesados voláteis (mercúrio, cádmio, chumbo), resíduos radioativos e biológicos hospitalares são proibidos para coprocessamento em fornos de cimento pela Resolução CONAMA nº 499/2020."
+                            "text": "Não. A Resolução CONAMA nº 499/2020 exclui do coprocessamento em fornos de cimento os resíduos radioativos, os explosivos e os resíduos de serviços de saúde, com as ressalvas previstas na própria norma, e limita os organoclorados a concentrações máximas. Metais como mercúrio, cádmio e chumbo não são proibidos, mas estão sujeitos a limites de emissão."
                       }
                 ]
           },
@@ -18503,7 +23539,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A comprovação é realizada mediante balanços de massa mensais auditáveis, Certificados de Destinação Final (CDF) validados no SINIR e relatórios de desvio de aterro homologados por equipe técnica habilitada com ART."
+                            "text": "A comprovação é feita com balanços de massa mensais auditáveis, Certificados de Destinação Final (CDF) emitidos no SINIR e relatórios de desvio de aterro assinados por equipe técnica habilitada com ART."
                       }
                 ]
           },
@@ -18523,7 +23559,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A comercialização legal exige que o material deixe de ser classificado como resíduo e obtenha parecer de desclassificação ou autorização específica do INEMA, com emissão de nota fiscal de subproduto industrial e inclusão nas rotinas do MTR com finalidade de reaproveitamento produtivo."
+                            "text": "Para ser comercializado, o material precisa deixar de ser classificado como resíduo, com parecer de desclassificação ou autorização específica do INEMA. A venda é feita com nota fiscal de subproduto industrial e registrada nas rotinas do MTR com finalidade de reaproveitamento produtivo."
                       }
                 ]
           },
@@ -18543,22 +23579,138 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Existem programas estaduais e municipais de redução de IPTU verde, benefícios de diferimento de ICMS na aquisição de máquinas de reciclagem e maior pontuação técnica em contratações públicas sustentáveis."
+                            "text": "Há municípios com programas de IPTU verde, benefícios de diferimento de ICMS na aquisição de máquinas de reciclagem e critérios de sustentabilidade que dão pontuação técnica em contratações públicas. A aplicação depende do município e do enquadramento da empresa e deve ser verificada caso a caso."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.305/2010, Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10936.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 10.936/2022, regulamento da Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=457"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 362/2005, óleo lubrificante usado ou contaminado",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=798"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 499/2020, coprocessamento de resíduos em fornos de cimento",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Economia Circular e PGRS na Indústria: Guia Prático",
-      metaDescription: "Aprenda como aplicar a economia circular e otimizar o PGRS na indústria química e pesada, transformando resíduos industriais em ativos na Bahia.",
+      metaTitle: "Economia circular e PGRS na indústria: guia prático",
+      metaDescription: "Economia circular no PGRS da indústria química e pesada na Bahia: ordem de prioridade da PNRS, coprocessamento, regeneração e aterro zero.",
       keywords: ["economia circular industria quimica","PGRS industria pesada camacari","coprocessamento fornos cimento bahia","aterro zero resíduos perigosos","simbiose industrial cia aratu","logistica reversa subprodutos quimicos"],
     },
   },
   {
     _id: 'post-7',
-    title: "Due Diligence Ambiental na Compra de Terrenos: Como Identificar Passivos e Evitar Embargos",
+    title: "Investigação ambiental na compra de terrenos: quem compra responde pelo passivo",
     slug: "due-diligence-ambiental-compra-terrenos-loteamentos",
-    excerpt: "Descubra como a Due Diligence Ambiental na compra de terrenos evita passivos milionários, contaminações e embargos em loteamentos e indústrias.",
+    excerpt: "A investigação ambiental antes da compra (Fases I e II da NBR 15515) identifica contaminação, APP e restrições cujo passivo passa ao comprador.",
     publishedAt: '2026-08-27T14:01:23.000Z',
     estimatedReadTime: 11,
     featured: false,
@@ -18581,7 +23733,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A realização de uma due diligence ambiental na compra de terrenos tornou-se o procedimento preventivo mais estratégico e mandatório para incorporadoras imobiliárias, fundos de investimento (FIIs), loteadoras e indústrias. A aquisição de glebas rurais ou terrenos urbanos para o desenvolvimento de condomínios fechados, galpões logísticos ou plantas industriais carrega riscos invisíveis que nunca aparecem nas certidões tradicionais de cartório de registro de imóveis."
+                            "text": "A investigação ambiental na compra de terrenos, trabalho que o mercado chama de due diligence ambiental, tornou-se uma etapa preventiva habitual para incorporadoras imobiliárias, fundos de investimento imobiliário (FIIs), loteadoras e indústrias. Glebas rurais e terrenos urbanos destinados a condomínios, galpões logísticos ou plantas industriais podem carregar passivos que não aparecem nas certidões do cartório de registro de imóveis."
                       }
                 ]
           },
@@ -18591,7 +23743,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "No ordenamento jurídico brasileiro, os passivos ambientais, como solos contaminados por produtos químicos, águas subterrâneas poluídas ou desmatamentos ilegais pretéritos, possuem natureza legal sui generis. Quem adquire a área herda integralmente a obrigação financeira de remediar o dano. Neste artigo aprofundado, detalhamos os fundamentos da responsabilidade propter rem, a Súmula 623 do STJ, as etapas de Avaliação Fase I e Fase II (NBR 15515) e como utilizar o laudo para blindar contratos de compra e venda."
+                            "text": "No direito brasileiro, passivos ambientais como solo contaminado por produtos químicos, água subterrânea poluída ou desmatamento ilegal antigo acompanham o imóvel, e quem adquire a área assume a obrigação de reparar o dano. A seguir, explicamos a responsabilidade propter rem, a Súmula 623 do STJ, as etapas de Avaliação Fase I e Fase II (NBR 15515) e o uso do laudo na negociação do contrato de compra e venda."
                       }
                 ]
           },
@@ -18601,7 +23753,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Obrigação Propter Rem e a Súmula 623 do STJ"
+                            "text": "A obrigação propter rem e a Súmula 623 do STJ"
                       }
                 ]
           },
@@ -18611,7 +23763,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A maior armadilha jurídica na compra de imóveis reside no princípio da responsabilidade civil ambiental objetiva e na sua natureza propter rem (obrigação que adere à coisa e acompanha o imóvel, independentemente de quem causou a degradação):"
+                            "text": "O principal risco jurídico na compra de imóveis está na responsabilidade civil ambiental objetiva e na sua natureza propter rem, isto é, uma obrigação que adere à coisa e acompanha o imóvel, independentemente de quem causou a degradação:"
                       }
                 ]
           },
@@ -18627,7 +23779,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Isso significa que, se sua empresa adquirir um terreno onde há 30 anos funcionou um posto de combustíveis com tanques furados, uma fábrica com descarte clandestino de solventes ou um curtume antigo, a obrigação de desembolsar milhões de reais para remediação recairá direta e imediatamente sobre a sua empresa, mesmo que você seja um adquirente de boa-fé."
+                            "text": "Na prática, se uma empresa adquire um terreno onde funcionou, há 30 anos, um posto de combustíveis com tanques com vazamento, uma fábrica que descartava solventes de forma clandestina ou um antigo curtume, a obrigação de custear a remediação pode ser cobrada diretamente dela, ainda que tenha comprado de boa-fé. Como a súmula permite cobrar o proprietário atual ou os anteriores, à escolha do credor, o comprador não pode contar com a responsabilização do antigo dono para se proteger."
                       }
                 ]
           },
@@ -18637,7 +23789,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "As Fases Técnicas da Due Diligence Ambiental (ABNT NBR 15515)"
+                            "text": "As fases da investigação ambiental (ABNT NBR 15515)"
                       }
                 ]
           },
@@ -18647,7 +23799,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A auditoria de conformidade e investigação de passivos segue rigorosos padrões metodológicos internacionais (normas ASTM E1527 e ABNT NBR 15515):"
+                            "text": "A investigação de passivos segue padrões metodológicos reconhecidos, como a norma ASTM E1527 e a ABNT NBR 15515:"
                       }
                 ]
           },
@@ -18657,7 +23809,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Avaliação Ambiental Preliminar (Fase I - NBR 15515-1)"
+                            "text": "1. Avaliação ambiental preliminar (Fase I - NBR 15515-1)"
                       }
                 ]
           },
@@ -18667,7 +23819,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Fase I é um diagnóstico documental, histórico e visual minucioso, sem a execução de perfurações de solo. Seu objetivo é identificar Áreas com Potencial de Contaminação (AP):"
+                            "text": "A Fase I é um diagnóstico documental, histórico e visual, sem perfurações de solo. Seu objetivo é identificar Áreas com Potencial de Contaminação (AP):"
                       }
                 ]
           },
@@ -18677,7 +23829,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Análise Multitemporal de Satélite: Avaliação de imagens orbitais e fotografias aéreas históricas desde a década de 1970 para mapear antigas lagoas de decantação, aterros ou depósitos de resíduos soterrados;"
+                            "text": "Análise multitemporal de satélite: Avaliação de imagens orbitais e fotografias aéreas históricas desde a década de 1970 para mapear antigas lagoas de decantação, aterros ou depósitos de resíduos soterrados;"
                       }
                 ]
           },
@@ -18687,7 +23839,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Checagem em Bancos de Dados Públicos: Consulta formal a certidões de autos de infração e termos de embargo no IBAMA, INEMA e Secretarias Municipais;"
+                            "text": "Checagem em bancos de dados públicos: Consulta formal a certidões de autos de infração e termos de embargo no IBAMA, INEMA e Secretarias Municipais;"
                       }
                 ]
           },
@@ -18697,7 +23849,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Entrevistas Estruturadas: Coleta de depoimentos de vizinhos antigos, ex-funcionários e moradores do entorno;"
+                            "text": "Entrevistas estruturadas: Coleta de depoimentos de vizinhos antigos, ex-funcionários e moradores do entorno;"
                       }
                 ]
           },
@@ -18707,7 +23859,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Vistoria Técnica In Loco: Inspeção visual de trincas em pisos industriais, manchas de óleo no solo, vegetação com sinais de estresse fitotóxico e odores característicos."
+                            "text": "Vistoria técnica no local: Inspeção visual de trincas em pisos industriais, manchas de óleo no solo, vegetação com sinais de estresse fitotóxico e odores característicos."
                       }
                 ]
           },
@@ -18717,7 +23869,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Investigação Confirmatória de Solo e Água (Fase II - NBR 15515-2)"
+                            "text": "2. Investigação confirmatória de solo e água (Fase II - NBR 15515-2)"
                       }
                 ]
           },
@@ -18727,7 +23879,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Se a Fase I apontar indícios de contaminação, a Fase II é obrigatória antes da assinatura da escritura:"
+                            "text": "Se a Fase I apontar indícios de contaminação, recomenda-se executar a Fase II antes da assinatura da escritura:"
                       }
                 ]
           },
@@ -18737,7 +23889,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sondagens Mecanizadas de Solo: Perfurações georreferenciadas com coleta de testemunhos de solo em diversas profundidades;"
+                            "text": "Sondagens mecanizadas de solo: Perfurações georreferenciadas com coleta de testemunhos de solo em diversas profundidades;"
                       }
                 ]
           },
@@ -18747,7 +23899,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Instalação de Poços de Monitoramento: Perfuração de poços piezométricos para amostragem de água subterrânea do lençol freático;"
+                            "text": "Instalação de poços de monitoramento: Perfuração de poços piezométricos para amostragem de água subterrânea do lençol freático;"
                       }
                 ]
           },
@@ -18757,15 +23909,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Análises Laboratoriais Acreditadas: Ensaios químicos para hidrocarbonetos de petróleo (BTEX, HPA), metais pesados (chumbo, cromo, mercúrio), pesticidas organoclorados e solventes clorados (VOCs), comparando os resultados com os Valores Orientadores da Resolução CONAMA nº 420/2009."
+                            "text": "Análises laboratoriais acreditadas: Ensaios químicos para hidrocarbonetos de petróleo (BTEX, HPA), metais pesados (chumbo, cromo, mercúrio), pesticidas organoclorados e solventes clorados (VOCs), comparando os resultados com os Valores Orientadores da Resolução CONAMA nº 420/2009."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Custos Astronômicos de Remediação Ambiental",
-                "text": "O processo de remediação de solos e aquíferos por técnicas de dessorção térmica, oxidação química ou bombeamento e tratamento pode facilmente ultrapassar o valor de mercado da própria área imobiliária, inviabilizando o empreendimento."
+                "title": "O custo da remediação pode superar o valor do terreno",
+                "text": "A remediação de solos e aquíferos por dessorção térmica, oxidação química ou bombeamento e tratamento pode custar mais do que o valor de mercado da própria área e, em alguns casos, inviabilizar o empreendimento."
           },
           {
                 "_type": "block",
@@ -18773,7 +23925,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Diagnóstico de Restrições Florestais, APP e CAR/CEFIR"
+                            "text": "Diagnóstico de restrições florestais, APP e CAR/CEFIR"
                       }
                 ]
           },
@@ -18783,7 +23935,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Além do passivo de contaminação química, a due diligence ambiental na compra de terrenos avalia o aproveitamento físico real da gleba:"
+                            "text": "Além da contaminação química, a investigação ambiental na compra do imóvel avalia quanto da gleba poderá de fato ser aproveitado:"
                       }
                 ]
           },
@@ -18803,7 +23955,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Estágio de Regeneração da Mata Atlântica: Classificação dos fragmentos florestais conforme a Lei Federal nº 11.428/2006 para determinar se o INEMA autorizará a supressão para o loteamento;"
+                            "text": "Estágio de regeneração da Mata Atlântica: Classificação dos fragmentos florestais conforme a Lei Federal nº 11.428/2006 para determinar se o INEMA autorizará a supressão para o loteamento;"
                       }
                 ]
           },
@@ -18813,7 +23965,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Análise do Cadastro Florestal (CAR / CEFIR): Verificação de sobreposições de Reserva Legal, litígios possessórios com vizinhos e proximidade de Unidades de Conservação e terras indígenas ou quilombolas."
+                            "text": "Análise do cadastro florestal (CAR / CEFIR): Verificação de sobreposições de Reserva Legal, litígios possessórios com vizinhos e proximidade de Unidades de Conservação e terras indígenas ou quilombolas."
                       }
                 ]
           },
@@ -18823,7 +23975,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Uso Estratégico do Laudo de Due Diligence na Negociação Comercial"
+                            "text": "Uso do laudo na negociação comercial"
                       }
                 ]
           },
@@ -18833,7 +23985,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A due diligence ambiental na compra de terrenos é uma poderosa ferramenta de proteção de capital e poder de barganha:"
+                            "text": "O resultado da investigação orienta a negociação e protege o capital do comprador:"
                       }
                 ]
           },
@@ -18843,7 +23995,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Desconto Expressivo no Preço de Aquisição: Desconto no valor da gleba proporcional ao custo orçado para regularização ambiental e remediação;"
+                            "text": "Redução do preço de aquisição: Desconto no valor da gleba proporcional ao custo orçado para a regularização ambiental e a remediação;"
                       }
                 ]
           },
@@ -18853,7 +24005,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cláusulas de Indenização (Indemnity Clauses): Redação de cláusulas de responsabilidade expressa do vendedor por passivos ambientais pretéritos em contrato de compra e venda;"
+                            "text": "Cláusulas de indenização: Responsabilidade expressa do vendedor por passivos ambientais anteriores à venda, registrada no contrato de compra e venda. A cláusula não impede a cobrança pelo órgão ambiental, mas permite ao comprador buscar o ressarcimento junto ao vendedor;"
                       }
                 ]
           },
@@ -18863,15 +24015,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Retenção de Preço em Conta Escrow: Retenção de parte do pagamento em conta caução até a emissão formal da Licença Prévia ou certidão de baixa de passivo pelo órgão ambiental."
+                            "text": "Retenção de preço em conta vinculada: Parte do pagamento fica retida até a emissão formal da Licença Prévia ou da certidão de baixa do passivo pelo órgão ambiental."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Laudo Técnico Padrão IFC e Bancos Internacionais",
-                "text": "O laudo de due diligence ambiental emitido pela Anjos Brandão segue os padrões do IFC (International Finance Corporation) e os Princípios do Equador, conferindo credibilidade máxima para captação de debêntures e fundos imobiliários."
+                "title": "Laudo nos padrões do IFC",
+                "text": "O laudo de investigação ambiental emitido pela Anjos Brandão segue os padrões do IFC (International Finance Corporation) e os Princípios do Equador, referências usadas por financiadores na captação de debêntures e fundos imobiliários."
           },
           {
                 "_type": "block",
@@ -18879,7 +24031,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Due Diligence Ambiental (FAQ)"
+                            "text": "Perguntas frequentes sobre investigação ambiental na compra de terrenos (FAQ)"
                       }
                 ]
           },
@@ -18889,7 +24041,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Quanto tempo leva para realizar uma Due Diligence Ambiental Fase I?"
+                            "text": "Quanto tempo leva a Fase I da investigação ambiental?"
                       }
                 ]
           },
@@ -18899,7 +24051,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O levantamento histórico documental e vistoria de campo da Fase I costuma ser finalizado no prazo de 10 a 20 dias úteis."
+                            "text": "O levantamento histórico documental e a vistoria de campo da Fase I costumam ser concluídos no prazo de 10 a 20 dias úteis."
                       }
                 ]
           },
@@ -18919,7 +24071,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A empresa adquirente tem três caminhos: desistir formalmente da compra sem penalidades contratuais, renegociar o valor do imóvel deduzindo o custo integral do plano de remediação ou condicionar a escritura à descontaminação prévia pelo vendedor."
+                            "text": "O comprador tem três caminhos: desistir da compra, sem penalidades se o contrato previr essa condição; renegociar o valor do imóvel, deduzindo o custo do plano de remediação; ou condicionar a escritura à descontaminação prévia pelo vendedor."
                       }
                 ]
           },
@@ -18929,7 +24081,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Qual a validade de um laudo de Due Diligence Ambiental?"
+                            "text": "Qual a validade de um laudo de investigação ambiental?"
                       }
                 ]
           },
@@ -18939,7 +24091,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Recomenda-se que o laudo tenha sido emitido há no máximo 6 a 12 meses antes do fechamento da transação imobiliária para garantir que nenhuma nova atividade poluidora tenha ocorrido no período."
+                            "text": "Recomenda-se que o laudo tenha sido emitido no máximo 6 a 12 meses antes do fechamento da transação imobiliária, para reduzir a chance de que uma nova atividade poluidora tenha ocorrido no período."
                       }
                 ]
           },
@@ -18969,7 +24121,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Due Diligence substitui a Certidão Negativa de Débitos Ambientais?"
+                            "text": "A investigação ambiental substitui a certidão negativa de débitos ambientais?"
                       }
                 ]
           },
@@ -18979,22 +24131,90 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não. A certidão negativa atesta apenas que não há multas pendentes inscritas em dívida ativa no nome do proprietário. A Due Diligence investiga a condição física real do solo e da água, identificando passivos que o próprio órgão ambiental ainda desconhece."
+                            "text": "Não. A certidão negativa atesta apenas que não há multas pendentes inscritas em dívida ativa no nome do proprietário. A investigação ambiental verifica a condição física do solo e da água e pode identificar passivos que o próprio órgão ambiental ainda desconhece."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução CONAMA nº 420/2009, qualidade do solo e áreas contaminadas",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 11.428/2006, Lei da Mata Atlântica",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Due Diligence Ambiental na Compra de Terrenos: Guia",
-      metaDescription: "Descubra como a Due Diligence Ambiental na compra de terrenos evita passivos milionários, contaminações e embargos em loteamentos e indústrias.",
+      metaTitle: "Investigação ambiental na compra de terrenos",
+      metaDescription: "Investigação ambiental na compra de terrenos: Súmula 623 do STJ, Fases I e II da NBR 15515, APP, CAR e cláusulas de proteção no contrato de compra.",
       keywords: ["due diligence ambiental na compra de terrenos","due diligence ambiental compra terrenos","passivo ambiental propter rem sumula 623 stj","investigação ambiental preliminar NBR 15515","avaliação passivo ambiental terreno loteamento","risco contaminação solo água subterrânea"],
     },
   },
   {
     _id: 'post-14',
-    title: "Corredores Ecológicos em Loteamentos: Guia Urbanismo Verde",
+    title: "Em loteamentos, APPs e áreas verdes públicas são a base do corredor ecológico",
     slug: "corredores-ecologicos-planejamento-loteamentos-residenciais",
-    excerpt: "Veja como o projeto de corredores ecológicos em loteamentos acelera a aprovação ambiental no INEMA e valoriza o empreendimento. Fale com a equipe.",
+    excerpt: "Como integrar corredores ecológicos às APPs e às áreas verdes públicas de loteamentos na Bahia, com drenagem natural e passagens de fauna.",
     publishedAt: '2026-09-08T20:59:48.000Z',
     estimatedReadTime: 12,
     featured: false,
@@ -19017,18 +24237,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A concepção de "
+                            "text": "O projeto de "
                       },
                       {
                             "_type": "span",
-                            "text": "corredores ecologicos loteamentos",
+                            "text": "corredores ecológicos em loteamentos",
                             "marks": [
                                   "strong"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " e empreendimentos imobiliários tornou-se o elemento central que viabiliza o licenciamento ambiental e multiplica o valor de mercado de empreendimentos no Litoral Norte da Bahia, em Lauro de Freitas, Mata de São João, Camaçari e nos novos eixos de expansão urbana de Feira de Santana e Vitória da Conquista. O consumidor contemporâneo de alto padrão prioriza o contato genuíno com a natureza, demandando projetos urbanísticos biofílicos e ecologicamente responsáveis."
+                            "text": " e empreendimentos imobiliários pesa no licenciamento ambiental e na percepção de valor dos lotes no Litoral Norte da Bahia, em Lauro de Freitas, Mata de São João, Camaçari e nos eixos de expansão urbana de Feira de Santana e Vitória da Conquista. Parte dos compradores procura lotes próximos a áreas verdes preservadas, o que favorece projetos urbanísticos que mantêm a vegetação nativa e a integram ao desenho das quadras."
                       }
                 ]
           },
@@ -19045,18 +24265,18 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Loteamentos que fragmentam matas nativas ou enclausuram cursos d água enfrentam bloqueios severos no INEMA e em conselhos municipais de meio ambiente. Descubra como a "
+                            "text": "Loteamentos que fragmentam matas nativas ou tamponam cursos d'água enfrentam exigências adicionais e restrições no INEMA e nos conselhos municipais de meio ambiente. Veja como a "
                       },
                       {
                             "_type": "span",
-                            "text": "auditoria de due diligence ambiental em terrenos",
+                            "text": "investigação ambiental de terrenos",
                             "marks": [
                                   "link_0"
                             ]
                       },
                       {
                             "_type": "span",
-                            "text": " analisa as restrições florestais e hídricas da gleba antes do fechamento do contrato de compra e venda."
+                            "text": " analisa as restrições florestais e hídricas da gleba antes da assinatura do contrato de compra e venda."
                       }
                 ]
           },
@@ -19066,7 +24286,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que São Corredores Ecológicos em Empreendimentos Urbanos?"
+                            "text": "O que são corredores ecológicos em empreendimentos urbanos?"
                       }
                 ]
           },
@@ -19076,7 +24296,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Corredores ecológicos em loteamentos são faixas contínuas de vegetação preservada ou restaurada que interligam Áreas de Preservação Permanente (APPs), nascentes e fragmentos florestais urbanos, permitindo o trânsito da fauna nativa e integrando drenagem verde à malha viária na Bahia."
+                            "text": "Corredores ecológicos em loteamentos são faixas contínuas de vegetação preservada ou restaurada que ligam Áreas de Preservação Permanente (APPs), nascentes e fragmentos florestais urbanos, permitindo o deslocamento da fauna nativa e integrando a drenagem natural à malha viária."
                       }
                 ]
           },
@@ -19093,7 +24313,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O desenho de corredores verdes é normatizado pela Lei Federal de Parcelamento do Solo Urbano (Lei nº 6.766/1979), pelo Código Florestal Brasileiro (Lei nº 12.651/2012) e pelas diretrizes urbanísticas municipais e do INEMA. A preservação contínua de maciços florestais elimina a necessidade de supressões traumáticas e simplifica as condicionantes do "
+                            "text": "O desenho desses corredores segue a Lei Federal de Parcelamento do Solo Urbano (Lei nº 6.766/1979), o Código Florestal Brasileiro (Lei nº 12.651/2012) e as diretrizes urbanísticas do município e do INEMA. Manter contínuos os maciços florestais reduz a área de supressão e tende a simplificar as condicionantes do "
                       },
                       {
                             "_type": "span",
@@ -19111,8 +24331,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Percentual de Áreas Verdes Públicas e Protegidas",
-                "text": "A legislação urbana exige destinação percentual de áreas públicas para lazer e conservação. Integrar essas áreas institucionais ao longo das APPs hídricas maximiza a contiguidade ecológica sem subtrair área útil de lotes privativos vendáveis."
+                "title": "Percentual de áreas verdes públicas e protegidas",
+                "text": "A legislação urbana exige a destinação de um percentual da gleba para áreas públicas de lazer e conservação. Posicionar essas áreas ao longo das APPs de cursos d'água aumenta a continuidade da vegetação sem reduzir a área dos lotes privativos vendáveis."
           },
           {
                 "_type": "block",
@@ -19120,7 +24340,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Engenharia de Conectividade da Paisagem no Masterplan"
+                            "text": "Conectividade da paisagem no plano urbanístico"
                       }
                 ]
           },
@@ -19130,7 +24350,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Para que o corredor ecológico funcione como um ecossistema vivo e não apenas como um desenho estético em planta, o masterplan deve incorporar soluções técnicas refinadas:"
+                            "text": "Para que o corredor funcione de fato para a fauna e a vegetação, e não apenas como desenho em planta, o plano urbanístico deve incorporar alguns critérios técnicos:"
                       }
                 ]
           },
@@ -19140,7 +24360,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Largura Mínima e Efeito de Borda"
+                            "text": "1. Largura mínima e efeito de borda"
                       }
                 ]
           },
@@ -19150,7 +24370,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Faixas de vegetação excessivamente estreitas sofrem dessecação solar e invasão de gramíneas exóticas:"
+                            "text": "Faixas de vegetação muito estreitas sofrem ressecamento pela insolação lateral e invasão de gramíneas exóticas, e acabam funcionando como borda em toda a sua extensão:"
                       }
                 ]
           },
@@ -19160,7 +24380,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Dimensão funcional: Recomenda-se largura útil contínua de no mínimo 30 a 50 metros para permitir que pequenos mamíferos e aves de sub-bosque transitem sem expor-se ao estresse urbano."
+                            "text": "Dimensão funcional: Recomenda-se largura útil contínua de no mínimo 30 a 50 metros, para que pequenos mamíferos e aves de sub-bosque circulem sem exposição direta às vias e às casas."
                       }
                 ]
           },
@@ -19170,7 +24390,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Zonas de amortecimento: Plantio de espécies arbustivas nativas nas bordas do corredor para filtrar o ruído e a iluminação noturna das vias internas do condomínio."
+                            "text": "Zonas de amortecimento: Plantio de arbustos nativos nas bordas do corredor para filtrar o ruído e a iluminação noturna das vias internas do condomínio."
                       }
                 ]
           },
@@ -19180,7 +24400,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Drenagem Sustentável com Nature-based Solutions (NbS)"
+                            "text": "2. Drenagem com soluções baseadas na natureza"
                       }
                 ]
           },
@@ -19190,7 +24410,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Substituição de galerias de concreto armado e bueiros profundos por sistemas de bioengenharia hídrica:"
+                            "text": "Substituição de galerias de concreto armado e bueiros profundos por sistemas que usam vegetação e solo para controlar a água da chuva:"
                       }
                 ]
           },
@@ -19200,7 +24420,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Biovaletas e Jardins de Chuva: Canaletas sinuosas vegetadas que dissipam a velocidade do escoamento pluvial, retêm sedimentos e favorecem a recarga controlada do lençol freático."
+                            "text": "Biovaletas e jardins de chuva: Canaletas vegetadas e sinuosas que reduzem a velocidade do escoamento pluvial, retêm sedimentos e favorecem a infiltração e a recarga do lençol freático."
                       }
                 ]
           },
@@ -19210,7 +24430,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Bacias de Detenção Paisagísticas: Lagoas artificiais integradas ao parque linear do loteamento que funcionam como amortecedores de cheias torrenciais, servindo como pontos de lazer contemplativo e refúgio de avifauna aquática."
+                            "text": "Bacias de detenção paisagísticas: Lagoas integradas ao parque linear do loteamento que amortecem as cheias, servem como área de lazer contemplativo e abrigam aves aquáticas."
                       }
                 ]
           },
@@ -19220,7 +24440,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Passagens Seguras de Fauna nas Vias Internas"
+                            "text": "3. Passagens seguras de fauna nas vias internas"
                       }
                 ]
           },
@@ -19230,7 +24450,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Evitar que a malha viária do condomínio se transforme em armadilha de atropelamento para animais:"
+                            "text": "O objetivo é evitar que as vias internas do condomínio se tornem pontos de atropelamento de animais:"
                       }
                 ]
           },
@@ -19250,7 +24470,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Passarelas suspensas de corda interligando as copas das árvores para circulação de micos-estrelas e preguiças."
+                            "text": "Passarelas suspensas de corda entre as copas das árvores para a circulação de micos-estrela e preguiças."
                       }
                 ]
           },
@@ -19260,15 +24480,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Pavimentos intertravados drenantes com redutores de velocidade integrados (lombadas e travessias elevadas de pedestres)."
+                            "text": "Pavimento intertravado drenante com redutores de velocidade integrados (lombadas e travessias elevadas de pedestres)."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "O Erro Crítico do Isolamento de Fragmentos",
-                "text": "Deixar fragmentos florestais isolados como \"ilhas verdes\" cercadas por asfalto condena a biodiversidade local à extinção local e gera acúmulo de biomassa seca com risco elevado de incêndios na estiagem."
+                "title": "Fragmentos florestais isolados",
+                "text": "Fragmentos florestais isolados como \"ilhas verdes\" cercadas por asfalto tendem a perder espécies ao longo do tempo e acumulam biomassa seca, o que aumenta o risco de incêndio na estiagem."
           },
           {
                 "_type": "block",
@@ -19276,7 +24496,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Valorização Comercial e Aprovação Célere perante Órgãos Ambientais"
+                            "text": "Valor comercial e análise pelos órgãos ambientais"
                       }
                 ]
           },
@@ -19293,7 +24513,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A presença de corredores ecológicos projetados por consultoria técnica qualificada agrega até 35% de valorização imobiliária ao metro quadrado dos lotes adjacentes. Além disso, a qualidade dos estudos de "
+                            "text": "Corredores ecológicos bem projetados são um diferencial percebido pelos compradores de lotes vizinhos às áreas verdes. Além disso, estudos consistentes de "
                       },
                       {
                             "_type": "span",
@@ -19304,7 +24524,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " reduz em mais de 50% o tempo de emissão das licenças municipais e do INEMA, evitando audiências conturbadas e questionamentos do Ministério Público."
+                            "text": " reduzem os pedidos de complementação na análise das licenças municipais e do INEMA e diminuem o risco de questionamentos em audiência pública ou pelo Ministério Público."
                       }
                 ]
           },
@@ -19314,7 +24534,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Convivência e Gestão Ambiental Pós-Ocupação"
+                            "text": "Convivência e gestão ambiental pós-ocupação"
                       }
                 ]
           },
@@ -19324,7 +24544,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A consolidação do urbanismo verde depende da sensibilização contínua dos futuros moradores:"
+                            "text": "A manutenção do corredor depende do envolvimento dos futuros moradores e de regras claras desde a entrega do loteamento:"
                       }
                 ]
           },
@@ -19334,7 +24554,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Regulamento interno condominial com diretrizes claras de cercamento vazado (telas vivas) para permitir circulação de fauna de solo sem muros cegos de alvenaria."
+                            "text": "Regulamento interno com regras de cercamento vazado (telas vivas) que permitem a passagem da fauna de solo, sem muros cegos de alvenaria."
                       }
                 ]
           },
@@ -19344,7 +24564,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Trilhas ecológicas interpretativas com sinalização botânica das árvores nativas preservadas durante o inventário florestal."
+                            "text": "Trilhas interpretativas com sinalização botânica das árvores nativas registradas durante o inventário florestal."
                       }
                 ]
           },
@@ -19354,7 +24574,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Seleção de Espécies Nativas Funcionais: Plantio de mudas de Pau-Brasil, Ipês, Ingás, Oitis e Palmeiras Juçara ao longo dos passeios e áreas comuns para fornecer abrigo e frutos a pássaros e saguis."
+                            "text": "Seleção de espécies nativas funcionais: Plantio de pau-brasil, ipês, ingás, oitis e palmeira-juçara ao longo dos passeios e áreas comuns, que oferecem abrigo e frutos a pássaros e saguis."
                       }
                 ]
           },
@@ -19364,7 +24584,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Iluminação condominial com tecnologia \"Dark Sky\" (luminárias LED voltadas exclusivamente para baixo) para mitigar a poluição luminosa noturna sobre a fauna."
+                            "text": "Iluminação com luminárias LED de facho voltado exclusivamente para baixo, para reduzir a poluição luminosa noturna sobre a fauna."
                       }
                 ]
           },
@@ -19374,7 +24594,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O plano de convivência ecológica deve contemplar palestras periódicas de educação ambiental para equipes de jardinagem, portaria e moradores, estabelecendo protocolos imediatos de resgate veterinário caso animais silvestres entrem em áreas privativas de residências."
+                            "text": "O plano de convivência ecológica deve prever atividades periódicas de educação ambiental para as equipes de jardinagem e portaria e para os moradores, além de um protocolo de acionamento de resgate veterinário quando animais silvestres entrarem em áreas privativas das residências."
                       }
                 ]
           },
@@ -19384,7 +24604,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Projete seu Loteamento Sustentável com a Anjos Brandão"
+                            "text": "Como a Anjos Brandão atua em loteamentos"
                       }
                 ]
           },
@@ -19417,7 +24637,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " une arquitetos urbanistas, engenheiros ambientais e biólogos especialistas em conservação, entregando masterplans integrados, projetos de NbS e aprovação integral de licenças urbanas. Conheça nossos trabalhos em "
+                            "text": " reúne arquitetos urbanistas, engenheiros ambientais e biólogos que elaboram planos urbanísticos com corredores ecológicos e projetos de drenagem com soluções baseadas na natureza, e acompanha o licenciamento junto ao município e ao INEMA. Veja outros conteúdos sobre "
                       },
                       {
                             "_type": "span",
@@ -19428,7 +24648,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e transforme seu loteamento em um marco de sustentabilidade na Bahia."
+                            "text": "."
                       }
                 ]
           },
@@ -19438,7 +24658,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre Corredores Ecológicos Urbanos (FAQ)"
+                            "text": "Perguntas frequentes sobre corredores ecológicos urbanos (FAQ)"
                       }
                 ]
           },
@@ -19458,7 +24678,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sim, com certeza. As faixas marginais de rios, córregos e lagoas (APPs) são os eixos naturais ideais para a estruturação de corredores ecológicos contínuos, integrando-se às áreas verdes institucionais exigidas pelo município."
+                            "text": "Sim. As faixas marginais de rios, córregos e lagoas (APPs) são os eixos naturais para estruturar corredores ecológicos contínuos e podem ser integradas às áreas verdes institucionais exigidas pelo município."
                       }
                 ]
           },
@@ -19478,7 +24698,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sim, desde que com intervenção de baixo impacto: trilhas permeáveis de saibro ou decks de madeira elevados, iluminação suave e regras estritas para circulação de animais domésticos com coleira, protegendo a fauna silvestre."
+                            "text": "Sim, com intervenções de baixo impacto: trilhas permeáveis de saibro ou decks de madeira elevados, iluminação suave e regras para a circulação de animais domésticos com coleira, de modo a proteger a fauna silvestre."
                       }
                 ]
           },
@@ -19498,7 +24718,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ciclovias permeáveis de saibro estabilizado ou piso intertravado drenante são permitidas nas bordas do corredor, desde que não impermeabilizem o solo das APPs e utilizem postes balizadores baixos de luz âmbar para não desorientar a fauna noturna."
+                            "text": "Ciclovias de saibro estabilizado ou de piso intertravado drenante podem ser implantadas nas bordas do corredor, desde que não impermeabilizem o solo das APPs e usem balizadores baixos de luz âmbar, que interferem menos na orientação da fauna noturna."
                       }
                 ]
           },
@@ -19518,7 +24738,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Devem ser utilizadas espécies arbóreas nativas pioneiras e secundárias do bioma local (Mata Atlântica, Restinga ou Cerrado), priorizando árvores frutíferas e melíferas que forneçam alimento para pássaros e pequenos mamíferos."
+                            "text": "Devem ser usadas espécies arbóreas nativas pioneiras e secundárias do bioma local (Mata Atlântica, Restinga ou Cerrado), com prioridade para árvores frutíferas e melíferas que forneçam alimento a pássaros e pequenos mamíferos."
                       }
                 ]
           },
@@ -19538,22 +24758,90 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A responsabilidade pela manutenção e conservação das áreas verdes internas do loteamento fechado é transferida formalmente para a Associação de Moradores ou Condomínio, conforme estipulado na convenção e no termo de recebimento da prefeitura."
+                            "text": "A manutenção e a conservação das áreas verdes internas do loteamento fechado passam formalmente para a associação de moradores ou o condomínio, conforme estipulado na convenção e no termo de recebimento da prefeitura."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l6766.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 6.766/1979, parcelamento do solo urbano",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.651/2012, Código Florestal",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "Corredores Ecológicos em Loteamentos: Guia Urbanismo Verde",
-      metaDescription: "Veja como o projeto de corredores ecológicos em loteamentos acelera a aprovação ambiental no INEMA e valoriza o empreendimento. Fale com a equipe.",
+      metaTitle: "Corredores ecológicos em loteamentos: APP e áreas verdes",
+      metaDescription: "Como integrar corredores ecológicos às APPs e às áreas verdes públicas de loteamentos na Bahia, com drenagem natural e passagens de fauna.",
       keywords: ["corredores ecologicos loteamentos","urbanismo sustentavel bahia","aprovacao ambiental loteamento fechado","nature based solutions masterplan","preservacao APP loteamento litoral norte","drenagem sustentavel biovaletas"],
     },
   },
   {
     _id: 'post-6',
-    title: "MTR Online e Gestão de Resíduos Classe I (Perigosos): Guia Prático para Canteiros e Indústrias",
+    title: "Todo resíduo perigoso transportado exige MTR, e o gerador responde pelo destino final",
     slug: "mtr-online-gestao-residuos-perigosos-classe-1",
-    excerpt: "Guia passo a passo para emissão de MTR Online no SINIR e gestão de resíduos perigosos Classe 1. Evite multas em canteiros e indústrias na Bahia.",
+    excerpt: "Como emitir o MTR no SINIR e gerir resíduos perigosos Classe I em canteiros e indústrias na Bahia: classificação, armazenamento, transporte e CDF.",
     publishedAt: '2026-08-27T14:00:23.000Z',
     estimatedReadTime: 10,
     featured: false,
@@ -19576,7 +24864,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O gerenciamento de MTR online e resíduos perigosos classe 1 tornou-se um dos pilares mais fiscalizados da gestão ambiental no Brasil. Com a integração digital promovida pelo Ministério do Meio Ambiente por meio do SINIR (Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos) e órgãos estaduais como o INEMA, todo o trajeto de resíduos perigosos gerados em indústrias, canteiros de obras da construção civil, concessionárias e mineradoras é rastreado em tempo real."
+                            "text": "A emissão do MTR online e a gestão de resíduos perigosos Classe I estão entre os pontos mais fiscalizados da gestão ambiental no Brasil. Com o sistema do Ministério do Meio Ambiente no SINIR (Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos) e os controles de órgãos estaduais como o INEMA, cada carga de resíduo perigoso gerada em indústrias, canteiros de obras da construção civil, concessionárias e mineradoras fica registrada do embarque à destinação final."
                       }
                 ]
           },
@@ -19586,7 +24874,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A destinação inadequada de materiais contaminados ou a realização de frete sem o documento eletrônico expõe a empresa à responsabilidade civil objetiva, solidária e imprescritível. Neste guia completo, explicamos a classificação da ABNT NBR 10004, o passo a passo para emitir o Manifesto de Transporte de Resíduos (MTR) digital, as normas de armazenamento temporário conforme a NBR 12235 e a emissão do Certificado de Destinação Final (CDF)."
+                            "text": "A destinação inadequada de materiais contaminados, ou o transporte sem o manifesto eletrônico, expõe a empresa à responsabilidade civil ambiental, que é objetiva e solidária entre os participantes da cadeia. Este artigo explica a classificação da ABNT NBR 10004, a emissão do Manifesto de Transporte de Resíduos (MTR) digital, as regras de armazenamento temporário da NBR 12235 e a emissão do Certificado de Destinação Final (CDF)."
                       }
                 ]
           },
@@ -19596,7 +24884,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Que São Resíduos Classe I (Perigosos) Segundo a ABNT NBR 10004?"
+                            "text": "O que são resíduos Classe I (perigosos) segundo a ABNT NBR 10004"
                       }
                 ]
           },
@@ -19606,7 +24894,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A norma técnica ABNT NBR 10004 classifica os resíduos sólidos quanto aos seus riscos potenciais ao meio ambiente e à saúde pública. Os resíduos de Classe I (Perigosos) são aqueles que apresentam periculosidade intrínseca associada a pelo menos uma das seguintes propriedades:"
+                            "text": "A norma técnica ABNT NBR 10004 classifica os resíduos sólidos quanto aos seus riscos potenciais ao meio ambiente e à saúde pública. Os resíduos de Classe I (Perigosos) são aqueles que apresentam periculosidade associada a pelo menos uma das seguintes propriedades:"
                       }
                 ]
           },
@@ -19666,7 +24954,17 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Principais Resíduos Perigosos em Obras e Plantas Industriais"
+                            "text": "Principais resíduos perigosos em obras e plantas industriais"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Na rotina de canteiros e fábricas, os resíduos Classe I mais comuns são:"
                       }
                 ]
           },
@@ -19723,8 +25021,8 @@ export const INITIAL_POSTS: PostDetail[] = [
           {
                 "_type": "callout",
                 "type": "legal",
-                "title": "Portaria MMA nº 280/2020 e Obrigatoriedade Nacional",
-                "text": "A Portaria MMA nº 280/2020 instituiu o MTR Nacional digital no âmbito do SINIR, estabelecendo a obrigatoriedade da emissão do manifesto eletrônico em todo o território brasileiro e a extinção definitiva de guias em papel."
+                "title": "Portaria MMA nº 280/2020 e obrigatoriedade nacional",
+                "text": "A Portaria MMA nº 280/2020 instituiu o MTR Nacional digital no âmbito do SINIR e tornou obrigatória a emissão do manifesto eletrônico em todo o território brasileiro."
           },
           {
                 "_type": "block",
@@ -19732,7 +25030,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O Ciclo Completo do MTR Online no SINIR e Órgãos Estaduais"
+                            "text": "O ciclo do MTR online no SINIR e nos órgãos estaduais"
                       }
                 ]
           },
@@ -19742,7 +25040,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O sistema digital opera como uma cadeia de custódia transparente que interliga os três agentes responsáveis:"
+                            "text": "O sistema funciona como uma cadeia de custódia que liga os três agentes responsáveis: gerador, transportador e destinador. Cada um registra a sua etapa, e o ciclo só se encerra quando o destinador confirma o recebimento da carga:"
                       }
                 ]
           },
@@ -19752,7 +25050,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "1. Emissão do MTR pelo Gerador (Antes do Embarque)"
+                            "text": "1. Emissão do MTR pelo gerador (antes do embarque)"
                       }
                 ]
           },
@@ -19762,7 +25060,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O responsável pelo canteiro ou fábrica acessa o portal do SINIR/INEMA, seleciona a tipologia do resíduo (código IBAMA), informa a quantidade estimada (peso em toneladas ou volume em m³), o tipo de acondicionamento (tambor, bombona, caçamba estanque) e vincula o transportador e o destinador final devidamente licenciados. O MTR é impresso ou disponibilizado em meio digital para acompanhar o caminhão."
+                            "text": "O responsável pelo canteiro ou pela fábrica acessa o portal do SINIR/INEMA, seleciona a tipologia do resíduo (código IBAMA), informa a quantidade estimada (peso em toneladas ou volume em m³) e o tipo de acondicionamento (tambor, bombona, caçamba estanque) e vincula o transportador e o destinador final licenciados. O MTR é impresso ou disponibilizado em meio digital para acompanhar o caminhão. Os dados declarados devem corresponder ao que de fato embarca, porque o destinador confere a carga na chegada."
                       }
                 ]
           },
@@ -19772,7 +25070,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "2. Transporte com Documentação de Produtos Perigosos"
+                            "text": "2. Transporte com documentação de produtos perigosos"
                       }
                 ]
           },
@@ -19792,7 +25090,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "3. Recebimento e Emissão do CDF pelo Destinador Final"
+                            "text": "3. Recebimento e emissão do CDF pelo destinador final"
                       }
                 ]
           },
@@ -19802,15 +25100,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Ao chegar na planta de destinação licenciada (aterro industrial Classe I, usina de coprocessamento em fornos de cimento ou incinerador), o destinador pesa a carga na balança rodoviária, confirma o recebimento no sistema SINIR e emite o Certificado de Destinação Final (CDF), atestando a destruição térmica ou disposição controlada do passivo."
+                            "text": "Ao chegar à unidade de destinação licenciada (aterro industrial Classe I, usina de coprocessamento em fornos de cimento ou incinerador), o destinador pesa a carga na balança rodoviária, confirma o recebimento no SINIR e emite o Certificado de Destinação Final (CDF), que atesta a destruição térmica ou a disposição controlada do resíduo."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "warning",
-                "title": "Responsabilidade Solidária e Imprescritível",
-                "text": "O gerador original do resíduo responde solidariamente por qualquer dano ambiental, vazamento em rodovia ou descarte em aterro clandestino cometido pelo transportador ou destinador contratado. O passivo ambiental não prescreve no Brasil."
+                "title": "Responsabilidade solidária e imprescritível",
+                "text": "O gerador do resíduo responde solidariamente por dano ambiental, vazamento em rodovia ou descarte em local clandestino praticado pelo transportador ou pelo destinador contratado. A obrigação de reparar o dano ambiental não prescreve."
           },
           {
                 "_type": "block",
@@ -19818,7 +25116,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Normas de Armazenamento Temporário de Resíduos Perigosos (NBR 12235)"
+                            "text": "Normas de armazenamento temporário de resíduos perigosos (NBR 12235)"
                       }
                 ]
           },
@@ -19828,7 +25126,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Enquanto aguardam o transporte especializado, os resíduos Classe I devem ser mantidos em abrigo temporário que atenda rigorosamente à norma ABNT NBR 12235:"
+                            "text": "Enquanto aguardam o transporte, os resíduos Classe I devem ficar em abrigo temporário que atenda à norma ABNT NBR 12235:"
                       }
                 ]
           },
@@ -19838,7 +25136,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Piso Impermeabilizado: Concreto armado com acabamento em pintura epóxi ou geomembrana PEAD para impedir a percolação de líquidos no solo;"
+                            "text": "Piso impermeabilizado: Concreto armado com acabamento em pintura epóxi ou geomembrana PEAD para impedir a percolação de líquidos no solo;"
                       }
                 ]
           },
@@ -19848,7 +25146,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Bacia de Contenção de Derramamentos: Muretas ou canaletas com capacidade de retenção mínima de 110% do volume do maior recipiente estocado;"
+                            "text": "Bacia de contenção de derramamentos: Muretas ou canaletas com capacidade de retenção mínima de 110% do volume do maior recipiente estocado;"
                       }
                 ]
           },
@@ -19858,7 +25156,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Cobertura e Ventilação: Telhado para proteção contra sol e chuva e laterais ventiladas para evitar acúmulo de vapores inflamáveis;"
+                            "text": "Cobertura e ventilação: Telhado para proteção contra sol e chuva e laterais ventiladas para evitar acúmulo de vapores inflamáveis;"
                       }
                 ]
           },
@@ -19868,15 +25166,15 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Sinalização de Segurança: Placas com símbolos de risco conforme NBR 7500, rotulagem individual de tambores e extintores de pó químico na entrada."
+                            "text": "Sinalização de segurança: Placas com símbolos de risco conforme NBR 7500, rotulagem individual de tambores e extintores de pó químico na entrada."
                       }
                 ]
           },
           {
                 "_type": "callout",
                 "type": "tip",
-                "title": "Auditoria e Homologação Técnica de Destinadores",
-                "text": "A Anjos Brandão executa a auditoria de segunda parte em transportadores e destinadores de resíduos, verificando a validade da Licença de Operação (LO) e a capacidade nominal de queima/disposição antes da assinatura de contratos."
+                "title": "Auditoria e homologação de destinadores",
+                "text": "A Anjos Brandão executa a auditoria de segunda parte em transportadores e destinadores de resíduos, verificando a validade da Licença de Operação (LO) e a capacidade nominal de queima ou disposição antes da assinatura dos contratos."
           },
           {
                 "_type": "block",
@@ -19884,7 +25182,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Perguntas Frequentes sobre MTR Online e Resíduos Classe I (FAQ)"
+                            "text": "Perguntas frequentes sobre MTR online e resíduos Classe I (FAQ)"
                       }
                 ]
           },
@@ -19894,7 +25192,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O que é a DMR (Declaração de Movimentação de Resíduos)?"
+                            "text": "O que é a DMR (declaração de movimentação de resíduos)?"
                       }
                 ]
           },
@@ -19904,7 +25202,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A DMR é um relatório semestral emitido no SINIR pelo gerador, consolidando todos os MTRs e CDFs do período. Deve ser enviada até 30 de julho (referente ao 1º semestre) e 30 de janeiro (referente ao 2º semestre)."
+                            "text": "A DMR é a declaração trimestral emitida no SINIR por geradores, transportadores e destinadores, que consolida os MTRs e CDFs do período. A DMR de cada trimestre é enviada no mês seguinte ao fim do período: de 1º a 30 de abril (1º trimestre), de 1º a 31 de julho (2º trimestre), de 1º a 31 de outubro (3º trimestre) e de 1º a 31 de janeiro (4º trimestre)."
                       }
                 ]
           },
@@ -19924,7 +25222,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "O transporte sem MTR configura crime ambiental e infração gravíssima, com apreensão do veículo pela Polícia Rodoviária Federal ou Estadual, aplicação de autos de infração e multas financeiras pesadas."
+                            "text": "O transporte de resíduos perigosos sem MTR pode configurar crime ambiental e infração administrativa, com autos de infração, multas e, conforme o caso, apreensão do veículo pela Polícia Rodoviária Federal ou Estadual."
                       }
                 ]
           },
@@ -19944,7 +25242,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Não. A mistura de resíduos contamina todo o lote de entulho Classe A, transformando toda a caçamba em resíduo Classe I e multiplicando o custo de destinação em até dez vezes."
+                            "text": "Não. A mistura contamina todo o lote de entulho Classe A: a caçamba inteira passa a ser tratada como resíduo Classe I, com custo de destinação muito maior."
                       }
                 ]
           },
@@ -19984,14 +25282,82 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A incineração queima os resíduos em fornos térmicos com queima de gases. O coprocessamento utiliza os resíduos como substituto energético ou matéria-prima em fornos de clínquer na fabricação de cimento, destruindo termicamente o passivo sem gerar cinzas residuais."
+                            "text": "A incineração queima os resíduos em fornos térmicos com tratamento dos gases. O coprocessamento utiliza os resíduos como substituto energético ou matéria-prima em fornos de clínquer na fabricação de cimento, destruindo termicamente o resíduo sem gerar cinzas residuais."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.gov.br/pt-br/servicos/obter-a-declaracao-de-movimentacao-de-residuos-dmr"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Declaração de Movimentação de Resíduos (DMR): emissão e prazos por trimestre",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (gov.br, Ministério do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/06/2020&jornal=515&pagina=95"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria MMA nº 280/2020, Manifesto de Transporte de Resíduos (MTR) nacional",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial da União)."
                       }
                 ]
           }
     ],
     seo: {
-      metaTitle: "MTR Online e Resíduos Perigosos Classe 1: Guia SINIR",
-      metaDescription: "Guia passo a passo para emissão de MTR Online no SINIR e gestão de resíduos perigosos Classe 1. Evite multas em canteiros e indústrias na Bahia.",
+      metaTitle: "MTR online e resíduos perigosos classe 1: guia SINIR",
+      metaDescription: "Como emitir o MTR no SINIR e gerir resíduos perigosos Classe I em canteiros e indústrias na Bahia: classificação, armazenamento, transporte e CDF.",
       keywords: ["MTR online e resíduos perigosos classe 1","MTR online resíduos perigosos classe 1","MTR online sinir bahia","gestão de resíduos classe I perigosos","emissão MTR eletrônico","certificado destinação final CDF","armazenamento resíduos perigosos NBR 12235"],
     },
   },

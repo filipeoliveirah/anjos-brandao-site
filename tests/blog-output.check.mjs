@@ -29,7 +29,7 @@ test('all sitemap blog routes have complete HTML, matching canonical and working
     if (snapshot.post) {
       articleCount++
       assert.equal(doc.querySelector('h1').textContent, snapshot.post.title)
-      const article = [...doc.querySelectorAll('script[type="application/ld+json"]')].map((n) => JSON.parse(n.textContent)).find((s) => s['@type'] === 'BlogPosting')
+      const article = [...doc.querySelectorAll('script[type="application/ld+json"]')].map((n) => JSON.parse(n.textContent)).find((s) => ['BlogPosting', 'NewsArticle'].includes(s['@type']))
       assert.equal(article.datePublished, snapshot.post.publishedAt)
       assert.equal(article.author.name, snapshot.post.author.name)
       assert.ok(doc.querySelector('main').textContent.length > 2000, route)

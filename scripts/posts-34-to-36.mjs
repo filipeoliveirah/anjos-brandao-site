@@ -23,7 +23,7 @@ export const POST_34 = {
       { text: ', a 31ª Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima, começou em 9 de novembro de 2026 em Antalya, na Turquia, e vai até o dia 20. Na abertura, o embaixador André Corrêa do Lago transmitiu a presidência da conferência, exercida pelo Brasil desde a COP30 em Belém, ao ministro turco Murat Kurum. Para as empresas, a notícia mais concreta da semana não veio de Antalya, e sim do Diário Oficial da União: a Portaria SEMC/MF nº 3.199, de 28 de outubro de 2026, publicada no dia 29, fixou o calendário de monitoramento, relato e verificação de emissões do Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE). O primeiro grupo de setores começa em 2027.' },
     ]),
     pLink([
-      { text: 'Este artigo resume o que a COP31 discute, o que a portaria determina e o que uma indústria, uma mineradora ou um fornecedor de grande empresa na Bahia deve fazer nos próximos meses. As obrigações de inventário, os escopos de emissão e a pressão da Resolução CVM nº 193/2023 sobre fornecedores estão detalhados no artigo sobre ' },
+      { text: 'Este artigo resume o que a COP31 discute, o que a portaria determina e o que uma indústria, uma mineradora ou um fornecedor de grande empresa na Bahia deve fazer nos próximos meses. As obrigações de inventário, os escopos de emissão e o efeito da Resolução CVM nº 193/2023 sobre fornecedores estão detalhados no artigo sobre ' },
       { text: 'inventário de gases de efeito estufa, SBCE e CVM 193', link: '/blog/inventario-gases-efeito-estufa-sbce-lei-15042-cvm-193-bahia' },
       { text: '.' },
     ]),
@@ -87,7 +87,7 @@ export const POST_34 = {
     ]),
   ],
   seo: {
-    metaTitle: 'COP31 e SBCE: Calendário da Portaria 3.199/2026 na Bahia',
+    metaTitle: 'COP31 e SBCE: calendário da Portaria 3.199/2026 na Bahia',
     metaDescription: 'A COP31 começou em Antalya e a Portaria SEMC/MF 3.199/2026 fixou o calendário do SBCE a partir de 2027. Veja o que empresas na Bahia devem preparar.',
     keywords: [
       'cop31',
@@ -182,7 +182,7 @@ export const POST_35 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Queima Controlada Suspensa na Bahia: Portaria INEMA 35.277',
+    metaTitle: 'Queima controlada suspensa na Bahia: Portaria INEMA 35.277',
     metaDescription: 'O INEMA suspendeu a Declaração de Queima Controlada até 31/12/2026. Entenda a portaria, a multa de R$ 1.000 por hectare e como prevenir autuação.',
     keywords: [
       'queima controlada na bahia',
@@ -277,7 +277,7 @@ export const POST_36 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Lei Geral do Licenciamento 15.190/2025 e o STF: o que Vale',
+    metaTitle: 'Lei Geral do Licenciamento 15.190/2025 e o STF: o que vale',
     metaDescription: 'A Lei 15.190/2025 está em vigor e o STF julga cinco ações contra ela. Veja LAC, LAU, LOC e LAE, o que está em jogo e como licenciar na Bahia com segurança.',
     keywords: [
       'lei geral do licenciamento ambiental',

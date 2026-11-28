@@ -25,7 +25,7 @@ export const POST_37 = {
     pLink([
       { text: 'O protocolo é uma orientação voluntária. As obrigações que ele ajuda a cumprir, porém, já estão na legislação: a Norma Regulamentadora nº 1 exige procedimentos de resposta a emergências, a licença ambiental impõe controles sobre efluentes, resíduos e produtos perigosos, e a Lei nº 6.938/1981 responsabiliza a empresa pelo dano ambiental independentemente de culpa. Este artigo resume o protocolo e mostra o que uma indústria, um canteiro de obras ou um centro de distribuição na Bahia deve revisar antes do pico do período chuvoso.' },
     ]),
-    callout('info', 'O protocolo em resumo', 'Lançamento: 9 de novembro de 2026, no Implementation Hub, espaço da indústria brasileira na COP31. Autores: SESI, Conselho Nacional do SESI e Ministério da Saúde. Estrutura: três capítulos, sobre diagnóstico dos riscos climáticos, preparação do setor industrial para emergências e principais agravos à saúde. Recomendação central: criar um Comitê de Inteligência Climática que reúna operações, recursos humanos, medicina do trabalho, sustentabilidade e liderança.'),
+    callout('info', 'Os pontos principais do protocolo', 'Lançamento: 9 de novembro de 2026, no Implementation Hub, espaço da indústria brasileira na COP31. Autores: SESI, Conselho Nacional do SESI e Ministério da Saúde. Estrutura: três capítulos, sobre diagnóstico dos riscos climáticos, preparação do setor industrial para emergências e principais agravos à saúde. Recomendação central: criar um Comitê de Inteligência Climática que reúna operações, recursos humanos, medicina do trabalho, sustentabilidade e liderança.'),
     h2('O que o protocolo do SESI e do Ministério da Saúde recomenda'),
     pLink([
       { text: 'O documento parte de uma constatação: a resposta a um desastre climático não pode ficar com um único departamento. Quando a chuva alaga o pátio, o problema é ao mesmo tempo de segurança do trabalho, de continuidade da produção, de saúde dos empregados e de controle ambiental. Por isso, o protocolo propõe que a empresa trate o risco climático com o mesmo método que já usa para outros riscos: identificar, avaliar, preparar a resposta e treinar as equipes.' },
@@ -93,7 +93,7 @@ export const POST_37 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Chuvas Extremas e Plano de Emergência na Indústria',
+    metaTitle: 'Chuvas extremas e plano de emergência na indústria',
     metaDescription: 'Protocolo do SESI e do Ministério da Saúde lançado na COP31 orienta a indústria para chuvas e tempestades. Veja o que NR-1 e licença ambiental exigem na Bahia.',
     keywords: [
       'plano de emergência chuvas indústria',
@@ -195,7 +195,7 @@ export const POST_38 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Loteamento Sem Registro Não Pode Vender Lotes: Lei 6.766',
+    metaTitle: 'Loteamento sem registro não pode vender lotes: Lei 6.766',
     metaDescription: 'Sem aprovação, licença ambiental e registro, o loteamento não pode vender nem reservar lotes. Veja a Lei 6.766/1979, o licenciamento na Bahia e o que conferir.',
     keywords: [
       'loteamento sem licença',

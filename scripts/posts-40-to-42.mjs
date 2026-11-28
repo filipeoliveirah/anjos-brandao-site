@@ -27,7 +27,7 @@ export const POST_40 = {
     pLink([
       { text: 'O INEMA também publicou a página "Novo SEIA: notícias e orientações", em 12 de novembro, e uma página de perguntas e respostas sobre a migração. Em 23 de novembro, segundo a assessoria do INEMA, os servidores começaram o ciclo de capacitação para operar o novo sistema. Este artigo explica o que a suspensão alcança, o que fica de fora e o que uma empresa licenciada na Bahia deve resolver antes de 7 de dezembro.' },
     ]),
-    callout('info', 'A Portaria INEMA nº 35.647/2026 em resumo', 'Art. 1º: suspensão dos prazos administrativos por 27 dias corridos, a partir de 7 de dezembro de 2026, incluídos os prazos de renovação de licença, licenciamento, outorga, autorizações e respostas a notificações. Retomada em 4 de janeiro de 2027, pelo período remanescente, considerado o tempo transcorrido até 6 de dezembro. A suspensão não alcança condicionantes de caráter permanente nem notificações que determinem medidas emergenciais ou imediatas. Art. 2º: licenças, outorgas e autorizações que expirarem durante a suspensão ficam prorrogadas até 4 de janeiro de 2027. Casos excepcionais são decididos pela Diretoria Geral do INEMA.'),
+    callout('info', 'O que diz a Portaria INEMA nº 35.647/2026', 'Art. 1º: suspensão dos prazos administrativos por 27 dias corridos, a partir de 7 de dezembro de 2026, incluídos os prazos de renovação de licença, licenciamento, outorga, autorizações e respostas a notificações. Retomada em 4 de janeiro de 2027, pelo período remanescente, considerado o tempo transcorrido até 6 de dezembro. A suspensão não alcança condicionantes de caráter permanente nem notificações que determinem medidas emergenciais ou imediatas. Art. 2º: licenças, outorgas e autorizações que expirarem durante a suspensão ficam prorrogadas até 4 de janeiro de 2027. Casos excepcionais são decididos pela Diretoria Geral do INEMA.'),
     h2('O que fica indisponível durante a parada'),
     pLink([
       { text: 'Segundo a página de perguntas e respostas do INEMA, durante a migração podem ficar indisponíveis a solicitação e o acompanhamento de processos, os requerimentos de licenciamento e de autorizações, os pedidos de outorga, as consultas e atualizações de cadastros e os serviços do CEFIR, o Cadastro Estadual Florestal de Imóveis Rurais. Na prática, quem precisar abrir um processo, juntar um documento, responder a uma notificação ou consultar o andamento de um pedido entre 7 de dezembro e 4 de janeiro não terá o sistema para isso.' },
@@ -106,7 +106,7 @@ export const POST_40 = {
     ]),
   ],
   seo: {
-    metaTitle: 'SEIA Fora do Ar de 7/12 a 4/1: Prazos e Licenças no INEMA',
+    metaTitle: 'SEIA fora do ar de 7/12 a 4/1: prazos e licenças no INEMA',
     metaDescription: 'A Portaria INEMA 35.647/2026 suspende prazos por 27 dias e prorroga licenças até 4/1/2027. Veja o que protocolar no SEIA antes de 7 de dezembro.',
     keywords: [
       'seia inema suspensão',
@@ -211,7 +211,7 @@ export const POST_41 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Pesquisa Mineral Exige Licença Ambiental: Caso Itarantim',
+    metaTitle: 'Pesquisa mineral exige licença ambiental: caso Itarantim',
     metaDescription: 'A Justiça suspendeu pesquisa de terras raras sem licença em Itarantim (BA). Veja o que o alvará da ANM autoriza e quando a pesquisa exige licença do INEMA.',
     keywords: [
       'pesquisa mineral licença ambiental',
@@ -232,7 +232,7 @@ export const POST_42 = {
   _id: 'post-42',
   title: 'Unidade de conservação no licenciamento: o órgão gestor agora se manifesta, e a zona de amortecimento continua valendo',
   slug: 'unidade-conservacao-zona-amortecimento-licenciamento',
-  excerpt: 'Com a Lei Geral do Licenciamento, o órgão gestor da unidade de conservação deixou de autorizar a licença e passou a se manifestar. Veja o que mudou e o que continua.',
+  excerpt: 'Com a Lei Geral do Licenciamento, o órgão gestor da unidade de conservação deixou de autorizar a licença e passou a se manifestar. Veja o que mudou.',
   publishedAt: '2026-11-25T10:00:00Z',
   estimatedReadTime: 9,
   featured: false,
@@ -265,7 +265,7 @@ export const POST_42 = {
     ]),
     h2('O que mudou: de autorização para manifestação'),
     pLink([
-      { text: 'A redação original do art. 36, § 3º, da Lei do SNUC dizia que, quando o empreendimento afetasse unidade de conservação específica ou sua zona de amortecimento, o licenciamento só poderia ser concedido mediante autorização do órgão responsável por sua administração. A Resolução CONAMA nº 428/2010 regulamentava esse procedimento. O art. 61 da Lei nº 15.190/2025 deu nova redação ao parágrafo, que passou a tratar apenas da compensação: a unidade afetada, mesmo que não seja de proteção integral, deve ser uma das beneficiárias da compensação ambiental.' },
+      { text: 'A redação original do art. 36, § 3º, da Lei do SNUC dizia que, quando o empreendimento afetasse unidade de conservação específica ou sua zona de amortecimento, o licenciamento só poderia ser concedido mediante autorização do órgão responsável por sua administração. A Resolução CONAMA nº 428/2010, ainda sem revogação expressa, regulamenta esse procedimento. O art. 61 da Lei nº 15.190/2025 deu nova redação ao parágrafo, que passou a tratar apenas da compensação: a unidade afetada, mesmo que não seja de proteção integral, deve ser uma das beneficiárias da compensação ambiental.' },
     ]),
     pLink([
       { text: 'Em lugar da autorização, a lei criou a figura da autoridade envolvida, definida no art. 3º, III, como o órgão que pode se manifestar no licenciamento sobre os impactos do empreendimento em terras indígenas, territórios quilombolas, patrimônio cultural e unidades de conservação. Os dispositivos sobre o caráter não vinculante e sobre o andamento do processo sem manifestação foram vetados na sanção da lei e restabelecidos depois que o Congresso Nacional derrubou o veto.' },
@@ -317,7 +317,7 @@ export const POST_42 = {
     ]),
   ],
   seo: {
-    metaTitle: 'Unidade de Conservação no Licenciamento: Lei 15.190/2025',
+    metaTitle: 'Unidade de conservação no licenciamento: Lei 15.190/2025',
     metaDescription: 'A Lei Geral do Licenciamento trocou a autorização do órgão gestor da UC por manifestação não vinculante. Veja prazos, zona de amortecimento e o que continua.',
     keywords: [
       'unidade de conservação licenciamento',
