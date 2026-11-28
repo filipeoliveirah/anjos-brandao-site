@@ -5,7 +5,7 @@ import { p, h2, h3, bullet, callout, pLink, DEFAULT_AUTHOR } from './enrich-help
 // ==========================================
 export const POST_31 = {
   _id: 'post-31',
-  title: 'CEFIR e CAR na Bahia: o Cadastro do Imóvel Rural é Condição para a ASV, o Crédito Rural e a Regularização',
+  title: 'CEFIR e CAR na Bahia: o cadastro do imóvel rural é condição para a ASV, o crédito rural e a regularização',
   slug: 'cefir-car-bahia-imovel-rural-asv-reserva-legal',
   excerpt: 'O INEMA só autoriza supressão de vegetação, e o banco só libera crédito rural, para imóvel inscrito no CEFIR. Veja o que o cadastro exige na Bahia.',
   publishedAt: '2026-11-10T10:00:00Z',
@@ -28,7 +28,7 @@ export const POST_31 = {
       { text: 'A base legal é o art. 29 da Lei nº 12.651/2012, o Código Florestal, que criou o Cadastro Ambiental Rural como registro público eletrônico obrigatório para todos os imóveis rurais, e o Decreto federal nº 7.830/2012, que instituiu o SICAR. Na Bahia, a Lei Estadual nº 10.431/2006 e o Decreto Estadual nº 15.180/2014 disciplinam a gestão das florestas, o CEFIR e o Programa de Regularização Ambiental (PRA). O CEFIR é preenchido no SEIA, o sistema estadual de informações ambientais, e os dados são enviados ao SICAR, o que dá ao imóvel o número do CAR federal.' },
     ]),
     callout('info', 'O que o CEFIR registra', 'Perímetro georreferenciado do imóvel, Áreas de Preservação Permanente, Reserva Legal proposta ou averbada, remanescentes de vegetação nativa, áreas de uso restrito, áreas rurais consolidadas até 22 de julho de 2008, servidões administrativas e a situação de cada passivo ambiental. O responsável pelas informações é o proprietário ou possuidor, mesmo quando o cadastro é feito por um técnico contratado.'),
-    h2('Por que o CAR na Bahia Condiciona a ASV'),
+    h2('Por que o CAR na Bahia condiciona a ASV'),
     pLink([
       { text: 'O art. 26 do Código Florestal estabelece que a supressão de vegetação nativa para uso alternativo do solo depende do cadastramento do imóvel no CAR e de autorização prévia do órgão estadual. Na prática, o pedido de ASV no INEMA começa pela conferência do CEFIR: o técnico verifica se a área a suprimir está fora de APP, se a Reserva Legal do imóvel está delimitada e preservada, e se não há sobreposição com outro imóvel, terra indígena, território quilombola ou unidade de conservação. Qualquer inconsistência gera exigência antes da análise do ' },
       { text: 'inventário florestal', link: '/blog/inventario-florestal-continuo-manejo-reducao-custos' },
@@ -43,7 +43,7 @@ export const POST_31 = {
     bullet('Reserva Legal declarada sobre área sem vegetação nativa, ou sobre APP sem atender às condições do art. 15 do Código Florestal.'),
     bullet('APP de nascentes, olhos d\'água e cursos d\'água intermitentes não delimitada, comum no semiárido baiano.'),
     bullet('Área consolidada declarada sem prova de uso anterior a 22 de julho de 2008, como imagens históricas ou documentos de produção.'),
-    h2('Reserva Legal: Percentual, Localização e Compensação'),
+    h2('Reserva Legal: percentual, localização e compensação'),
     pLink([
       { text: 'Todo imóvel rural na Bahia deve manter ' },
       { text: 'Reserva Legal de 20% da área', strong: true },
@@ -54,7 +54,7 @@ export const POST_31 = {
       { text: 'compensação de Reserva Legal e TCRA', link: '/blog/compensacao-ambiental-inema-reserva-legal-tcra' },
       { text: '.' },
     ]),
-    h2('Áreas Consolidadas e o Marco de 22 de Julho de 2008'),
+    h2('Áreas consolidadas e o marco de 22 de julho de 2008'),
     pLink([
       { text: 'O Código Florestal permite a continuidade de atividades agrossilvipastoris, de ecoturismo e de turismo rural em ' },
       { text: 'áreas rurais consolidadas', strong: true },
@@ -64,7 +64,7 @@ export const POST_31 = {
       { text: 'A adesão ao PRA, prevista no art. 59, permite assinar termo de compromisso com o INEMA para recompor APP e Reserva Legal em prazo definido. Enquanto o termo é cumprido, o proprietário não pode ser autuado por infrações cometidas antes de 22 de julho de 2008 relativas à supressão irregular nessas áreas, e as multas já aplicadas podem ser convertidas em serviços de recuperação. As regras de prazo para adesão foram alteradas pela Lei nº 13.887/2019 e pela Lei nº 14.595/2023, e a situação de cada imóvel deve ser conferida antes de assumir qualquer compromisso.' },
     ]),
     callout('alert', 'Cadastro inscrito não é cadastro aprovado', 'O recibo de inscrição comprova apenas que o imóvel foi declarado. A situação ativa, pendente ou cancelada depende da análise do órgão, e informação falsa ou omissa no cadastro é infração prevista no art. 82 do Decreto nº 6.514/2008 e crime previsto no art. 69-A da Lei nº 9.605/1998. Retificar o CEFIR antes da análise custa menos do que responder a uma notificação depois dela.'),
-    h2('Crédito Rural, Compra e Venda e Arrendamento'),
+    h2('Crédito rural, compra e venda e arrendamento'),
     pLink([
       { text: 'O art. 78-A do Código Florestal proíbe as instituições financeiras de conceder crédito agrícola, em qualquer modalidade, a proprietários de imóveis rurais que não estejam inscritos no CAR. Bancos públicos e cooperativas de crédito consultam a situação do cadastro na análise da proposta, e um CEFIR com sobreposição a área embargada ou a unidade de conservação pode bloquear o financiamento da safra.' },
     ]),
@@ -75,7 +75,7 @@ export const POST_31 = {
       { text: 'parques solares e eólicos', link: '/blog/licenciamento-ambiental-energia-solar-eolica-bahia' },
       { text: ', o contrato deve atribuir ao proprietário o dever de manter o cadastro regular e prever o que acontece se a Reserva Legal precisar ser relocada para viabilizar o projeto.' },
     ]),
-    h2('Como Organizar a Regularização do Imóvel'),
+    h2('Como organizar a regularização do imóvel'),
     bullet('Levantar matrícula, georreferenciamento certificado no SIGEF e recibos de CEFIR ou CAR anteriores, inclusive de imóveis desmembrados.'),
     bullet('Comparar o perímetro declarado com imagens históricas, para identificar uso consolidado anterior a 2008 e supressões posteriores.'),
     bullet('Delimitar APP, Reserva Legal e remanescentes em campo, com vistoria técnica e registro fotográfico georreferenciado.'),
@@ -108,7 +108,7 @@ export const POST_31 = {
 // ==========================================
 export const POST_32 = {
   _id: 'post-32',
-  title: 'Lançamento de Efluentes na Bahia: Padrões da CONAMA 430/2011, Outorga de Diluição e Automonitoramento',
+  title: 'Lançamento de efluentes na Bahia: padrões da CONAMA 430/2011, outorga de diluição e automonitoramento',
   slug: 'lancamento-efluentes-conama-430-outorga-inema-bahia',
   excerpt: 'Todo lançamento de efluente em rio, mar ou rede pública tem padrão, licença e monitoramento obrigatórios. Veja o que a CONAMA 430/2011 e o INEMA exigem.',
   publishedAt: '2026-11-10T10:00:00Z',
@@ -129,27 +129,27 @@ export const POST_32 = {
       { text: 'A base legal combina a Resolução CONAMA nº 357/2005, que classifica os corpos d\'água e fixa os padrões de qualidade de cada classe, e a Resolução CONAMA nº 430/2011, que complementa a anterior e define as condições e os padrões de lançamento. A Lei nº 9.433/1997 inclui o lançamento de efluentes entre os usos sujeitos a outorga, e a Lei Estadual nº 11.612/2009 organiza a Política Estadual de Recursos Hídricos da Bahia. A Lei Estadual nº 10.431/2006 vincula o sistema de tratamento ao licenciamento no INEMA.' },
     ]),
     callout('info', 'Padrões gerais de lançamento da CONAMA 430/2011', 'pH entre 5 e 9; temperatura inferior a 40 °C; materiais sedimentáveis até 1 mL/L em teste de uma hora no cone Imhoff; vazão máxima de até 1,5 vez a vazão média do período diário de atividade; óleos minerais até 20 mg/L; óleos vegetais e gorduras animais até 50 mg/L; ausência de materiais flutuantes; e remoção mínima de 60% da DBO, além dos limites de metais e compostos orgânicos listados na própria resolução.'),
-    h2('Padrão de Lançamento e Padrão do Corpo Receptor'),
+    h2('Padrão de lançamento e padrão do corpo receptor'),
     pLink([
       { text: 'Atender aos limites da tabela da CONAMA 430/2011 não encerra a obrigação. O efluente também não pode fazer o rio, o estuário ou o mar ultrapassar os padrões de qualidade da classe em que o corpo d\'água está enquadrado pela CONAMA 357/2005. Um efluente dentro do padrão de lançamento pode ser recusado se o rio receptor tiver pouca vazão no período seco, situação comum em bacias do semiárido baiano. Por isso o INEMA pode exigir estudo de autodepuração e de zona de mistura, e fixar na licença limites mais restritivos do que os da resolução federal.' },
     ]),
     pLink([
       { text: 'A resolução também exige que o efluente não cause efeito tóxico aos organismos aquáticos do corpo receptor, com critérios de ecotoxicidade definidos pelo órgão ambiental. Para indústrias químicas, petroquímicas e de celulose do Polo de Camaçari e do Recôncavo, os ensaios de toxicidade aguda e crônica costumam constar como condicionante específica da Licença de Operação.' },
     ]),
-    h2('Esgoto Sanitário, Rede Pública e Fossas'),
+    h2('Esgoto sanitário, rede pública e fossas'),
     pLink([
       { text: 'Para efluentes de sistemas de tratamento de esgoto sanitário, a CONAMA 430/2011 fixa padrões próprios: pH entre 5 e 9, temperatura inferior a 40 °C, DBO máxima de 120 mg/L, que só pode ser ultrapassada quando o sistema comprova remoção mínima de 60%, substâncias solúveis em hexano até 100 mg/L e ausência de materiais flutuantes. Condomínios, hotéis, shoppings e canteiros fora de área atendida por rede precisam operar a estação dentro desses limites.' },
     ]),
     pLink([
       { text: 'Quando o efluente vai para a rede coletora, o lançamento é indireto e as regras passam a ser as da concessionária, a Embasa na maior parte do estado, com parâmetros de recebimento orientados pela ABNT NBR 9800. Efluente industrial com óleo, metais ou carga orgânica alta precisa de pré-tratamento antes da rede. Em áreas sem rede, o sistema com tanque séptico e unidade complementar deve seguir a ABNT NBR 7229 e a ABNT NBR 13969, com dimensionamento, distância de poços e manutenção documentados.' },
     ]),
-    h2('Outorga de Lançamento no INEMA'),
+    h2('Outorga de lançamento no INEMA'),
     pLink([
       { text: 'O art. 12, inciso III, da Lei nº 9.433/1997 sujeita à outorga o lançamento em corpo d\'água de esgotos e demais resíduos líquidos com fim de diluição, transporte ou disposição final. A outorga de lançamento é calculada pela vazão de diluição: o volume do rio necessário para que a carga do efluente seja absorvida sem violar a classe. Em bacias com muitos usuários, a disponibilidade para diluição pode estar esgotada, e o projeto precisa de tratamento mais eficiente, reúso ou outro ponto de lançamento. O processo de outorga, os prazos e a relação com a captação estão no artigo sobre ' },
       { text: 'outorga de recursos hídricos no INEMA', link: '/blog/outorga-recursos-hidricos-inema-bahia-captacao' },
       { text: '.' },
     ]),
-    h2('Automonitoramento e Declaração de Carga Poluidora'),
+    h2('Automonitoramento e declaração de carga poluidora'),
     pLink([
       { text: 'A ' },
       { text: 'Licença de Operação', strong: true },
@@ -170,7 +170,7 @@ export const POST_32 = {
     bullet('Registro de manutenção da estação e de destinação do lodo, com Manifesto de Transporte de Resíduos quando aplicável.'),
     bullet('Plano de ação para resultado fora do padrão, com comunicação ao INEMA e medida corretiva documentada.'),
     callout('alert', 'Lançamento fora do padrão é infração e pode ser crime', 'O Decreto nº 6.514/2008, arts. 61 e 62, prevê multa de R$ 5.000,00 a R$ 50.000.000,00 para poluição e para lançamento de resíduos líquidos em desacordo com as exigências legais. O art. 54, § 2º, inciso V, da Lei nº 9.605/1998 tipifica como crime a poluição causada por lançamento em desacordo com leis ou regulamentos, com pena de reclusão de 1 a 5 anos, e a responsabilidade alcança a empresa e os gestores que deram causa.'),
-    h2('Obras e Atividades Temporárias'),
+    h2('Obras e atividades temporárias'),
     pLink([
       { text: 'Canteiros de obra geram efluente sanitário, água de lavagem de betoneiras e caminhões, drenagem com sedimentos e, em obras de infraestrutura, água de rebaixamento de lençol. Cada fluxo precisa de destino definido na Licença de Instalação: banheiros químicos com destinação comprovada, bacias de decantação para lavagem de betoneira com reúso da água, e controle de sedimentos antes da drenagem natural. O carreamento de solo para rios e mangues é uma das autuações mais frequentes em obras na Região Metropolitana de Salvador, e a ' },
       { text: 'gestão de resíduos no canteiro', link: '/blog/pgrs-construcao-civil-reducao-custos-conformidade' },
@@ -203,7 +203,7 @@ export const POST_32 = {
 // ==========================================
 export const POST_33 = {
   _id: 'post-33',
-  title: 'Inventário de Gases de Efeito Estufa: o que a Lei 15.042/2024 e a Resolução CVM 193 Exigem das Empresas na Bahia',
+  title: 'Inventário de gases de efeito estufa: o que a Lei 15.042/2024 e a Resolução CVM 193 exigem das empresas na Bahia',
   slug: 'inventario-gases-efeito-estufa-sbce-lei-15042-cvm-193-bahia',
   excerpt: 'A Lei 15.042/2024 obriga quem emite mais de 10 mil tCO2e por ano a monitorar e relatar emissões. Veja as obrigações e o impacto em fornecedores na Bahia.',
   publishedAt: '2026-11-10T10:00:00Z',
@@ -224,7 +224,7 @@ export const POST_33 = {
       { text: 'A Lei nº 15.042/2024 regulamenta o mercado regulado de carbono previsto na Política Nacional sobre Mudança do Clima, a Lei nº 12.187/2009. Na Bahia, a Lei Estadual nº 12.050/2011 instituiu a Política sobre Mudança do Clima do estado. A metodologia de cálculo segue a ABNT NBR ISO 14064-1 e as especificações do Programa Brasileiro GHG Protocol, e a verificação por terceira parte segue a ABNT NBR ISO 14064-3.' },
     ]),
     callout('info', 'Quem está sujeito ao SBCE', 'Operadores responsáveis por instalações ou fontes que emitam acima de 10.000 toneladas de CO2 equivalente por ano devem apresentar plano de monitoramento e enviar relato anual de emissões e remoções. Acima de 25.000 tCO2e por ano, além do relato, o operador deve fazer a conciliação periódica de obrigações, entregando cotas de emissão equivalentes ao que emitiu. A produção primária agropecuária não está entre as atividades reguladas.'),
-    h2('Implantação em Fases e o que Já Deve Ser Feito'),
+    h2('Implantação em fases e o que já deve ser feito'),
     pLink([
       { text: 'A lei prevê implantação gradual do ' },
       { text: 'Sistema Brasileiro de Comércio de Emissões', strong: true },
@@ -233,7 +233,7 @@ export const POST_33 = {
     pLink([
       { text: 'O descumprimento das obrigações de monitoramento, relato e conciliação está sujeito a sanções administrativas próprias do SBCE, incluindo multa calculada sobre o faturamento bruto do operador, além das sanções da legislação ambiental quando houver informação falsa. Empresas próximas do limite de 10.000 tCO2e precisam medir antes de concluir que estão fora: caldeiras a óleo ou gás, fornos, geradores a diesel, frota própria e processos com emissão química podem somar esse volume em uma única planta.' },
     ]),
-    h2('Escopos 1, 2 e 3: o que Entra no Inventário'),
+    h2('Escopos 1, 2 e 3: o que entra no inventário'),
     bullet('Escopo 1, emissões diretas: combustão em caldeiras, fornos, geradores e frota própria, emissões de processo, tratamento de efluentes e resíduos na própria planta, e vazamento de gases refrigerantes.'),
     bullet('Escopo 2, energia comprada: eletricidade consumida, calculada pelo fator médio de emissão do Sistema Interligado Nacional publicado pelo Ministério da Ciência, Tecnologia e Inovação, ou por contratos de energia renovável com rastreabilidade.'),
     bullet('Escopo 3, cadeia de valor: transporte terceirizado, resíduos enviados a aterro, viagens, insumos comprados e uso dos produtos vendidos. É o escopo que clientes listados em bolsa pedem aos fornecedores.'),
@@ -244,7 +244,7 @@ export const POST_33 = {
       { text: 'SINIR e da DMR', link: '/blog/logistica-reversa-dmr-sinir-residuos-bahia' },
       { text: ' devem bater com o inventário.' },
     ]),
-    h2('Resolução CVM 193 e a Pressão sobre Fornecedores'),
+    h2('Resolução CVM 193 e a pressão sobre fornecedores'),
     pLink([
       { text: 'A Resolução CVM nº 193/2023 adotou no Brasil as normas do ISSB, internalizadas pelos pronunciamentos CBPS 01 e CBPS 02, que tratam de informações de sustentabilidade e de clima. A divulgação foi voluntária a partir dos exercícios iniciados em 2024 e passou a ser obrigatória para companhias abertas a partir dos exercícios iniciados em 1º de janeiro de 2026, com asseguração por auditor independente. O CBPS 02 exige a divulgação das emissões de escopos 1, 2 e 3, o que leva as companhias a pedir dados de emissão a transportadoras, empreiteiras, fornecedores de insumos e prestadores de serviços ambientais.' },
     ]),
@@ -261,7 +261,7 @@ export const POST_33 = {
       { text: 'auditoria ambiental compulsória', link: '/blog/auditoria-ambiental-compulsoria-cepram-inema-plano-acao' },
       { text: ' pode verificar a consistência dos registros.' },
     ]),
-    h2('Como Estruturar o Primeiro Inventário'),
+    h2('Como estruturar o primeiro inventário'),
     bullet('Definir limites organizacionais e operacionais: quais CNPJs, plantas, filiais e fontes entram no inventário.'),
     bullet('Levantar dados de atividade de pelo menos um ano civil completo, com documento de origem para cada número.'),
     bullet('Calcular escopos 1 e 2 com fatores reconhecidos e estimar o escopo 3 pelas categorias mais relevantes para o negócio.'),

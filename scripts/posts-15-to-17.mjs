@@ -5,7 +5,7 @@ import { p, h2, h3, bullet, callout, pLink, DEFAULT_AUTHOR } from './enrich-help
 // ============================================================================
 export const POST_15 = {
   _id: 'post-15',
-  title: 'Outorga de Uso de Recursos Hídricos no INEMA: Guia para Captação Superficial e Subterrânea sem Risco de Embargo',
+  title: 'Outorga de uso de recursos hídricos no INEMA: guia para captação superficial e subterrânea sem risco de embargo',
   slug: 'outorga-recursos-hidricos-inema-bahia-captacao',
   excerpt: 'Aprenda como regularizar poços tubulares e captação superficial no INEMA. Guia sobre testes de bombeamento, vazão ecológica Q90 e condicionantes no SEIA.',
   publishedAt: '2026-09-24T10:00:00Z',
@@ -28,7 +28,7 @@ export const POST_15 = {
       { text: ' e saiba como compatibilizar sua outorga ao cronograma de obras.' },
     ]),
 
-    h2('O Que É Outorga de Recursos Hídricos e Quem Deve Solicitar na Bahia?'),
+    h2('O que é outorga de recursos hídricos e quem deve solicitar na Bahia?'),
     p('A outorga de recursos hídricos é a autorização legal concedida pelo INEMA que assegura o direito de captar água superficial em rios e barragens, extrair água de aquíferos subterrâneos ou lançar efluentes tratados em corpos d água no território baiano.'),
     pLink([
       { text: 'No arcabouço normativo baiano, a gestão das águas é regida pela Lei Estadual nº 11.612/2009 (Política Estadual de Recursos Hídricos) e pelo Decreto Estadual nº 14.024/2012, em consonância com a Lei das Águas federal (Lei nº 9.433/1997). Devem solicitar a outorga todas as pessoas físicas ou jurídicas que demandem vazões superiores aos limites de uso insignificante definidos pelos Comitês de Bacia Hidrográfica (CBHs). Consulte também nossas diretrizes de ' },
@@ -36,45 +36,45 @@ export const POST_15 = {
       { text: ' para garantir conformidade em seu canteiro.' },
     ]),
 
-    callout('legal', 'Diferença Crucial: Outorga Preventiva vs. Outorga de Direito', 'A Outorga Preventiva não autoriza o uso da água, mas reserva a vazão durante o planejamento do projeto (fase de LP). Apenas a Outorga de Direito (concedida na LI ou LO) autoriza a captação e o bombeamento efetivo da água.'),
+    callout('legal', 'Diferença crucial: outorga preventiva vs. outorga de direito', 'A Outorga Preventiva não autoriza o uso da água, mas reserva a vazão durante o planejamento do projeto (fase de LP). Apenas a Outorga de Direito (concedida na LI ou LO) autoriza a captação e o bombeamento efetivo da água.'),
 
-    h2('Modalidades de Outorga e Critérios de Enquadramento no SEIA'),
+    h2('Modalidades de outorga e critérios de enquadramento no SEIA'),
     p('O requerimento tramita eletronicamente no Sistema Estadual de Informações Ambientais e de Recursos Hídricos (SEIA), distribuindo-se em modalidades técnicas distintas:'),
 
-    h3('1. Outorga para Captação Subterrânea (Poços Tubulares Profundos)'),
+    h3('1. Outorga para captação subterrânea (poços tubulares profundos)'),
     p('Modalidade aplicada a indústrias, mineradoras e canteiros que extraem água de aquíferos sedimentares ou fissurais:'),
-    bullet('Teste de Bombeamento Contínuo: Ensaio hidrodinâmico ininterrupto com duração de 12 a 24 horas para determinação da vazão crítica, rebaixamento máximo e velocidade de recuperação do nível estático e dinâmico.'),
-    bullet('Raio de Interferência Hidrogeológica: Cálculo matemático da área de rebaixamento do lençol freático para garantir que a captação não seque poços vizinhos ou rebaixe o nível de nascentes próximas.'),
-    bullet('Laudo de Potabilidade e Qualidade da Água: Análises físico-químicas e microbiológicas completas em laboratório credenciado, comparando os parâmetros com a Portaria GM/MS nº 888/2021.'),
+    bullet('Teste de bombeamento contínuo: Ensaio hidrodinâmico ininterrupto com duração de 12 a 24 horas para determinação da vazão crítica, rebaixamento máximo e velocidade de recuperação do nível estático e dinâmico.'),
+    bullet('Raio de interferência hidrogeológica: Cálculo matemático da área de rebaixamento do lençol freático para garantir que a captação não seque poços vizinhos ou rebaixe o nível de nascentes próximas.'),
+    bullet('Laudo de potabilidade e qualidade da água: Análises físico-químicas e microbiológicas completas em laboratório credenciado, comparando os parâmetros com a Portaria GM/MS nº 888/2021.'),
 
-    h3('2. Outorga para Captação Superficial (Rios, Riachos e Barramentos)'),
+    h3('2. Outorga para captação superficial (rios, riachos e barramentos)'),
     p('Destinada a projetos que derivam água diretamente de cursos hídricos naturais ou canais de irrigação:'),
-    bullet('Estudo Hidrológico de Disponibilidade Hídrica: Determinação da vazão de referência ecológica da bacia hidrográfica (Q90 para a maioria dos rios baianos ou Q7,10 em bacias federais do São Francisco).'),
-    bullet('Balanço Hídrico Regional: Demonstração de que a retirada pretendida não ultrapassa o limite outorgável remanescente na calha do rio.'),
-    bullet('Curva Cota-Volume de Barramentos: Em açudes e represas, cálculo da capacidade de regularização pluviométrica para suportar períodos severos de estiagem no semiárido.'),
+    bullet('Estudo hidrológico de disponibilidade hídrica: Determinação da vazão de referência ecológica da bacia hidrográfica (Q90 para a maioria dos rios baianos ou Q7,10 em bacias federais do São Francisco).'),
+    bullet('Balanço hídrico regional: Demonstração de que a retirada pretendida não ultrapassa o limite outorgável remanescente na calha do rio.'),
+    bullet('Curva cota-volume de barramentos: Em açudes e represas, cálculo da capacidade de regularização pluviométrica para suportar períodos severos de estiagem no semiárido.'),
 
-    h3('3. Outorga para Lançamento de Efluentes Tratados'),
+    h3('3. Outorga para lançamento de efluentes tratados'),
     p('Autorização requerida para deságue de efluentes sanitários ou industriais depurados em corpos receptores:'),
-    bullet('Modelagem de Autodepuração do Rio: Avaliação da capacidade de diluição e assimilação de DBO, DQO, fósforo e nitrogênio em atendimento à Resolução CONAMA nº 430/2011.'),
+    bullet('Modelagem de autodepuração do rio: Avaliação da capacidade de diluição e assimilação de DBO, DQO, fósforo e nitrogênio em atendimento à Resolução CONAMA nº 430/2011.'),
     bullet('Eficiência da ETE: Comprovação da remoção percentual mínima de poluentes antes do ponto de deságue.'),
 
-    callout('warning', 'O Risco das Bombas sem Horímetro e Hidrômetro', 'A portaria de outorga exige instalação obrigatória de hidrômetro lacrado e horímetro no cabeçote do poço ou na sucção da bomba. A ausência desses dispositivos durante fiscalização surpresa do INEMA resulta em lavratura de auto de infração imediato.'),
+    callout('warning', 'O risco das bombas sem horímetro e hidrômetro', 'A portaria de outorga exige instalação obrigatória de hidrômetro lacrado e horímetro no cabeçote do poço ou na sucção da bomba. A ausência desses dispositivos durante fiscalização surpresa do INEMA resulta em lavratura de auto de infração imediato.'),
 
-    h2('Documentos e Estudos Técnicos Mandatórios para Protocolo no INEMA'),
+    h2('Documentos e estudos técnicos mandatórios para protocolo no INEMA'),
     p('A consistência dos relatórios protocolados no SEIA determina o tempo de análise pelo corpo técnico do órgão:'),
     bullet('Anotação de Responsabilidade Técnica (ART) emitida por engenheiro civil, sanitarista, ambiental ou geólogo devidamente habilitado.'),
     bullet('Perfil litológico e construtivo do poço tubular, com espessura dos filtros e cimentação sanitária de boca.'),
     bullet('Planta planialtimétrica georreferenciada em coordenadas UTM (SIRGAS 2000) demarcando pontos de captação e área irrigada ou fabril.'),
     bullet('Cadastro Estadual Florestal de Imóveis Rurais (CEFIR) ativo para imóveis localizados em zona rural.'),
 
-    h2('Gestão Contínua de Condicionantes da Portaria de Outorga'),
+    h2('Gestão contínua de condicionantes da portaria de outorga'),
     pLink([
       { text: 'A publicação da portaria no Diário Oficial estabelece condicionantes que devem ser cumpridas anualmente. O empreendedor deve manter livro de registro diário de vazão captada e enviar relatórios piezométricos periódicos ao INEMA. Conheça as estratégias do nosso ' },
       { text: 'guia de licenciamento ambiental na Bahia', link: '/blog/guia-licenciamento-ambiental-inema-bahia' },
       { text: ' para integrar o controle das outorgas ao compliance ambiental geral da sua empresa.' },
     ]),
 
-    h2('Por Que Contratar a Engenharia Hídrica da Anjos Brandão'),
+    h2('Por que contratar a engenharia hídrica da Anjos Brandão'),
     pLink([
       { text: 'A ' },
       { text: 'Anjos Brandão Soluções Ambientais', link: '/#contato' },
@@ -83,10 +83,10 @@ export const POST_15 = {
       { text: ' e opere com 100% de segurança jurídica na Bahia.' },
     ]),
 
-    h2('Perguntas Frequentes sobre Outorga de Água no INEMA (FAQ)'),
+    h2('Perguntas frequentes sobre outorga de água no INEMA (FAQ)'),
     h3('Qual a validade de uma portaria de outorga de recursos hídricos na Bahia?'),
     p('A outorga de direito de uso de recursos hídricos é concedida pelo INEMA pelo prazo de até 5 anos para atividades temporárias (canteiros de obras) ou até 10 a 20 anos para atividades industriais e agrícolas consolidadas, devendo ser renovada com antecedência mínima de 120 dias do seu vencimento.'),
-    h3('O que caracteriza o Uso Insignificante da água que dispensa outorga?'),
+    h3('O que caracteriza o uso insignificante da água que dispensa outorga?'),
     p('São pequenas captações destinadas exclusivamente à subsistência de famílias rurais ou pequenas criações, com vazões diárias inferiores a limites fixados pelos comitês de bacia (geralmente abaixo de 0,5 a 1 litro por segundo). Mesmo o uso insignificante exige cadastro prévio e declaração de dispensa no SEIA.'),
     h3('Quem fiscaliza o cumprimento da outorga de água no estado?'),
     p('O INEMA é a autoridade fiscalizadora primária em rios e aquíferos estaduais. No caso de rios de domínio da União (como o Rio São Francisco e o Rio Paraguaçu navegável), a competência fiscalizatória é da ANA (Agência Nacional de Águas e Saneamento Básico).'),
@@ -112,7 +112,7 @@ export const POST_15 = {
 // ============================================================================
 export const POST_16 = {
   _id: 'post-16',
-  title: 'Bioengenharia de Solos e PRAD: Técnicas Vivas para Estabilização de Taludes e Recuperação de Cavas na Bahia',
+  title: 'Bioengenharia de solos e PRAD: técnicas vivas para estabilização de taludes e recuperação de cavas na Bahia',
   slug: 'bioengenharia-solos-prad-recuperacao-taludes-cavas',
   excerpt: 'Descubra como aliar biomantas antierosivas, hidrossemeadura e espécies nativas para estabilizar taludes e cumprir condicionantes de PRAD no INEMA.',
   publishedAt: '2026-09-26T10:00:00Z',
@@ -135,7 +135,7 @@ export const POST_16 = {
       { text: ' e veja como o resgate de solo superficial potencializa a recuperação ecológica.' },
     ]),
 
-    h2('O Que É Bioengenharia de Solos e Qual a sua Função no PRAD?'),
+    h2('O que é bioengenharia de solos e qual a sua função no PRAD?'),
     p('A bioengenharia de solos é a disciplina técnica que combina materiais biodegradáveis (como biomantas de fibra de coco e biorretentores) com plantas vivas para estabilização geotécnica de encostas, contenção de voçorocas e cumprimento de condicionantes de PRAD perante o INEMA na Bahia.'),
     pLink([
       { text: 'O procedimento é regulamentado pelo Decreto Estadual nº 14.024/2012 e pelas resoluções do CEPRAM sobre recuperação de passivos de mineração e construção pesada. A integração entre a engenharia geotécnica e o ' },
@@ -143,49 +143,49 @@ export const POST_16 = {
       { text: ' garante que o solo recupere sua fertilidade natural com baixíssimo índice de manutenção.' },
     ]),
 
-    callout('legal', 'Critérios de Quitação do PRAD no INEMA', 'Para que o INEMA conceda a baixa formal do Termo de Compromisso de Recuperação, a área degradada deve apresentar cobertura vegetal homogênea superior a 80%, estabilidade mecânica dos taludes e regeneração natural de espécies clímax sem voçorocamento ativo.'),
+    callout('legal', 'Critérios de quitação do PRAD no INEMA', 'Para que o INEMA conceda a baixa formal do Termo de Compromisso de Recuperação, a área degradada deve apresentar cobertura vegetal homogênea superior a 80%, estabilidade mecânica dos taludes e regeneração natural de espécies clímax sem voçorocamento ativo.'),
 
-    h2('Comparativo Técnico e Financeiro: Bioengenharia vs. Concreto Projetado'),
+    h2('Comparativo técnico e financeiro: bioengenharia vs. concreto projetado'),
     p('A substituição de métodos convencionais por engenharia viva gera benefícios operacionais indiscutíveis:'),
-    bullet('Redução de Custos de até 60%: O custo de metro quadrado instalado de biomantas vegetadas com hidrossemeadura é consideravelmente inferior ao custo de telas metálicas ancoradas com concreto projetado.'),
-    bullet('Drenagem e Porosidade Natural: Enquanto o concreto aprisiona a água no interior do talude, gerando sobrepressão hidrostática que frequentemente rompe a estrutura, as raízes das plantas favorecem a infiltração lenta e a transpiração contínua.'),
-    bullet('Conforto Térmico e Microclima: A cobertura vegetal reduz em até 15 °C a temperatura da superfície da encosta, permitindo o retorno de insetos polinizadores, aves e pequenos animais silvestres.'),
+    bullet('Redução de custos de até 60%: O custo de metro quadrado instalado de biomantas vegetadas com hidrossemeadura é consideravelmente inferior ao custo de telas metálicas ancoradas com concreto projetado.'),
+    bullet('Drenagem e porosidade natural: Enquanto o concreto aprisiona a água no interior do talude, gerando sobrepressão hidrostática que frequentemente rompe a estrutura, as raízes das plantas favorecem a infiltração lenta e a transpiração contínua.'),
+    bullet('Conforto térmico e microclima: A cobertura vegetal reduz em até 15 °C a temperatura da superfície da encosta, permitindo o retorno de insetos polinizadores, aves e pequenos animais silvestres.'),
 
-    h2('Principais Soluções e Técnicas Vivas de Bioengenharia'),
+    h2('Principais soluções e técnicas vivas de bioengenharia'),
     p('A seleção da intervenção correta depende da inclinação do talude, tipo de solo (argiloso, arenoso ou regolito) e regime pluviométrico local:'),
 
-    h3('1. Hidrossemeadura Mecanizada de Alta Performance'),
+    h3('1. Hidrossemeadura mecanizada de alta performance'),
     p('Aplicação hidropneumática pressurizada de calda ecológica sobre o terreno:'),
     bullet('Composição da calda: Água, fertilizantes de liberação lenta, condicionadores de solo, fixadores poliméricos, inoculantes de micorrizas e sementes de espécies pioneiras.'),
     bullet('Espécies empregadas: Mix calibrado de gramíneas de enraizamento profundo fasciculado (como Capim Vetiver e Braquiárias) associadas a leguminosas fixadoras de nitrogênio (Crotalária e Feijão-de-porco).'),
 
-    h3('2. Biomantas Antierosivas e Telas de Fibra de Coco'),
+    h3('2. Biomantas antierosivas e telas de fibra de coco'),
     p('Mantas industrializadas tramadas com fibras naturais biodegradáveis de coco e sisal:'),
     bullet('Função imediata: Protegem o solo contra o impacto direto das gotas de chuva (efeito splash) e contra a força de arraste das enxurradas superficiais.'),
     bullet('Degradabilidade programada: As biomantas resistem de 24 a 36 meses em campo, tempo mais do que suficiente para que o sistema radicular das plantas se estabeleça e assuma a sustentação geotécnica definitiva da encosta.'),
 
-    h3('3. Biorretentores, Fascionas e Palissadas Vivas'),
+    h3('3. Biorretentores, fascionas e palissadas vivas'),
     p('Elementos estruturais lineares estaqueados em curvas de nível ao longo do talude:'),
     bullet('Feixes de galhos vivos que enraízam diretamente no solo, funcionando como microbarragens naturais dissipadoras de energia.'),
     bullet('Retenção de sedimentos carreados pelas chuvas, formando pequenos degraus planos que facilitam a fixação de novas mudas florestais.'),
 
-    callout('tip', 'Uso Estratégico do Capim Vetiver (Chrysopogon zizanioides)', 'As raízes do Capim Vetiver atingem até 4 metros de profundidade em dois anos, possuindo resistência à tração equivalente a 1/6 da resistência do aço macio, funcionando como verdadeiros grampos vivos de solo.'),
+    callout('tip', 'Uso estratégico do capim vetiver (Chrysopogon zizanioides)', 'As raízes do Capim Vetiver atingem até 4 metros de profundidade em dois anos, possuindo resistência à tração equivalente a 1/6 da resistência do aço macio, funcionando como verdadeiros grampos vivos de solo.'),
 
-    h2('Manejo e Reutilização do Topsoil Resgatado na ASV'),
+    h2('Manejo e reutilização do topsoil resgatado na ASV'),
     pLink([
       { text: 'A camada superficial de solo orgânico (topsoil) raspada durante a implantação da obra e mapeada no ' },
       { text: 'inventário florestal prévio', link: '/inventario-florestal' },
       { text: ' é a maior aliada da bioengenharia. Espalhar uma camada de 5 a 10 cm de topsoil sob as biomantas acelera o pegamento vegetal em até 300%, pois o banco de sementes natural da flora baiana já está plenamente adaptado ao regime pluviométrico regional.' },
     ]),
 
-    h2('Protocolo de Monitoramento e Manutenção até a Quitação do PRAD'),
+    h2('Protocolo de monitoramento e manutenção até a quitação do PRAD'),
     p('A Anjos Brandão aplica um protocolo sistemático de acompanhamento em campo:'),
     bullet('Inspeções pós-chuvas fortes para detecção precoce de canaletas de erosão laminar e recomposição localizada.'),
     bullet('Adubação de cobertura foliar aos 60 e 120 dias para estimular o crescimento radicular profundo.'),
     bullet('Controle preventivo de formigas cortadeiras e espécies invasoras que possam sufocar as plântulas nativas.'),
     bullet('Elaboração de laudos fotográficos comparativos com Anotação de Responsabilidade Técnica (ART) para protocolo no SEIA.'),
 
-    h2('Recupere suas Áreas Degradadas com a Anjos Brandão'),
+    h2('Recupere suas áreas degradadas com a Anjos Brandão'),
     pLink([
       { text: 'A ' },
       { text: 'equipe de engenheiros geotécnicos e agrônomos da Anjos Brandão', link: '/#contato' },
@@ -196,7 +196,7 @@ export const POST_16 = {
       { text: ' para obter a quitação definitiva do seu PRAD.' },
     ]),
 
-    h2('Perguntas Frequentes sobre Bioengenharia de Solos (FAQ)'),
+    h2('Perguntas frequentes sobre bioengenharia de solos (FAQ)'),
     h3('A bioengenharia de solos funciona em taludes rochosos ou verticais?'),
     p('Em taludes puramente rochosos ou com inclinações próximas a 90°, a bioengenharia pura não é aplicável isoladamente. Nesses casos, utiliza-se a bioengenharia mista ou solo grampeado verde, combinando chumbadores metálicos e telas com hidrossemeadura especial de alta aderência.'),
     h3('Qual a melhor época do ano para implantar a hidrossemeadura na Bahia?'),
@@ -225,7 +225,7 @@ export const POST_16 = {
 // ============================================================================
 export const POST_17 = {
   _id: 'post-17',
-  title: 'PCA e RCA no Licenciamento de Mineração e Indústria no INEMA: Como Antecipar a LI',
+  title: 'PCA e RCA no licenciamento de mineração e indústria no INEMA: como antecipar a LI',
   slug: 'pca-rca-licenciamento-mineracao-industria-inema',
   excerpt: 'Elaboração técnica de PCA e RCA no INEMA para mineradoras e indústrias na Bahia. Controle de emissões e efluentes para destravar LI. Fale com a equipe.',
   publishedAt: '2026-09-28T10:00:00Z',
@@ -248,7 +248,7 @@ export const POST_17 = {
       { text: ' e saiba como antecipar os estudos executivos para destravar suas obras.' },
     ]),
 
-    h2('Qual a Diferença Crucial entre o RCA e o PCA no INEMA?'),
+    h2('Qual a diferença crucial entre o RCA e o PCA no INEMA?'),
     p('O Relatório de Controle Ambiental (RCA) é o estudo de diagnóstico exigido na fase de Licença Prévia (LP) para atestar a viabilidade locacional, enquanto o Plano de Controle Ambiental (PCA) é o projeto de engenharia executiva exigido na Licença de Instalação (LI) para detalhar as medidas mitigadoras na Bahia.'),
     pLink([
       { text: 'Essa sistemática é orientada pela Resolução CONAMA nº 237/1997, pela Lei Estadual da Bahia nº 10.431/2006 e pelo Decreto Estadual nº 14.024/2012. Ambos os documentos devem estar articulados ao ' },
@@ -256,40 +256,40 @@ export const POST_17 = {
       { text: ' e ao plano de lavra aprovado perante a Agência Nacional de Mineração (ANM).' },
     ]),
 
-    callout('legal', 'Exigência Específica para Mineração e Indústria Classe 4 a 6', 'Para atividades de médio e grande porte poluidor na Bahia, o INEMA exige que o PCA apresente projetos executivos com memorial de cálculo detalhado, plantas assinadas por responsáveis técnicos habilitados e Anotação de Responsabilidade Técnica (ART) do CREA.'),
+    callout('legal', 'Exigência específica para mineração e indústria classe 4 a 6', 'Para atividades de médio e grande porte poluidor na Bahia, o INEMA exige que o PCA apresente projetos executivos com memorial de cálculo detalhado, plantas assinadas por responsáveis técnicos habilitados e Anotação de Responsabilidade Técnica (ART) do CREA.'),
 
-    h2('Estrutura e Conteúdo Mandatório do RCA (Fase de LP)'),
+    h2('Estrutura e conteúdo mandatório do RCA (fase de LP)'),
     p('O RCA consolida o inventário ambiental prévio da área diretamente afetada pelo empreendimento:'),
-    bullet('Caracterização Geológica e Hidrogeológica: Estratigrafia da jazida mineral, permeabilidade do solo, profundidade do lençol freático e inventário de nascentes em um raio mínimo de 5 km.'),
-    bullet('Diagnóstico de Flora e Fauna Regional: Mapeamento de fragmentos de Mata Atlântica ou Caatinga, presença de cavernas e cavidades naturais subterrâneas protegidas pelo Decreto Federal nº 99.556/1990.'),
-    bullet('Matriz de Impactos Ambientais: Avaliação qualitativa e quantitativa dos impactos sobre a qualidade do ar, regimes hídricos e dinâmica socioeconômica dos municípios vizinhos.'),
+    bullet('Caracterização geológica e hidrogeológica: Estratigrafia da jazida mineral, permeabilidade do solo, profundidade do lençol freático e inventário de nascentes em um raio mínimo de 5 km.'),
+    bullet('Diagnóstico de flora e fauna regional: Mapeamento de fragmentos de Mata Atlântica ou Caatinga, presença de cavernas e cavidades naturais subterrâneas protegidas pelo Decreto Federal nº 99.556/1990.'),
+    bullet('Matriz de impactos ambientais: Avaliação qualitativa e quantitativa dos impactos sobre a qualidade do ar, regimes hídricos e dinâmica socioeconômica dos municípios vizinhos.'),
 
-    h2('Projetos Executivos que Devem Constar no PCA (Fase de LI)'),
+    h2('Projetos executivos que devem constar no PCA (fase de LI)'),
     p('O PCA não é um relatório genérico, mas um caderno de engenharia com projetos executivos prontos para construção:'),
 
-    h3('1. Sistema de Drenagem Pluvial e Bacias de Decantação de Sedimentos'),
+    h3('1. Sistema de drenagem pluvial e bacias de decantação de sedimentos'),
     p('Controle rigoroso do arraste de sólidos suspensos totais (SST) para os rios da região:'),
     bullet('Canaletas de crista e pé de talude para segregação de águas limpas externas à cava.'),
     bullet('Dimensionamento hidrológico de bacias de decantação pelo método de Stokes, com tempo de detenção hidráulica adequado para retenção de partículas finas antes do vertimento.'),
 
-    h3('2. Plano de Mitigação de Emissões Atmosféricas e Poeira Fugitiva'),
+    h3('2. Plano de mitigação de emissões atmosféricas e poeira fugitiva'),
     p('Controle de material particulado (PTS e PM10) gerado pelo tráfego de caminhões fora-de-estrada e britagem:'),
     bullet('Aspersão automatizada de vias de transporte de minério com água ou aditivos químicos supressores de poeira.'),
     bullet('Enclausuramento de correias transportadoras, silos e britadores com instalação de filtros de manga e lavadores de gases.'),
 
-    h3('3. Plano de Monitoramento Sismográfico e Desmontes com Explosivos'),
+    h3('3. Plano de monitoramento sismográfico e desmontes com explosivos'),
     p('Segurança estrutural em lavras que realizam detonações com explosivos civis:'),
     bullet('Monitoramento com sismógrafos triaxiais de engenharia medindo a Velocidade de Partícula de Pico (VPP) e sobrepressão acústica (ruído) em atendimento estrito à norma ABNT NBR 9653.'),
     bullet('Zoneamento de segurança perimetral para resguardar residências e comunidades vizinhas.'),
 
-    h3('4. Projeto de Estabilidade de Pilhas de Estéril e Bota-Foras'),
+    h3('4. Projeto de estabilidade de pilhas de estéril e bota-foras'),
     p('Estabilidade geotécnica permanente de depósitos de materiais não aproveitáveis:'),
     bullet('Dimensionamento de bermas e banquetas intermediárias com inclinações estáveis.'),
     bullet('Sistemas de drenagem interna de fundo com drenos de brita e geomantas para impedir liquefação por excesso de água.'),
 
     callout('warning', 'A armadilha dos estudos copiados de outras jazidas', 'O corpo técnico do INEMA identifica com facilidade parâmetros hidrológicos e litológicos genéricos não compatíveis com a bacia hidrográfica do projeto. Estudos rejeitados retornam com exigências técnicas que paralisam o processo por mais de 12 meses no SEIA.'),
 
-    h2('Articulação com a Renovação da Licença de Operação (LO)'),
+    h2('Articulação com a renovação da Licença de Operação (LO)'),
     pLink([
       { text: 'A eficácia dos programas executados durante a vigência do PCA será auditada na concessão e posterior ' },
       { text: 'renovação da Licença de Operação (LO) no INEMA', link: '/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema' },
@@ -298,7 +298,7 @@ export const POST_17 = {
       { text: ', que checa o histórico operacional das bacias e filtros instalados.' },
     ]),
 
-    h2('Como a Consultoria Anjos Brandão Garante a Emissão da sua LI'),
+    h2('Como a consultoria Anjos Brandão garante a emissão da sua LI'),
     pLink([
       { text: 'A equipe multidisciplinar da ' },
       { text: 'Anjos Brandão Soluções Ambientais', link: '/#contato' },
@@ -309,7 +309,7 @@ export const POST_17 = {
       { text: ' e garanta sua licença no prazo contratual.' },
     ]),
 
-    h2('Perguntas Frequentes sobre RCA e PCA no INEMA (FAQ)'),
+    h2('Perguntas frequentes sobre RCA e PCA no INEMA (FAQ)'),
     h3('Qualquer atividade de mineração exige EIA/RIMA ou o RCA é suficiente?'),
     p('Nem toda mineração exige EIA/RIMA. Jazidas de pequeno e médio porte, lavras a céu aberto de agregados para construção civil (areia, cascalho e brita) ou rochas ornamentais são licenciadas habitualmente mediante RCA e PCA, economizando tempo e recursos substanciais em relação ao rito do EIA/RIMA.'),
     h3('Quanto tempo leva para o INEMA analisar e aprovar um PCA de mineração?'),

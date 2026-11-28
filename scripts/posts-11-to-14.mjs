@@ -5,7 +5,7 @@ import { p, h2, h3, bullet, callout, pLink, DEFAULT_AUTHOR } from './enrich-help
 // ============================================================================
 export const POST_11 = {
   _id: 'post-11',
-  title: 'Licenciamento Ambiental de Parques Solares e Eólicos na Bahia: Ritos e Exigências do INEMA',
+  title: 'Licenciamento ambiental de parques solares e eólicos na Bahia: ritos e exigências do INEMA',
   slug: 'licenciamento-ambiental-energia-solar-eolica-bahia',
   excerpt: 'Guia prático do licenciamento de parques solares e eólicos na Bahia. Conheça as etapas no SEIA, estudos bióticos e evite atrasos. Fale conosco.',
   publishedAt: '2026-09-02T10:00:00Z',
@@ -28,7 +28,7 @@ export const POST_11 = {
       { text: ' para conhecer todas as etapas regulatórias estaduais.' },
     ]),
 
-    h2('Como Funciona o Licenciamento de Energias Renováveis na Bahia?'),
+    h2('Como funciona o licenciamento de energias renováveis na Bahia?'),
     p('O licenciamento de parques solares e eólicos no INEMA é o processo administrativo que autoriza a localização, implantação e operação de usinas geradoras, subestações e linhas de transmissão, avaliando impactos na Caatinga e Cerrado, supressão vegetal e rotas de fauna com condicionantes no SEIA.'),
     pLink([
       { text: 'A disciplina legal é regida pela Lei Estadual nº 10.431/2006, pelo Decreto Estadual nº 14.024/2012 e por resoluções específicas do Conselho Estadual do Meio Ambiente (CEPRAM), em consonância com as Resoluções CONAMA nº 237/1997 e 462/2014 (específica para energia eólica terrestre). Todo o processo tramita obrigatoriamente pelo sistema SEIA, exigindo prévia ' },
@@ -36,32 +36,32 @@ export const POST_11 = {
       { text: ' para a limpeza dos módulos geradores.' },
     ]),
 
-    callout('legal', 'Resolução CONAMA 462/2014 para Complexos Eólicos', 'Empreendimentos eólicos em áreas de baixo impacto ambiental podem tramitar mediante Relatório Ambiental Simplificado (RAS). Entretanto, usinas localizadas em áreas de preservação, zonas de pouso de aves migratórias ou ecossistemas dunares exigem obrigatoriamente EIA/RIMA completo com audiências públicas.'),
+    callout('legal', 'Resolução CONAMA 462/2014 para complexos eólicos', 'Empreendimentos eólicos em áreas de baixo impacto ambiental podem tramitar mediante Relatório Ambiental Simplificado (RAS). Entretanto, usinas localizadas em áreas de preservação, zonas de pouso de aves migratórias ou ecossistemas dunares exigem obrigatoriamente EIA/RIMA completo com audiências públicas.'),
 
-    h2('Ritos Processuais: Do Estudo Prévio à Licença de Operação'),
+    h2('Ritos processuais: do estudo prévio à Licença de Operação'),
     p('O ciclo de licenciamento de um parque renovável na Bahia costuma se estruturar em três etapas sucessivas:'),
 
-    h3('1. Licença Prévia (LP): Viabilidade Locacional e Estudos Bióticos'),
+    h3('1. Licença Prévia (LP): viabilidade locacional e estudos bióticos'),
     p('Momento de atestar que a poligonal do complexo energético não interfere em Unidades de Conservação de Proteção Integral ou terras quilombolas e indígenas:'),
-    bullet('Estudos de Avifauna e Quirópteros: Campanhas contínuas de 12 meses (abrangendo período de seca e período chuvoso) com pontos de escuta, redes de neblina e detectores de ultrassom bioacústico.'),
-    bullet('Zoneamento de Risco de Colisão: Modelagem da trajetória de voo de aves migratórias em relação ao raio de giro das pás dos aerogeradores.'),
-    bullet('Efeito Lago Fotovoltaico (Lake Effect): Avaliação da atração de aves aquáticas e insetos sobre as placas solares fotovoltaicas brilhantes em áreas áridas.'),
+    bullet('Estudos de avifauna e quirópteros: Campanhas contínuas de 12 meses (abrangendo período de seca e período chuvoso) com pontos de escuta, redes de neblina e detectores de ultrassom bioacústico.'),
+    bullet('Zoneamento de risco de colisão: Modelagem da trajetória de voo de aves migratórias em relação ao raio de giro das pás dos aerogeradores.'),
+    bullet('Efeito lago fotovoltaico (lake effect): Avaliação da atração de aves aquáticas e insetos sobre as placas solares fotovoltaicas brilhantes em áreas áridas.'),
 
-    h3('2. Licença de Instalação (LI): Liberação dos Canteiros e Praças de Montagem'),
+    h3('2. Licença de Instalação (LI): liberação dos canteiros e praças de montagem'),
     p('A concessão da LI autoriza o início das obras de terraplenagem, abertura de estradas de serviço, fundações de concreto armado e montagem eletromecânica:'),
     bullet('Apresentação do Plano de Controle Ambiental (PCA) detalhando drenagem perimetral e controle de erosão.'),
     bullet('Aprovação do Plano de Supressão e Salvamento de Germoplasma Florestal no INEMA.'),
     bullet('Mobilização da equipe de biólogos de campo para resgate e afugentamento prévio da fauna silvestre.'),
 
-    h3('3. Licença de Operação (LO): Liberação para Geração e Injeção no SIN'),
+    h3('3. Licença de Operação (LO): liberação para geração e injeção no SIN'),
     p('Autorização concedida após vistoria dos técnicos do INEMA para constatar o cumprimento das condicionantes de engenharia:'),
     bullet('Instalação de sinalizadores noturnos e sistemas de parada automática (curtailment) de aerogeradores durante a passagem de bandos de aves migratórias.'),
     bullet('Comprovação da recuperação e revegetação das áreas temporárias de canteiro, jazidas de empréstimo e bota-foras.'),
     bullet('Protocolo dos contratos de destinação e reciclagem de resíduos sólidos industriais gerados na montagem.'),
 
-    callout('warning', 'O Risco das Linhas de Transmissão de Conexão', 'Muitos desenvolvedores licenciam o parque e esquecem que a linha de transmissão de alta tensão e a subestação de conexão demandam processos ambientais próprios, cujo atraso inviabiliza o escoamento da energia gerada.'),
+    callout('warning', 'O risco das linhas de transmissão de conexão', 'Muitos desenvolvedores licenciam o parque e esquecem que a linha de transmissão de alta tensão e a subestação de conexão demandam processos ambientais próprios, cujo atraso inviabiliza o escoamento da energia gerada.'),
 
-    h2('Estudos Ambientais Específicos Exigidos pelo INEMA'),
+    h2('Estudos ambientais específicos exigidos pelo INEMA'),
     pLink([
       { text: 'A aprovação célere no SEIA depende da consistência metodológica dos laudos protocolados. Os estudos do meio biótico devem ser articulados com levantamentos fitossociológicos apurados durante o ' },
       { text: 'inventário florestal em larga escala', link: '/inventario-florestal' },
@@ -73,13 +73,13 @@ export const POST_11 = {
       { text: ' é primordial para dimensionar desviadores de voo e prever protocolos de emergência para resgate de animais peçonhentos durante as escavações de fundação das torres.' },
     ]),
 
-    h2('Impactos Socioeconômicos e Gestão Fundiária no Semiárido'),
+    h2('Impactos socioeconômicos e gestão fundiária no semiárido'),
     p('A implantação de parques no sertão baiano envolve extensas áreas arrendadas de pequenos posseiros e comunidades tradicionais:'),
     bullet('Audiências públicas e oficinas participativas para esclarecer impactos sonoros, poeira e geração de empregos locais.'),
     bullet('Planos de convivência e compensação social alinhados às diretrizes do Banco Mundial e IFC (International Finance Corporation).'),
     bullet('Programas de educação ambiental direcionados a operadores de canteiro e comunidades circunvizinhas.'),
 
-    h2('Por Que a Consultoria Anjos Brandão É Parceria Estratégica'),
+    h2('Por que a consultoria Anjos Brandão é parceria estratégica'),
     pLink([
       { text: 'Com sede em Salvador e ampla presença operacional em todo o interior baiano, a ' },
       { text: 'Anjos Brandão Soluções Ambientais', link: '/#contato' },
@@ -90,7 +90,7 @@ export const POST_11 = {
       { text: ' para garantir a viabilidade do seu cronograma de geração.' },
     ]),
 
-    h2('Perguntas Frequentes sobre Licenciamento Solar e Eólico (FAQ)'),
+    h2('Perguntas frequentes sobre licenciamento solar e eólico (FAQ)'),
     h3('Qual a antecedência recomendada para iniciar os estudos de fauna antes de leilões de energia?'),
     p('Recomenda-se iniciar os estudos de avifauna e quirópteros com no mínimo 12 a 18 meses de antecedência, cobrindo integralmente os ciclos sazonais de seca e chuva exigidos pelo termo de referência do INEMA.'),
     h3('Parques solares fotovoltaicos precisam de audiência pública na Bahia?'),
@@ -119,7 +119,7 @@ export const POST_11 = {
 // ============================================================================
 export const POST_12 = {
   _id: 'post-12',
-  title: 'Inventário Florestal Contínuo e Manejo: Redução de Custos de Compensação',
+  title: 'Inventário florestal contínuo e manejo: redução de custos de compensação',
   slug: 'inventario-florestal-continuo-manejo-reducao-custos',
   excerpt: 'Saiba como o inventário florestal contínuo otimiza o traçado de obras, reduz taxas de corte e custos de compensação no INEMA. Fale com especialistas.',
   publishedAt: '2026-09-05T10:00:00Z',
@@ -142,7 +142,7 @@ export const POST_12 = {
       { text: ' para estruturar as medições de campo com precisão geodésica.' },
     ]),
 
-    h2('O Que É Inventário Florestal Contínuo e Qual sua Vantagem Financeira?'),
+    h2('O que é inventário florestal contínuo e qual sua vantagem financeira?'),
     p('O inventário florestal contínuo é o método estatístico de mensuração periódica de parcelas florestais fixas e permanentes ao longo do tempo, quantificando o incremento volumétrico de biomassa, a fixação de carbono e a regeneração natural de ecossistemas florestais na Bahia.'),
     pLink([
       { text: 'No âmbito do INEMA, as regras de reposição florestal e emissão da ' },
@@ -150,43 +150,43 @@ export const POST_12 = {
       { text: ' são balizadas pelo volume de madeira líquida aferido e pelo enquadramento fitossociológico dos estratos florestais. Quanto mais apurada for a base de dados do inventário, menores são as margens de erro de superdimensionamento de compensações cobradas nos Termos de Compromisso de Compensação Florestal (TCCF).' },
     ]),
 
-    callout('legal', 'Estágios Sucessionais e a Lei da Mata Atlântica', 'A supressão de vegetação em estágio avançado de regeneração primária na Mata Atlântica é expressamente vedada por lei para a maioria das atividades privadas, sendo admitida apenas em casos excepcionais de utilidade pública com compensação na proporção mínima de até 1:3.'),
+    callout('legal', 'Estágios sucessionais e a Lei da Mata Atlântica', 'A supressão de vegetação em estágio avançado de regeneração primária na Mata Atlântica é expressamente vedada por lei para a maioria das atividades privadas, sendo admitida apenas em casos excepcionais de utilidade pública com compensação na proporção mínima de até 1:3.'),
 
-    h2('Metodologia Estatística e Amostragem de Precisão em Campo'),
+    h2('Metodologia estatística e amostragem de precisão em campo'),
     p('A consistência científica do inventário contínuo decorre do rigor em todas as fases da coleta de dados:'),
 
-    h3('1. Demarcação e Georreferenciamento de Parcelas Permanentes'),
+    h3('1. Demarcação e georreferenciamento de parcelas permanentes'),
     p('Instalação de unidades amostrais padronizadas distribuídas estrategicamente na paisagem florestal:'),
     bullet('Dimensões das parcelas: Parcelas retangulares ou circulares de 500 a 1.000 m², demarcadas com estacas de PVC georreferenciadas via GPS RTK geodésico de alta precisão.'),
     bullet('Identificação individual das árvores: Todas as árvores com DAP (Diâmetro à Altura do Peito, medido a 1,30 m do solo) superior a 5 ou 10 cm recebem plaquetas de alumínio numeradas.'),
     bullet('Ponto de medição fixo: Marcação com tinta indelével no fuste no ponto exato da fita diamétrica para evitar distorções nas remedições subsequentes.'),
 
-    h3('2. Parâmetros Biométricos e Fitossociológicos Aferidos'),
+    h3('2. Parâmetros biométricos e fitossociológicos aferidos'),
     p('Em cada campanha anual ou bienal, os engenheiros florestais registram parâmetros fundamentais:'),
-    bullet('Incremento Médio Anual (IMA): Variação real do volume de madeira e biomassa por hectare ao ano.'),
-    bullet('Taxa de Ingresso: Número de novos indivíduos jovens que atingiram o diâmetro mínimo de inclusão na parcela.'),
-    bullet('Mortalidade Natural e Senescência: Árvores tombadas por ventos ou mortas por causas naturais, calibrando o cálculo de biomassa acumulada.'),
-    bullet('Riqueza e Diversidade Florística: Cálculo dos Índices de Shannon-Wiener e Equabilidade de Pielou.'),
+    bullet('Incremento médio anual (IMA): Variação real do volume de madeira e biomassa por hectare ao ano.'),
+    bullet('Taxa de ingresso: Número de novos indivíduos jovens que atingiram o diâmetro mínimo de inclusão na parcela.'),
+    bullet('Mortalidade natural e senescência: Árvores tombadas por ventos ou mortas por causas naturais, calibrando o cálculo de biomassa acumulada.'),
+    bullet('Riqueza e diversidade florística: Cálculo dos Índices de Shannon-Wiener e Equabilidade de Pielou.'),
 
-    callout('tip', 'Integração de Tecnologia LiDAR e Drones', 'O uso combinado de varredura laser LiDAR aerotransportada com parcelas terrestres permanentes reduz o tempo de campo em até 70% e eleva a precisão volumétrica para mais de 95%.'),
+    callout('tip', 'Integração de tecnologia LiDAR e drones', 'O uso combinado de varredura laser LiDAR aerotransportada com parcelas terrestres permanentes reduz o tempo de campo em até 70% e eleva a precisão volumétrica para mais de 95%.'),
 
-    h2('Como o Inventário Contínuo Reduz Custos de Obras na Prática'),
+    h2('Como o inventário contínuo reduz custos de obras na prática'),
     p('A utilização proativa dos dados de inventário florestal gera economia direta para as companhias:'),
     bullet('Ajuste fino de traçado em rodovias, dutos e linhas elétricas: Deslocar o eixo da obra em meros 30 ou 50 metros pode livrar um maciço arbóreo classificado como estágio médio/avançado, substituindo uma compensação cara por corte em área degradada.'),
     bullet('Cálculo exato de volume de lenha e toras: Prevenção de recolhimento de taxas florestais excessivas calculadas com base em tabelas teóricas genéricas do órgão ambiental.'),
-    bullet('Modelagem Hipsométrica e Volumétrica Calibrada: Aplicação de equações alométricas validadas para a flora regional baiana (como os modelos de Spurr e Schumacher-Hall), evitando distorções volumétricas que inflacionam o cálculo de reposição florestal.'),
+    bullet('Modelagem hipsométrica e volumétrica calibrada: Aplicação de equações alométricas validadas para a flora regional baiana (como os modelos de Spurr e Schumacher-Hall), evitando distorções volumétricas que inflacionam o cálculo de reposição florestal.'),
     bullet('Redução de custos de manutenção de PRAD: Uso das taxas reais de crescimento para validar o cumprimento de metas de revegetação perante o INEMA sem necessidade de replantios excedentes.'),
 
     p('O monitoramento anual do banco de dados permite ainda planejar os cortes comerciais de madeira e a destinação de biomassa energética para olarias e caldeiras industriais, transformando o que seria entulho vegetal em receita operacional para o empreendimento.'),
 
-    h2('Conexão com Projetos de Crédito de Carbono e Restauração'),
+    h2('Conexão com projetos de crédito de carbono e restauração'),
     pLink([
       { text: 'As parcelas permanentes de inventário contínuo constituem a base científica para auditorias de projetos de crédito de carbono (Mercado Voluntário e REDD+). Aliadas às metodologias de ' },
       { text: 'resgate de germoplasma e flora nativa', link: '/blog/resgate-de-germoplasma-flora-nativa-prad-inema' },
       { text: ', a floresta em crescimento passa a ser valorada como ativo patrimonial no balanço corporativo.' },
     ]),
 
-    h2('Por Que Confiar o Inventário Florestal à Anjos Brandão'),
+    h2('Por que confiar o inventário florestal à Anjos Brandão'),
     pLink([
       { text: 'A equipe de engenharia florestal da ' },
       { text: 'Anjos Brandão Soluções Ambientais', link: '/#contato' },
@@ -195,7 +195,7 @@ export const POST_12 = {
       { text: ' para garantir tranquilidade jurídica ao seu projeto.' },
     ]),
 
-    h2('Perguntas Frequentes sobre Inventário Florestal Contínuo (FAQ)'),
+    h2('Perguntas frequentes sobre inventário florestal contínuo (FAQ)'),
     h3('Qual a periodicidade ideal para realizar a remedição das parcelas florestais?'),
     p('Recomenda-se um intervalo de 1 a 2 anos entre cada medição. Em florestas tropicais de rápido crescimento ou áreas em fase inicial de restauração de PRAD, medições anuais são recomendadas para registrar o vigor da regeneração.'),
     h3('É obrigatório manter as placas de numeração nas árvores para sempre?'),
@@ -226,7 +226,7 @@ export const POST_12 = {
 // ============================================================================
 export const POST_13 = {
   _id: 'post-13',
-  title: 'Economia Circular e PGRS na Indústria Química e Pesada: Guia Prático',
+  title: 'Economia circular e PGRS na indústria química e pesada: guia prático',
   slug: 'economia-circular-pgrs-industria-pesada-quimica',
   excerpt: 'Aprenda como aplicar a economia circular e otimizar o PGRS na indústria química e pesada, transformando resíduos industriais em ativos na Bahia.',
   publishedAt: '2026-09-08T10:00:00Z',
@@ -249,7 +249,7 @@ export const POST_13 = {
       { text: ' para reestruturar as centrais de resíduos da sua planta industrial.' },
     ]),
 
-    h2('O Que É Economia Circular na Indústria Química e Pesada?'),
+    h2('O que é economia circular na indústria química e pesada?'),
     p('A economia circular industrial é o sistema de produção que visa eliminar a geração de resíduos e poluição na fonte, mantendo produtos, subprodutos químicos e materiais em ciclos contínuos de uso, reciclagem e valorização energética no Polo de Camaçari e indústrias da Bahia.'),
     pLink([
       { text: 'No plano legal, a circularidade decorre dos princípios da Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010), do Decreto Federal nº 10.936/2022 e das portarias de controle ambiental do INEMA. Todo o fluxo de transferência de subprodutos deve estar registrado no sistema do ' },
@@ -257,29 +257,29 @@ export const POST_13 = {
       { text: ', assegurando total rastreabilidade jurídica.' },
     ]),
 
-    callout('legal', 'Hierarquia Mandatória da PNRS', 'O Artigo 9º da Lei nº 12.305/2010 impõe ordem de prioridade inegociável na gestão de resíduos: não geração, redução, reutilização, reciclagem, tratamento e, somente por fim, disposição final ambientalmente adequada de rejeitos em aterros.'),
+    callout('legal', 'Hierarquia mandatória da PNRS', 'O Artigo 9º da Lei nº 12.305/2010 impõe ordem de prioridade inegociável na gestão de resíduos: não geração, redução, reutilização, reciclagem, tratamento e, somente por fim, disposição final ambientalmente adequada de rejeitos em aterros.'),
 
-    h2('Rotas Tecnológicas de Valorização de Subprodutos Industriais'),
+    h2('Rotas tecnológicas de valorização de subprodutos industriais'),
     p('A indústria química e metalomecânica baiana dispõe de rotas avançadas para converter custos em receitas:'),
 
-    h3('1. Coprocessamento em Fornos de Cimento (Clínquer)'),
+    h3('1. Coprocessamento em fornos de cimento (clínquer)'),
     p('Destinação térmica de alto rendimento para resíduos de alto poder calorífico:'),
     bullet('Materiais elegíveis: Borras oleosas de refino, resinas fenólicas, borrachas vulcanizadas, solventes residuais e tintas secas.'),
     bullet('Vantagem ecológica: Substituição do coque de petróleo fóssil pelo resíduo, destruição completa de compostos orgânicos voláteis (temperaturas > 1.450 °C) e incorporação mineral das cinzas à matriz do cimento sem geração de passivo residual.'),
 
-    h3('2. Regeneração de Solventes e Óleos Usados'),
+    h3('2. Regeneração de solventes e óleos usados'),
     p('Processamento físico-químico de purificação em circuito fechado:'),
     bullet('Destilação fracionada de solventes clorados e aromáticos utilizados em limpezas de reatores e tanques.'),
     bullet('Refino de óleos lubrificantes industriais usados (OLUC), retornando às especificações de óleos básicos de primeiro refino em atendimento à Resolução CONAMA nº 362/2005.'),
 
-    h3('3. Valorização de Escórias, Catalisadores e Cinzas de Caldeira'),
+    h3('3. Valorização de escórias, catalisadores e cinzas de caldeira'),
     p('Reincorporação de resíduos inorgânicos na cadeia da construção civil e cerâmica pesada:'),
     bullet('Escórias siderúrgicas e de fundição aplicadas como agregados para pavimentação asfáltica e bases de concreto ecológico.'),
     bullet('Recuperação hidrometalúrgica de metais nobres (níquel, cobalto, molibdênio e platina) presentes em catalisadores químicos exaustos.'),
 
     callout('warning', 'A armadilha da descaracterização ilegal', 'Transformar um resíduo perigoso Classe I em subproduto exige aprovação formal do processo tecnológico no INEMA. A venda ou doação sem o laudo de desclassificação constitui crime ambiental sujeito a apreensão de cargas e multas severas.'),
 
-    h2('Reestruturação de Pátios de Resíduos e Centrais de Triagem'),
+    h2('Reestruturação de pátios de resíduos e centrais de triagem'),
     p('Para operacionalizar a circularidade, a planta industrial deve padronizar seus pátios de armazenagem temporária:'),
     bullet('Pisos impermeabilizados com geomembrana de PEAD e concreto polido resistente ao ataque químico de ácidos e bases.'),
     bullet('Bacias de contenção perimetrais com capacidade estipulada pela norma ABNT NBR 12.235 (110% do volume do maior tanque armazenado).'),
@@ -288,14 +288,14 @@ export const POST_13 = {
 
     p('A celebração de contratos de simbiose industrial entre plantas vizinhas no Polo de Camaçari exige auditorias técnicas prévias nas instalações receptoras. A empresa geradora deve certificar-se de que o parceiro possui Licença de Operação (LO) válida com escopo expressamente compatível para processamento daquele tipo de subproduto.'),
 
-    h2('Metodologia Aterro Zero (Zero Waste to Landfill) na Bahia'),
+    h2('Metodologia aterro zero (zero waste to landfill) na Bahia'),
     pLink([
       { text: 'A meta de "Aterro Zero" consiste em desviar mais de 98% dos resíduos gerados das valas de aterros sanitários e industriais. Aliando auditorias de processo a programas de ' },
       { text: 'logística reversa e declaração de DMR no SINIR', link: '/blog/logistica-reversa-dmr-sinir-residuos-bahia' },
       { text: ', a empresa reduz em até 40% seus custos logísticos anuais e atrai investimentos de fundos focados em economia descarbonizada.' },
     ]),
 
-    h2('Assessoria em Engenharia de Resíduos da Anjos Brandão'),
+    h2('Assessoria em engenharia de resíduos da Anjos Brandão'),
     pLink([
       { text: 'A equipe técnica da ' },
       { text: 'Anjos Brandão Soluções Ambientais', link: '/#contato' },
@@ -304,7 +304,7 @@ export const POST_13 = {
       { text: ' para transformar seu passivo em vantagem competitiva.' },
     ]),
 
-    h2('Perguntas Frequentes sobre Economia Circular na Indústria (FAQ)'),
+    h2('Perguntas frequentes sobre economia circular na indústria (FAQ)'),
     h3('Qual a diferença prática entre reciclagem convencional e economia circular?'),
     p('A reciclagem atua no final da cadeia ("end-of-pipe"), tentando reaproveitar o resíduo após ele ter sido gerado. A economia circular atua desde o ecodesign do produto e da rota química, repensando os processos produtivos para que nenhum resíduo seja gerado ou para que todo subproduto tenha aplicação industrial pré-definida.'),
     h3('O coprocessamento pode ser realizado com qualquer resíduo perigoso?'),
@@ -335,7 +335,7 @@ export const POST_13 = {
 // ============================================================================
 export const POST_14 = {
   _id: 'post-14',
-  title: 'Corredores Ecológicos em Loteamentos: Guia Urbanismo Verde',
+  title: 'Corredores ecológicos em loteamentos: guia urbanismo verde',
   slug: 'corredores-ecologicos-planejamento-loteamentos-residenciais',
   excerpt: 'Veja como o projeto de corredores ecológicos em loteamentos acelera a aprovação ambiental no INEMA e valoriza o empreendimento. Fale com a equipe.',
   publishedAt: '2026-09-10T10:00:00Z',
@@ -358,7 +358,7 @@ export const POST_14 = {
       { text: ' analisa as restrições florestais e hídricas da gleba antes do fechamento do contrato de compra e venda.' },
     ]),
 
-    h2('O Que São Corredores Ecológicos em Empreendimentos Urbanos?'),
+    h2('O que são corredores ecológicos em empreendimentos urbanos?'),
     p('Corredores ecológicos em loteamentos são faixas contínuas de vegetação preservada ou restaurada que interligam Áreas de Preservação Permanente (APPs), nascentes e fragmentos florestais urbanos, permitindo o trânsito da fauna nativa e integrando drenagem verde à malha viária na Bahia.'),
     pLink([
       { text: 'O desenho de corredores verdes é normatizado pela Lei Federal de Parcelamento do Solo Urbano (Lei nº 6.766/1979), pelo Código Florestal Brasileiro (Lei nº 12.651/2012) e pelas diretrizes urbanísticas municipais e do INEMA. A preservação contínua de maciços florestais elimina a necessidade de supressões traumáticas e simplifica as condicionantes do ' },
@@ -366,46 +366,46 @@ export const POST_14 = {
       { text: '.' },
     ]),
 
-    callout('legal', 'Percentual de Áreas Verdes Públicas e Protegidas', 'A legislação urbana exige destinação percentual de áreas públicas para lazer e conservação. Integrar essas áreas institucionais ao longo das APPs hídricas maximiza a contiguidade ecológica sem subtrair área útil de lotes privativos vendáveis.'),
+    callout('legal', 'Percentual de áreas verdes públicas e protegidas', 'A legislação urbana exige destinação percentual de áreas públicas para lazer e conservação. Integrar essas áreas institucionais ao longo das APPs hídricas maximiza a contiguidade ecológica sem subtrair área útil de lotes privativos vendáveis.'),
 
-    h2('Engenharia de Conectividade da Paisagem no Masterplan'),
+    h2('Engenharia de conectividade da paisagem no masterplan'),
     p('Para que o corredor ecológico funcione como um ecossistema vivo e não apenas como um desenho estético em planta, o masterplan deve incorporar soluções técnicas refinadas:'),
 
-    h3('1. Largura Mínima e Efeito de Borda'),
+    h3('1. Largura mínima e efeito de borda'),
     p('Faixas de vegetação excessivamente estreitas sofrem dessecação solar e invasão de gramíneas exóticas:'),
     bullet('Dimensão funcional: Recomenda-se largura útil contínua de no mínimo 30 a 50 metros para permitir que pequenos mamíferos e aves de sub-bosque transitem sem expor-se ao estresse urbano.'),
     bullet('Zonas de amortecimento: Plantio de espécies arbustivas nativas nas bordas do corredor para filtrar o ruído e a iluminação noturna das vias internas do condomínio.'),
 
-    h3('2. Drenagem Sustentável com Nature-based Solutions (NbS)'),
+    h3('2. Drenagem sustentável com nature-based solutions (NbS)'),
     p('Substituição de galerias de concreto armado e bueiros profundos por sistemas de bioengenharia hídrica:'),
-    bullet('Biovaletas e Jardins de Chuva: Canaletas sinuosas vegetadas que dissipam a velocidade do escoamento pluvial, retêm sedimentos e favorecem a recarga controlada do lençol freático.'),
-    bullet('Bacias de Detenção Paisagísticas: Lagoas artificiais integradas ao parque linear do loteamento que funcionam como amortecedores de cheias torrenciais, servindo como pontos de lazer contemplativo e refúgio de avifauna aquática.'),
+    bullet('Biovaletas e jardins de chuva: Canaletas sinuosas vegetadas que dissipam a velocidade do escoamento pluvial, retêm sedimentos e favorecem a recarga controlada do lençol freático.'),
+    bullet('Bacias de detenção paisagísticas: Lagoas artificiais integradas ao parque linear do loteamento que funcionam como amortecedores de cheias torrenciais, servindo como pontos de lazer contemplativo e refúgio de avifauna aquática.'),
 
-    h3('3. Passagens Seguras de Fauna nas Vias Internas'),
+    h3('3. Passagens seguras de fauna nas vias internas'),
     p('Evitar que a malha viária do condomínio se transforme em armadilha de atropelamento para animais:'),
     bullet('Pequenos túneis inferiores secos sob as vias que cruzam o corredor ecológico.'),
     bullet('Passarelas suspensas de corda interligando as copas das árvores para circulação de micos-estrelas e preguiças.'),
     bullet('Pavimentos intertravados drenantes com redutores de velocidade integrados (lombadas e travessias elevadas de pedestres).'),
 
-    callout('warning', 'O Erro Crítico do Isolamento de Fragmentos', 'Deixar fragmentos florestais isolados como "ilhas verdes" cercadas por asfalto condena a biodiversidade local à extinção local e gera acúmulo de biomassa seca com risco elevado de incêndios na estiagem.'),
+    callout('warning', 'O erro crítico do isolamento de fragmentos', 'Deixar fragmentos florestais isolados como "ilhas verdes" cercadas por asfalto condena a biodiversidade local à extinção local e gera acúmulo de biomassa seca com risco elevado de incêndios na estiagem.'),
 
-    h2('Valorização Comercial e Aprovação Célere perante Órgãos Ambientais'),
+    h2('Valorização comercial e aprovação célere perante órgãos ambientais'),
     pLink([
       { text: 'A presença de corredores ecológicos projetados por consultoria técnica qualificada agrega até 35% de valorização imobiliária ao metro quadrado dos lotes adjacentes. Além disso, a qualidade dos estudos de ' },
       { text: 'resgate de fauna e flora no canteiro de obras', link: '/resgate-fauna-flora' },
       { text: ' reduz em mais de 50% o tempo de emissão das licenças municipais e do INEMA, evitando audiências conturbadas e questionamentos do Ministério Público.' },
     ]),
 
-    h2('Convivência e Gestão Ambiental Pós-Ocupação'),
+    h2('Convivência e gestão ambiental pós-ocupação'),
     p('A consolidação do urbanismo verde depende da sensibilização contínua dos futuros moradores:'),
     bullet('Regulamento interno condominial com diretrizes claras de cercamento vazado (telas vivas) para permitir circulação de fauna de solo sem muros cegos de alvenaria.'),
     bullet('Trilhas ecológicas interpretativas com sinalização botânica das árvores nativas preservadas durante o inventário florestal.'),
-    bullet('Seleção de Espécies Nativas Funcionais: Plantio de mudas de Pau-Brasil, Ipês, Ingás, Oitis e Palmeiras Juçara ao longo dos passeios e áreas comuns para fornecer abrigo e frutos a pássaros e saguis.'),
+    bullet('Seleção de espécies nativas funcionais: Plantio de mudas de Pau-Brasil, Ipês, Ingás, Oitis e Palmeiras Juçara ao longo dos passeios e áreas comuns para fornecer abrigo e frutos a pássaros e saguis.'),
     bullet('Iluminação condominial com tecnologia "Dark Sky" (luminárias LED voltadas exclusivamente para baixo) para mitigar a poluição luminosa noturna sobre a fauna.'),
 
     p('O plano de convivência ecológica deve contemplar palestras periódicas de educação ambiental para equipes de jardinagem, portaria e moradores, estabelecendo protocolos imediatos de resgate veterinário caso animais silvestres entrem em áreas privativas de residências.'),
 
-    h2('Projete seu Loteamento Sustentável com a Anjos Brandão'),
+    h2('Projete seu loteamento sustentável com a Anjos Brandão'),
     pLink([
       { text: 'A ' },
       { text: 'Anjos Brandão Soluções Ambientais', link: '/#contato' },
@@ -414,7 +414,7 @@ export const POST_14 = {
       { text: ' e transforme seu loteamento em um marco de sustentabilidade na Bahia.' },
     ]),
 
-    h2('Perguntas Frequentes sobre Corredores Ecológicos Urbanos (FAQ)'),
+    h2('Perguntas frequentes sobre corredores ecológicos urbanos (FAQ)'),
     h3('Áreas de Preservação Permanente (APP) podem ser computadas no corredor ecológico?'),
     p('Sim, com certeza. As faixas marginais de rios, córregos e lagoas (APPs) são os eixos naturais ideais para a estruturação de corredores ecológicos contínuos, integrando-se às áreas verdes institucionais exigidas pelo município.'),
     h3('Moradores podem utilizar o corredor ecológico para caminhadas e lazer?'),

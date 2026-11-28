@@ -5,7 +5,7 @@ import { p, h2, h3, bullet, callout, pLink, DEFAULT_AUTHOR } from './enrich-help
 // ==========================================
 export const POST_40 = {
   _id: 'post-40',
-  title: 'SEIA Fora do Ar de 7 de Dezembro a 4 de Janeiro: Prazos Suspensos, Licenças Prorrogadas e o que Protocolar Antes no INEMA',
+  title: 'SEIA fora do ar de 7 de dezembro a 4 de janeiro: prazos suspensos, licenças prorrogadas e o que protocolar antes no INEMA',
   slug: 'seia-suspenso-novo-seia-prazos-licencas-inema',
   excerpt: 'O INEMA suspende o SEIA e os prazos por 27 dias a partir de 7 de dezembro para implantar o Novo SEIA. Veja o que muda e o que protocolar antes da parada.',
   publishedAt: '2026-11-25T10:00:00Z',
@@ -28,7 +28,7 @@ export const POST_40 = {
       { text: 'O INEMA também publicou a página "Novo SEIA: notícias e orientações", em 12 de novembro, e uma página de perguntas e respostas sobre a migração. Em 23 de novembro, segundo a assessoria do INEMA, os servidores começaram o ciclo de capacitação para operar o novo sistema. Este artigo explica o que a suspensão alcança, o que fica de fora e o que uma empresa licenciada na Bahia deve resolver antes de 7 de dezembro.' },
     ]),
     callout('info', 'A Portaria INEMA nº 35.647/2026 em resumo', 'Art. 1º: suspensão dos prazos administrativos por 27 dias corridos, a partir de 7 de dezembro de 2026, incluídos os prazos de renovação de licença, licenciamento, outorga, autorizações e respostas a notificações. Retomada em 4 de janeiro de 2027, pelo período remanescente, considerado o tempo transcorrido até 6 de dezembro. A suspensão não alcança condicionantes de caráter permanente nem notificações que determinem medidas emergenciais ou imediatas. Art. 2º: licenças, outorgas e autorizações que expirarem durante a suspensão ficam prorrogadas até 4 de janeiro de 2027. Casos excepcionais são decididos pela Diretoria Geral do INEMA.'),
-    h2('O que Fica Indisponível Durante a Parada'),
+    h2('O que fica indisponível durante a parada'),
     pLink([
       { text: 'Segundo a página de perguntas e respostas do INEMA, durante a migração podem ficar indisponíveis a solicitação e o acompanhamento de processos, os requerimentos de licenciamento e de autorizações, os pedidos de outorga, as consultas e atualizações de cadastros e os serviços do CEFIR, o Cadastro Estadual Florestal de Imóveis Rurais. Na prática, quem precisar abrir um processo, juntar um documento, responder a uma notificação ou consultar o andamento de um pedido entre 7 de dezembro e 4 de janeiro não terá o sistema para isso.' },
     ]),
@@ -40,7 +40,7 @@ export const POST_40 = {
     pLink([
       { text: 'Até 24 de novembro, o INEMA não havia divulgado um canal alternativo específico para protocolos durante a parada. A orientação oficial é antecipar tudo o que depender do sistema.' },
     ]),
-    h2('O que a Suspensão de Prazos Alcança'),
+    h2('O que a suspensão de prazos alcança'),
     pLink([
       { text: 'Pelo § 1º do art. 1º da portaria, a suspensão vale para os prazos dos procedimentos de renovação de licença, licenciamento, outorga e autorizações e para as respostas a notificações expedidas nesses processos. Um prazo suspenso não recomeça do zero: a contagem para em 7 de dezembro e volta a correr em 4 de janeiro pelo número de dias que ainda faltava. Uma empresa notificada a apresentar complementação de informações em 30 dias, que já tenha usado 20 dias até 6 de dezembro, terá os 10 dias restantes a partir de 4 de janeiro.' },
     ]),
@@ -50,7 +50,7 @@ export const POST_40 = {
     pLink([
       { text: 'A prorrogação tem data certa para acabar. Uma licença que venceria em 20 de dezembro passa a valer até 4 de janeiro, e não mais do que isso, se não houver pedido de renovação em andamento. A partir de 5 de janeiro, a atividade estaria operando sem licença, o que configura infração administrativa e pode configurar o crime do art. 60 da Lei nº 9.605/1998, que pune quem faz funcionar estabelecimento potencialmente poluidor sem licença do órgão ambiental competente.' },
     ]),
-    h2('Renovação de Licença: a Regra dos 120 Dias Continua Valendo'),
+    h2('Renovação de licença: a regra dos 120 dias continua valendo'),
     pLink([
       { text: 'A Lei Complementar nº 140/2011, no art. 14, § 4º, determina que a renovação de licenças ambientais seja requerida com antecedência mínima de 120 dias da expiração do prazo de validade. Quando o pedido é feito dentro desse prazo, a licença fica automaticamente prorrogada até a manifestação definitiva do órgão ambiental. A portaria do INEMA não altera essa regra. Ela apenas protege as licenças que vencerem no período da parada, e por pouco tempo.' },
     ]),
@@ -61,7 +61,7 @@ export const POST_40 = {
       { text: 'outorga de captação no INEMA', link: '/blog/outorga-recursos-hidricos-inema-bahia-captacao' },
       { text: ' detalha o processo.' },
     ]),
-    h2('O que Resolver Antes de 7 de Dezembro'),
+    h2('O que resolver antes de 7 de dezembro'),
     pLink([
       { text: 'A lista abaixo reúne as providências que dependem do SEIA e que uma empresa licenciada na Bahia deve tomar nas duas semanas que antecedem a parada. Ela vale para indústrias, construtoras, empreendimentos de energia, mineração, agronegócio e loteamentos.' },
     ]),
@@ -77,14 +77,14 @@ export const POST_40 = {
       { text: 'inventário florestal e ASV', link: '/blog/inventario-florestal-asv-supressao-vegetal-segura' },
       { text: ' mostra o que é exigido para a supressão.' },
     ]),
-    h2('Condicionantes Continuam Obrigatórias'),
+    h2('Condicionantes continuam obrigatórias'),
     pLink([
       { text: 'O § 3º do art. 1º da portaria é expresso: a suspensão não alcança o cumprimento de condicionantes de caráter permanente nem os prazos de notificações que determinem medidas emergenciais ou imediatas de monitoramento, prevenção ou mitigação de impactos. As obrigações de operação da licença continuam: monitoramento de efluentes, controle de emissões, gerenciamento de resíduos, programas ambientais e demais condicionantes continuam sendo executados normalmente. O que pode mudar é apenas a forma de entregar ao órgão relatórios que seriam enviados pelo sistema durante a parada. A recomendação é manter os registros datados e enviar os relatórios assim que o Novo SEIA estiver disponível, ou antes de 7 de dezembro, quando possível.' },
     ]),
     pLink([
       { text: 'A Lei Estadual nº 10.431/2006, que institui a Política de Meio Ambiente da Bahia, e o Decreto Estadual nº 14.024/2012, que a regulamenta, sustentam as condicionantes das licenças emitidas pelo INEMA. O descumprimento de condicionante é infração autônoma, mesmo que nenhum dano ambiental tenha ocorrido, e a fiscalização não depende do sistema estar no ar.' },
     ]),
-    h2('Depois de 4 de Janeiro: Conferir a Migração'),
+    h2('Depois de 4 de janeiro: conferir a migração'),
     pLink([
       { text: 'Segundo o INEMA, o Novo SEIA foi organizado em 29 módulos e vai integrar serviços de licenciamento, fiscalização, recursos hídricos e cadastros, com ligação a outras plataformas do governo. Uma migração desse porte exige conferência. Assim que o sistema entrar em produção, a empresa deve acessar seus processos e confirmar se estão corretos os dados do empreendimento, os números dos processos, as licenças vigentes, as condicionantes e os prazos que voltaram a correr.' },
     ]),
@@ -98,7 +98,7 @@ export const POST_40 = {
       { text: 'guia do licenciamento ambiental no INEMA', link: '/blog/guia-licenciamento-ambiental-inema-bahia' },
       { text: ' resume as modalidades de licença e as etapas do processo na Bahia.' },
     ]),
-    h3('A Anjos Brandão Organiza o Seu Calendário Antes da Parada'),
+    h3('A Anjos Brandão organiza o seu calendário antes da parada'),
     pLink([
       { text: 'A equipe técnica da Anjos Brandão faz o levantamento das licenças, outorgas e cadastros da sua empresa, protocola renovações e respostas pendentes antes de 7 de dezembro e acompanha a migração dos processos para o Novo SEIA. ' },
       { text: 'Fale com a nossa equipe', link: '/#contato' },
@@ -125,7 +125,7 @@ export const POST_40 = {
 // ==========================================
 export const POST_41 = {
   _id: 'post-41',
-  title: 'Pesquisa Mineral Exige Licença Ambiental: a Liminar de Itarantim e o que o Alvará da ANM Não Autoriza',
+  title: 'Pesquisa mineral exige licença ambiental: a liminar de Itarantim e o que o alvará da ANM não autoriza',
   slug: 'pesquisa-mineral-licenca-ambiental-inema-itarantim',
   excerpt: 'A Justiça suspendeu pesquisa de terras raras sem licença ambiental em serras de Itarantim, na Bahia. Veja o que o alvará da ANM autoriza e o que exige licença.',
   publishedAt: '2026-11-25T10:00:00Z',
@@ -146,14 +146,14 @@ export const POST_41 = {
       { text: 'Segundo o Ministério Público, as atividades ocorriam nas serras de Mandim e Água Vermelha e nas regiões de Três Pontas, Palmeiras, Córgão e Jundiá, áreas transformadas em monumentos naturais pela Lei Municipal nº 010, de 28 de agosto de 2025, sem licença ambiental válida. O caso reúne três pontos que toda empresa de mineração precisa conferir antes de levar uma sonda a campo: a licença ambiental da pesquisa, as unidades de conservação na área e as restrições criadas por lei municipal.' },
     ]),
     callout('info', 'O que a liminar determinou, segundo o MPBA', 'Paralisação imediata de pesquisa, prospecção, intervenções e extração nas áreas. Retirada de máquinas, equipamentos e veículos em até 5 dias. Restabelecimento do fluxo natural dos cursos d’água afetados. Apresentação, em até 15 dias, de inventário georreferenciado das intervenções feitas desde 2023. Multa de R$ 50 mil por dia, por empresa, em caso de descumprimento. Trata-se de decisão liminar, sujeita a recurso.'),
-    h2('O Caso de Itarantim'),
+    h2('O caso de Itarantim'),
     pLink([
       { text: 'Na ação civil pública, o Ministério Público sustenta que os trabalhos ameaçavam nascentes e mananciais que abastecem Itarantim e cursos d’água da bacia do Rio Pardo, e que as empresas não atenderam a uma notificação municipal para suspender as atividades. A lei municipal que criou os monumentos naturais, segundo o MPBA, proíbe qualquer atividade de exploração mineral nessas áreas, inclusive pesquisa e prospecção. O jornal Brasil de Fato, em reportagem de 23 de novembro, informou que a decisão registra que as empresas não tinham licenciamento ambiental do INEMA e que o alvará de pesquisa da ANM não as dispensava de cumprir a legislação estadual e municipal.' },
     ]),
     pLink([
       { text: 'A decisão é provisória e o processo continua. O interesse do caso para as empresas não está no desfecho, mas no que ele mostra sobre a ordem das autorizações na mineração: título minerário, licença ambiental e respeito às restrições territoriais são exigências independentes, e a falta de qualquer uma delas permite que a atividade seja paralisada.' },
     ]),
-    h2('O que o Alvará de Pesquisa da ANM Autoriza'),
+    h2('O que o alvará de pesquisa da ANM autoriza'),
     pLink([
       { text: 'O Código de Mineração, Decreto-Lei nº 227/1967, define a pesquisa mineral como a execução dos trabalhos necessários à definição da jazida, à sua avaliação e à determinação da viabilidade do seu aproveitamento econômico. Esses trabalhos incluem levantamentos geológicos, geoquímicos e geofísicos, abertura de escavações, sondagens e ensaios de beneficiamento. A autorização de pesquisa, formalizada no alvará, é outorgada pela ANM e confere ao titular o direito de pesquisar a área para fins minerários.' },
     ]),
@@ -161,10 +161,10 @@ export const POST_41 = {
       { text: 'O alvará é um título minerário. Ele resolve a relação entre a empresa e a União, proprietária dos recursos minerais pelo art. 20, IX, da Constituição. Ele não avalia o impacto ambiental das sondagens, não autoriza supressão de vegetação, não concede direito de uso de água e não afasta restrições de uso do solo. Essas matérias são do órgão ambiental, do órgão gestor de recursos hídricos e do município.' },
     ]),
     bullet('Alvará de pesquisa: título emitido pela ANM que autoriza a pesquisa mineral na área requerida.'),
-    bullet('Guia de Utilização: autorização da ANM para extração de substâncias minerais antes da concessão de lavra, em caráter excepcional, observada a legislação ambiental, nos termos do art. 22, § 2º, do Código de Mineração.'),
+    bullet('Guia de utilização: autorização da ANM para extração de substâncias minerais antes da concessão de lavra, em caráter excepcional, observada a legislação ambiental, nos termos do art. 22, § 2º, do Código de Mineração.'),
     bullet('Licença ambiental: emitida pelo órgão ambiental competente, que na Bahia é, em regra, o INEMA, conforme a Lei Complementar nº 140/2011.'),
     bullet('Outorga e autorização de supressão: exigidas quando a campanha usa água de rios ou poços ou abre acessos e praças de sondagem em vegetação nativa.'),
-    h2('Quando a Pesquisa Mineral Exige Licença Ambiental'),
+    h2('Quando a pesquisa mineral exige licença ambiental'),
     pLink([
       { text: 'A Resolução CONAMA nº 237/1997 relaciona, no Anexo 1, as atividades sujeitas ao licenciamento ambiental, e inclui a pesquisa mineral com guia de utilização no grupo de extração e tratamento de minerais. A lista é exemplificativa: o art. 2º da mesma resolução submete ao licenciamento qualquer empreendimento ou atividade capaz de causar degradação ambiental. Uma campanha de sondagem com abertura de acessos, praças de perfuração, uso de água, geração de lama de perfuração e circulação de máquinas em área de nascentes se enquadra nessa hipótese.' },
     ]),
@@ -176,7 +176,7 @@ export const POST_41 = {
       { text: 'licenciamento de mineração no INEMA', link: '/blog/pca-rca-licenciamento-mineracao-industria-inema' },
       { text: '.' },
     ]),
-    h2('Unidade de Conservação Municipal Também Restringe a Mineração'),
+    h2('Unidade de conservação municipal também restringe a mineração'),
     pLink([
       { text: 'O Monumento Natural é uma das categorias de unidade de conservação de proteção integral previstas no art. 8º da Lei nº 9.985/2000, a Lei do SNUC. Seu objetivo, pelo art. 12, é preservar sítios naturais raros, singulares ou de grande beleza cênica, e ele pode ser formado por áreas particulares, desde que o uso da terra pelos proprietários seja compatível com esse objetivo. Unidades de proteção integral admitem apenas uso indireto dos recursos naturais, o que, em regra, exclui a pesquisa com sondagens e a lavra.' },
     ]),
@@ -185,11 +185,11 @@ export const POST_41 = {
       { text: 'unidade de conservação e zona de amortecimento no licenciamento', link: '/blog/unidade-conservacao-zona-amortecimento-licenciamento' },
       { text: '.' },
     ]),
-    h2('Terras Raras na Bahia e o Aumento dos Pedidos de Pesquisa'),
+    h2('Terras raras na Bahia e o aumento dos pedidos de pesquisa'),
     pLink([
       { text: 'Os minerais de terras raras, usados em ímãs permanentes de motores elétricos e turbinas eólicas, passaram a atrair investimento de pesquisa em vários estados, e a Bahia está entre eles. Mais pedidos de pesquisa significam mais campanhas de campo em áreas rurais, muitas delas em serras com nascentes, vegetação de Mata Atlântica ou Caatinga e comunidades próximas. Quanto maior o interesse econômico, maior a atenção do Ministério Público, dos municípios e dos órgãos ambientais sobre a forma como essas campanhas são feitas.' },
     ]),
-    h2('O que Conferir Antes da Campanha de Campo'),
+    h2('O que conferir antes da campanha de campo'),
     bullet('Levantar unidades de conservação federais, estaduais e municipais, zonas de amortecimento, áreas de preservação permanente e leis municipais de uso do solo na poligonal do alvará.'),
     bullet('Consultar o INEMA sobre o enquadramento da campanha e obter a licença ou a manifestação de dispensa antes de mobilizar equipamentos.'),
     bullet('Pedir outorga ou dispensa de outorga para a água usada nas sondagens e autorização de supressão de vegetação para acessos e praças de perfuração.'),
@@ -203,7 +203,7 @@ export const POST_41 = {
       { text: '.' },
     ]),
     callout('alert', 'Título minerário não é licença', 'Alvará de pesquisa, Guia de Utilização e concessão de lavra são atos da ANM. Nenhum deles dispensa a licença ambiental, a outorga de recursos hídricos, a autorização de supressão de vegetação ou o respeito a unidades de conservação e leis municipais. A falta de qualquer um desses atos permite a paralisação da atividade, multa administrativa e responsabilização penal.'),
-    h3('Pesquisa Mineral com Licença e Sem Surpresa no Campo'),
+    h3('Pesquisa mineral com licença e sem surpresa no campo'),
     pLink([
       { text: 'A Anjos Brandão faz o diagnóstico territorial da área do alvará, identifica unidades de conservação e restrições municipais, conduz o licenciamento da campanha de pesquisa no INEMA, a outorga e a ASV e acompanha a recuperação das áreas de sondagem. ' },
       { text: 'Fale com a nossa equipe técnica', link: '/#contato' },
@@ -230,7 +230,7 @@ export const POST_41 = {
 // ==========================================
 export const POST_42 = {
   _id: 'post-42',
-  title: 'Unidade de Conservação no Licenciamento: o Órgão Gestor Agora se Manifesta, e a Zona de Amortecimento Continua Valendo',
+  title: 'Unidade de conservação no licenciamento: o órgão gestor agora se manifesta, e a zona de amortecimento continua valendo',
   slug: 'unidade-conservacao-zona-amortecimento-licenciamento',
   excerpt: 'Com a Lei Geral do Licenciamento, o órgão gestor da unidade de conservação deixou de autorizar a licença e passou a se manifestar. Veja o que mudou e o que continua.',
   publishedAt: '2026-11-25T10:00:00Z',
@@ -253,7 +253,7 @@ export const POST_42 = {
       { text: '. Este guia explica as regras atuais e o que o empreendedor deve verificar antes de pedir a licença.' },
     ]),
     callout('info', 'O que mudou com a Lei nº 15.190/2025', 'Art. 61: nova redação do art. 36, § 3º, da Lei nº 9.985/2000, sem a exigência de autorização do órgão gestor; a unidade afetada continua beneficiária da compensação ambiental. Art. 3º, III: o órgão gestor é autoridade envolvida e pode se manifestar sobre os impactos. Arts. 43, III, e 44, III: a participação ocorre quando houver unidade de conservação ou zona de amortecimento na área diretamente afetada, exceto APA. Art. 42, I, e art. 44, § 6º: a manifestação não vincula a decisão. Art. 44, § 4º: a ausência de manifestação no prazo não impede o andamento do licenciamento nem a emissão da licença.'),
-    h2('Unidade de Conservação e Zona de Amortecimento: os Conceitos'),
+    h2('Unidade de conservação e zona de amortecimento: os conceitos'),
     pLink([
       { text: 'A Lei do SNUC divide as unidades de conservação em dois grupos. As de proteção integral, listadas no art. 8º, são a Estação Ecológica, a Reserva Biológica, o Parque, o Monumento Natural e o Refúgio de Vida Silvestre, e admitem apenas o uso indireto dos recursos naturais. As de uso sustentável incluem a Área de Proteção Ambiental (APA), a Área de Relevante Interesse Ecológico, a Floresta Nacional, a Reserva Extrativista, a Reserva de Fauna, a Reserva de Desenvolvimento Sustentável e a Reserva Particular do Patrimônio Natural (RPPN). Unidades podem ser criadas pela União, pelos estados e pelos municípios.' },
     ]),
@@ -263,7 +263,7 @@ export const POST_42 = {
     pLink([
       { text: 'O art. 28 proíbe, nas unidades de conservação, quaisquer alterações, atividades ou modalidades de uso em desacordo com seus objetivos, com o plano de manejo e com seus regulamentos. É essa regra, e não o licenciamento, que impede atividades incompatíveis dentro das unidades de proteção integral.' },
     ]),
-    h2('O que Mudou: de Autorização para Manifestação'),
+    h2('O que mudou: de autorização para manifestação'),
     pLink([
       { text: 'A redação original do art. 36, § 3º, da Lei do SNUC dizia que, quando o empreendimento afetasse unidade de conservação específica ou sua zona de amortecimento, o licenciamento só poderia ser concedido mediante autorização do órgão responsável por sua administração. A Resolução CONAMA nº 428/2010 regulamentava esse procedimento. O art. 61 da Lei nº 15.190/2025 deu nova redação ao parágrafo, que passou a tratar apenas da compensação: a unidade afetada, mesmo que não seja de proteção integral, deve ser uma das beneficiárias da compensação ambiental.' },
     ]),
@@ -279,7 +279,7 @@ export const POST_42 = {
       { text: 'Lei Geral do Licenciamento e o STF', link: '/blog/lei-geral-licenciamento-15190-stf-adi-empresas-bahia' },
       { text: '.' },
     ]),
-    h2('O que Não Mudou'),
+    h2('O que não mudou'),
     bullet('As proibições do art. 28 da Lei do SNUC e as regras do plano de manejo continuam valendo dentro das unidades e, quando definidas, na zona de amortecimento.'),
     bullet('A Licença por Adesão e Compromisso não pode ser usada para atividades no interior de unidades de conservação, exceto em APA (art. 22, IV, "e", da Lei nº 15.190/2025, incluído pela Lei nº 15.300/2025).'),
     bullet('A unidade afetada continua beneficiária da compensação ambiental dos empreendimentos de significativo impacto (art. 36 da Lei do SNUC).'),
@@ -288,11 +288,11 @@ export const POST_42 = {
     pLink([
       { text: 'Na prática, a manifestação do órgão gestor deixou de ser um veto, mas continua pesando. Ela deve ser considerada pelo órgão licenciador, pode resultar em condicionantes e fica registrada no processo, à disposição do Ministério Público e do Judiciário. Um empreendimento licenciado contra uma manifestação técnica fundamentada do órgão gestor fica mais exposto a ações civis públicas.' },
     ]),
-    h2('Unidades de Conservação na Bahia'),
+    h2('Unidades de conservação na Bahia'),
     pLink([
       { text: 'A Bahia tem unidades federais, como o Parque Nacional da Chapada Diamantina, administrado pelo ICMBio; unidades estaduais, administradas pelo INEMA, entre elas várias APAs no litoral; e um número crescente de unidades municipais criadas por lei local, como os monumentos naturais de Itarantim. As unidades municipais são as mais difíceis de identificar, porque nem sempre constam das bases federais e estaduais. Uma área que parece livre no mapa nacional pode estar dentro de um monumento natural ou de um parque municipal.' },
     ]),
-    h2('O que Verificar Antes de Pedir a Licença'),
+    h2('O que verificar antes de pedir a licença'),
     bullet('Consultar o Cadastro Nacional de Unidades de Conservação, mantido pelo Ministério do Meio Ambiente, as bases do INEMA e a legislação do município onde fica o empreendimento.'),
     bullet('Identificar a categoria de cada unidade próxima, o órgão gestor, o ato de criação e se existe zona de amortecimento definida.'),
     bullet('Ler o plano de manejo e o zoneamento da unidade, que podem proibir ou condicionar a atividade pretendida.'),
@@ -309,7 +309,7 @@ export const POST_42 = {
       { text: ' mostra como integrar a conexão entre áreas protegidas ao projeto.' },
     ]),
     callout('alert', 'Manifestação não vinculante não é dispensa', 'A Lei nº 15.190/2025 retirou a exigência de autorização do órgão gestor, mas não liberou atividades dentro de unidades de conservação nem afastou o plano de manejo, a zona de amortecimento, a compensação ambiental e a responsabilidade penal por dano. Leis municipais que criam unidades também precisam ser verificadas, porque podem proibir atividades na área.'),
-    h3('Diagnóstico Territorial Antes do Projeto'),
+    h3('Diagnóstico territorial antes do projeto'),
     pLink([
       { text: 'A Anjos Brandão identifica as unidades de conservação federais, estaduais e municipais e as zonas de amortecimento que alcançam a sua área, analisa os planos de manejo e conduz o diálogo com os órgãos gestores e o licenciamento no INEMA. ' },
       { text: 'Fale com a nossa equipe técnica', link: '/#contato' },
