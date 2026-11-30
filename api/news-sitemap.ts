@@ -1,4 +1,4 @@
-import { NEWS_ARTICLE_IDS, NEWS_WINDOW_MS, newsSitemapXml, type NewsSitemapPost } from '../src/data/newsArticles'
+import { NEWS_ARTICLE_IDS, NEWS_WINDOW_MS, newsSitemapXml, type NewsSitemapPost } from '../src/data/newsArticles.js'
 
 // Sitemap do Google Notícias montado a cada pedido: só os artigos de notícia dos últimos dois dias,
 // lidos do Sanity. Um arquivo estático gerado no build ficaria com artigos velhos até o próximo deploy.
