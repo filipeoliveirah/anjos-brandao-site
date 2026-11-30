@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url'
 import { POST_8, POST_9, POST_10 } from './posts-8-to-10.mjs'
 import { POST_11, POST_12, POST_13, POST_14 } from './posts-11-to-14.mjs'
 import { POST_15, POST_16, POST_17 } from './posts-15-to-17.mjs'
-import { POST_18, POST_19, POST_20 } from './posts-18-to-20.mjs'
+import { POST_18, POST_19 } from './posts-18-to-20.mjs'
 import { POST_21, POST_22, POST_23, POST_24, POST_25 } from './posts-21-to-25.mjs'
 import { POST_26, POST_27, POST_28, POST_29, POST_30 } from './posts-26-to-30.mjs'
 import { POST_31, POST_32, POST_33 } from './posts-31-to-33.mjs'
@@ -679,7 +679,6 @@ export const RAW_RICH_POSTS = [
   POST_17,
   POST_18,
   POST_19,
-  POST_20,
   POST_21,
   POST_22,
   POST_23,
@@ -741,7 +740,6 @@ const ALTERNATING_ORDER = [
   "post-17", // [Cenário] PCA e RCA em Mineração e Indústria
   "post-18", // [Pessoas] Logística Reversa e DMR no SINIR
   "post-19", // [Cenário] Fauna em Linhas de Transmissão
-  "post-20", // [Pessoas] Auditoria Ambiental Compulsória CEPRAM
   "post-10", // [Cenário] Governança ESG Monumental
   "post-1",  // [Pessoas] Licenciamento Ambiental no INEMA
   "post-8",  // [Cenário] Viaduto Verde e Passagem de Fauna

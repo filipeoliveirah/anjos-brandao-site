@@ -284,7 +284,9 @@ async function runSync() {
   const legacyIds = [
     'post-inventario-florestal-asv',
     'post-licenciamento-inema-bahia',
-    'post-pgrs-construcao-civil'
+    'post-pgrs-construcao-civil',
+    // Artigo 20 (auditoria ambiental compulsória) retirado em 30/11/2026: sem base legal em vigor na Bahia.
+    'post-20'
   ]
   for (const legId of legacyIds) {
     try {

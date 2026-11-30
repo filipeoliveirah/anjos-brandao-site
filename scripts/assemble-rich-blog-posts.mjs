@@ -25,7 +25,7 @@ import { fileURLToPath } from 'url'
 import { POST_8, POST_9, POST_10 } from './posts-8-to-10.mjs'
 import { POST_11, POST_12, POST_13, POST_14 } from './posts-11-to-14.mjs'
 import { POST_15, POST_16, POST_17 } from './posts-15-to-17.mjs'
-import { POST_18, POST_19, POST_20 } from './posts-18-to-20.mjs'
+import { POST_18, POST_19 } from './posts-18-to-20.mjs'
 `
 
 // Substituir os primeiros imports do headerAndPosts1To7
@@ -56,7 +56,6 @@ const assembledContent = `${newHeaderAndPosts1To7}
   POST_17,
   POST_18,
   POST_19,
-  POST_20,
 ]
 
 ${alternatingBlock}
