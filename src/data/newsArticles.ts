@@ -9,6 +9,9 @@ export const NEWS_ARTICLE_IDS: readonly string[] = [
   'post-38', // loteamento sem licença na Chapada Diamantina
   'post-40', // suspensão do SEIA e novo sistema do INEMA
   'post-41', // pesquisa mineral suspensa em Itarantim
+  'post-43', // acordos de São Tomé de Paripe (MPF, MPBA, DPU, DPE e INEMA)
+  'post-44', // levantamento do MapBiomas sobre eólicas e solares na Caatinga
+  'post-45', // 2º FIBA e 54ª FPI do São Francisco no Oeste baiano
 ]
 
 // O Google Notícias pede só artigos publicados nos últimos dois dias.

@@ -11,6 +11,7 @@ import { POST_31, POST_32, POST_33 } from './posts-31-to-33.mjs'
 import { POST_34, POST_35, POST_36 } from './posts-34-to-36.mjs'
 import { POST_37, POST_38, POST_39 } from './posts-37-to-39.mjs'
 import { POST_40, POST_41, POST_42 } from './posts-40-to-42.mjs'
+import { POST_43, POST_44, POST_45 } from './posts-43-to-45.mjs'
 import { DEFAULT_AUTHOR } from './enrich-helpers.mjs'
 import { PUBLISHED_AT } from './published-dates.mjs'
 import { withSources } from './article-sources.mjs'
@@ -701,12 +702,18 @@ export const RAW_RICH_POSTS = [
   POST_40,
   POST_41,
   POST_42,
+  POST_43,
+  POST_44,
+  POST_45,
 ]
 
 // ==========================================
 // ORDENAÇÃO ALTERNADA: Cenário / Paisagem ↔ Pessoas em Campo
 // ==========================================
 const ALTERNATING_ORDER = [
+  "post-43", // [Cenário] Acordo de São Tomé de Paripe e gerenciamento de áreas contaminadas
+  "post-44", // [Cenário] Eólicas e solares na Caatinga (MapBiomas) e ASV
+  "post-45", // [Cenário] Irrigação no Oeste, outorga de água e FPI do São Francisco
   "post-40", // [Cenário] SEIA fora do ar de 7/12 a 4/1 (Portaria INEMA 35.647/2026)
   "post-41", // [Cenário] Pesquisa mineral exige licença ambiental (Itarantim)
   "post-42", // [Cenário] Unidade de conservação e zona de amortecimento (Lei 15.190/2025)
@@ -751,7 +758,7 @@ const ALTERNATING_ORDER = [
   "post-6",  // [Pessoas] MTR Online e Resíduos Perigosos
 ]
 
-const baseDate = new Date("2026-11-24T12:00:00Z")
+const baseDate = new Date("2026-11-30T13:00:00Z")
 const rawMap = new Map(RAW_RICH_POSTS.map(p => [p._id, p]))
 
 export const RICH_POSTS = ALTERNATING_ORDER.map((id, index) => {

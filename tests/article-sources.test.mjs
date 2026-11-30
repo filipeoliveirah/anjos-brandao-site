@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { LEGAL_SOURCES, EXTRA_SOURCES, sourcesFor, withSources } from '../scripts/article-sources.mjs'
 
-const OFFICIAL = /^https:\/\/(www\.planalto\.gov\.br|conama\.mma\.gov\.br|pesquisa\.in\.gov\.br|bvsms\.saude\.gov\.br|www\.gov\.br|conteudo\.cvm\.gov\.br|portal\.stf\.jus\.br|www\.legislabahia\.ba\.gov\.br|gestor\.meioambiente\.ba\.gov\.br|www\.ba\.gov\.br|sedur\.salvador\.ba\.gov\.br|www\.bcb\.gov\.br|www\.mpba\.mp\.br|noticias\.portaldaindustria\.com\.br)\//
+const OFFICIAL = /^https:\/\/(www\.planalto\.gov\.br|conama\.mma\.gov\.br|pesquisa\.in\.gov\.br|bvsms\.saude\.gov\.br|www\.gov\.br|conteudo\.cvm\.gov\.br|portal\.stf\.jus\.br|www\.legislabahia\.ba\.gov\.br|gestor\.meioambiente\.ba\.gov\.br|www\.ba\.gov\.br|sedur\.salvador\.ba\.gov\.br|www\.bcb\.gov\.br|www\.mpba\.mp\.br|noticias\.portaldaindustria\.com\.br|scon\.stj\.jus\.br|www\.mpf\.mp\.br|www\.infoteca\.cnptia\.embrapa\.br|brasil\.mapbiomas\.org|fpisaofrancisco\.inf\.br)\//
 const block = (text) => ({ _type: 'block', style: 'normal', children: [{ _type: 'span', text }] })
 const { RICH_POSTS } = await import('../scripts/generate-rich-blog-posts.mjs')
 

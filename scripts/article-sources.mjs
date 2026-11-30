@@ -50,6 +50,11 @@ export const LEGAL_SOURCES = [
   { label: 'Lei nº 5.868/1972, Sistema Nacional de Cadastro Rural', publisher: PLANALTO, url: `${PL}leis/l5868.htm`, pattern: lei(5868, 1972) },
   { label: 'Lei nº 13.465/2017, regularização fundiária rural e urbana', publisher: PLANALTO, url: `${PL}_ato2015-2018/2017/lei/l13465.htm`, pattern: lei(13465, 2017) },
   { label: 'Decreto nº 6.660/2008, regulamento da Lei da Mata Atlântica', publisher: PLANALTO, url: `${PL}_ato2007-2010/2008/decreto/d6660.htm`, pattern: decreto(6660, 2008) },
+  { label: 'Lei nº 7.347/1985, Lei da Ação Civil Pública', publisher: PLANALTO, url: `${PL}leis/l7347orig.htm`, pattern: lei(7347, 1985) },
+  { label: 'Lei nº 9.984/2000, criação da Agência Nacional de Águas e Saneamento Básico (ANA)', publisher: PLANALTO, url: `${PL}leis/l9984.htm`, pattern: lei(9984, 2000) },
+  { label: 'Lei nº 14.066/2020, alteração da Política Nacional de Segurança de Barragens e da Lei nº 9.433/1997', publisher: PLANALTO, url: `${PL}_ato2019-2022/2020/lei/l14066.htm`, pattern: lei(14066, 2020) },
+  { label: 'Súmula 623 do STJ, obrigações ambientais propter rem', publisher: 'Superior Tribunal de Justiça', url: 'https://scon.stj.jus.br/SCON/sumstj/doc.jsp?livre=%22623%22.num.&b=SUMU&p=false&l=10&i=1&ordenacao=-@NUM,-@DOCN&h=true', pattern: /\bSúmula\s(?:n[º°o]\.?\s?)?623\b/ },
+  { label: 'Instrução Normativa INEMA nº 003/2022, APPO, monitoramento e outorga de água subterrânea no aquífero Urucuia', publisher: 'Instituto do Meio Ambiente e Recursos Hídricos (INEMA)', url: 'https://www.ba.gov.br/inema/sites/site-inema/files/migracao_2024/arquivos/wp-content/files/INEMA_-_Instrucao_Normativa_003_-_Procedimentos_Administrativos_e_Critrios_de_Autorizao_para_Perfurao_de_Poos_-_APPO__no_aqufero_Urucuia.pdf', pattern: /\bInstrução Normativa INEMA\s(?:n[º°o]\.?\s?)?0*3\/2022\b/ },
   { label: 'Decreto-Lei nº 227/1967, Código de Mineração', publisher: PLANALTO, url: `${PL}decreto-lei/del0227.htm`, pattern: /\b(?:Decreto-Lei|Lei)\s(?:n[º°o]\.?\s?)?0*227\/1967\b/ },
 
   // Resoluções do CONAMA (sistema oficial de atos normativos)
@@ -115,6 +120,17 @@ export const EXTRA_SOURCES = {
   'post-18': [{ label: 'Declaração de Movimentação de Resíduos (DMR): emissão e prazos por trimestre', publisher: 'gov.br, Ministério do Meio Ambiente', url: 'https://www.gov.br/pt-br/servicos/obter-a-declaracao-de-movimentacao-de-residuos-dmr' }],
   'post-37': [{ label: 'SESI e CN-SESI apresentam protocolo de emergências climáticas para empresas', publisher: 'Agência de Notícias da Indústria (CNI)', url: 'https://noticias.portaldaindustria.com.br/noticias/sustentabilidade/sesi-e-cn-sesi-apresentam-protocolo-de-emergencias-climaticas-para-empresas/' }],
   'post-41': [{ label: 'Empresas devem parar exploração de minerais raros no sudoeste da Bahia (20/11/2026)', publisher: 'Ministério Público do Estado da Bahia', url: 'https://www.mpba.mp.br/noticia/84759' }],
+  'post-43': [
+    { label: 'Acordos preveem auxílio emergencial a famílias e recuperação da Praia de São Tomé de Paripe em Salvador (BA) (25/11/2026)', publisher: 'Ministério Público Federal na Bahia', url: 'https://www.mpf.mp.br/o-mpf/unidades/pr-ba/noticias/acordos-preveem-auxilio-emergencial-a-familias-e-recuperacao-da-praia-de-sao-tome-de-paripe-em-salvador-ba' },
+    { label: 'Termo de Título Executivo Extrajudicial Preliminar Ambiental, São Tomé de Paripe (íntegra)', publisher: 'Ministério Público Federal na Bahia', url: 'https://www.mpf.mp.br/o-mpf/unidades/pr-ba/noticias/acordo-ambiental_mps_dps_gerdau_inema_25-11-2026.pdf/@@download/file' },
+    { label: 'Acordos preveem auxílio emergencial a famílias e recuperação da Praia de São Tomé de Paripe em Salvador (25/11/2026)', publisher: 'Ministério Público do Estado da Bahia', url: 'https://www.mpba.mp.br/noticia/84798' },
+  ],
+  'post-44': [{ label: 'De cada 10 hectares de vegetação nativa substituídos por usinas solares e eólicas no Brasil, oito estão na Caatinga (18/11/2026)', publisher: 'MapBiomas', url: 'https://brasil.mapbiomas.org/de-cada-10-hectares-de-vegetacao-nativa-substituidos-por-usinas-solares-e-eolicas-no-brasil-oito-estao-na-caatinga/' }],
+  'post-45': [
+    { label: 'Novidade da 54ª etapa, FPI do São Francisco cadastra usuários de recursos hídricos em Riachão das Neves (25/11/2026)', publisher: 'Programa de Fiscalização Preventiva Integrada do São Francisco', url: 'https://fpisaofrancisco.inf.br/index.php/2026/11/25/novidade-da-54a-etapa-fpi-do-sao-francisco-cadastra-usuarios-de-recursos-hidricos-em-riachao-das-neves/' },
+    { label: 'Agricultura irrigada por pivôs centrais no Brasil em 2024 (Boletim de Pesquisa e Desenvolvimento nº 261)', publisher: 'Embrapa Milho e Sorgo', url: 'https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1167756/1/Agricultura-irrigada-por-pivos-centrais-no-Brasil-em-2024.pdf' },
+    { label: 'Novo SEIA: notícias e orientações', publisher: 'INEMA', url: 'https://www.ba.gov.br/inema/novo-seia-noticias-e-orientacoes' },
+  ],
 }
 
 function bodyText(body) {
