@@ -64,3 +64,33 @@ test('RSS is valid XML and preserves publication dates; sitemap never invents up
   assert.match(generateSitemap(posts, ['/', '/blog/a-b']), /<lastmod>2026-11-23T10:00:00Z<\/lastmod>/)
   rss.window.close()
 })
+
+test('service pages publish their own offer, tracking path and mobile image in the initial HTML', async () => {
+  const sitemap = new JSDOM(await fs.readFile('dist/sitemap.xml', 'utf8'), { contentType: 'text/xml' })
+  const routes = [...sitemap.window.document.querySelectorAll('loc')].map((loc) => new URL(loc.textContent).pathname)
+  assert.ok(routes.includes('/pgrcc'))
+  for (const route of routes.filter((route) => route !== '/' && !route.startsWith('/blog'))) {
+    const dom = await openHtml(route)
+    const doc = dom.window.document
+    assert.equal(doc.getElementById('root').dataset.service, route.slice(1))
+    assert.equal(doc.querySelector('link[rel=canonical]').href, BASE + route)
+    assert.ok(doc.title.startsWith(doc.querySelector('h1').textContent))
+    assert.ok(doc.querySelector('a[href="#formulario"]'))
+    assert.ok(doc.querySelector('#formulario form button[type="submit"]').disabled)
+    const mobileImage = doc.querySelector('#hero source[media]').getAttribute('srcset')
+    await fs.access('dist' + mobileImage)
+    assert.equal(doc.querySelector('link[rel="preload"][href="/images/hero-poster.webp"]'), null)
+    if (route === '/pgrcc') {
+      assert.equal(doc.querySelector('#demanda').value, 'PGRS')
+      assert.match(doc.querySelector('#demanda option:checked').textContent, /PGRCC/)
+      assert.equal(doc.querySelector('a[href="#formulario"]').textContent, 'Solicitar proposta para minha obra')
+      assert.match(doc.querySelector('#mensagem').placeholder, /etapa/)
+      assert.match(doc.querySelector('a[aria-label="Falar no WhatsApp"]').href, /PGRCC/)
+    }
+    dom.window.close()
+  }
+  const blog = await openHtml('/blog')
+  assert.ok([...blog.window.document.querySelectorAll('link[rel=stylesheet]')].some((node) => node.href.includes('/assets/App-')))
+  blog.window.close()
+  sitemap.window.close()
+})
