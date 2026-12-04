@@ -3,7 +3,14 @@ import { captureLeadAttribution, recordLeadSuccess } from '../../../lib/leadAttr
 import Button from '../Button/Button'
 import styles from './LeadForm.module.css'
 
+const MESSAGE_PROMPTS: Record<string, string> = {
+  PGRCC: 'Em qual município fica a obra? Em que etapa está? Quem pediu o PGRCC e até quando?',
+  PGRS: 'Informe a atividade, o município, se já possui um PGRS e o prazo da exigência.',
+  'Licenciamento Ambiental': 'Qual documento pediram, em qual município e até quando? Se já tem licença, informe a situação.',
+}
+
 interface LeadFormProps {
+  constructionPlan?: boolean
   defaultDemanda?: string
   ctaText?: string
 }
@@ -70,12 +77,14 @@ export function validatePhone(phone: string): string | null {
   return null
 }
 
-export default function LeadForm({ defaultDemanda = '', ctaText = 'Enviar Solicitação' }: LeadFormProps) {
+export default function LeadForm({ constructionPlan = false, defaultDemanda = '', ctaText = 'Enviar Solicitação' }: LeadFormProps) {
   const [submitted, setSubmitted] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState('')
   const submitting = useRef(false)
   const pendingRequest = useRef<{ fingerprint: string; body: Record<string, unknown> } | null>(null)
+  const [interactive, setInteractive] = useState(false)
+  useEffect(() => { setInteractive(true) }, [])
   const [formData, setFormData] = useState({
     nome: '',
     empresa: '',
@@ -92,6 +101,8 @@ export default function LeadForm({ defaultDemanda = '', ctaText = 'Enviar Solici
       setFormData((prev) => ({ ...prev, demanda: defaultDemanda }))
     }
   }, [defaultDemanda])
+
+  const promptKey = constructionPlan && formData.demanda === 'PGRS' ? 'PGRCC' : formData.demanda
 
   const handleBlur = (field: string) => {
     setTouched((prev) => ({ ...prev, [field]: true }))
@@ -320,7 +331,7 @@ export default function LeadForm({ defaultDemanda = '', ctaText = 'Enviar Solici
           onChange={(e) => handleChange('demanda', e.target.value)}
         >
           <option value="Licenciamento Ambiental">Licenciamento Ambiental (LP, LI, LO)</option>
-          <option value="PGRS">PGRS / PGRCC — Elaboração ou atualização do plano</option>
+          <option value="PGRS">{constructionPlan ? 'PGRCC — Plano de resíduos da obra' : 'PGRS / PGRCC — Elaboração ou atualização do plano'}</option>
           <option value="Inventário Florestal">Inventário Florestal</option>
           <option value="ASV">ASV — Autorização de Supressão Vegetal</option>
           <option value="Fauna e Flora">Resgate e Monitoramento de Fauna e Flora</option>
@@ -329,16 +340,12 @@ export default function LeadForm({ defaultDemanda = '', ctaText = 'Enviar Solici
       </div>
 
       <div className={styles.field}>
-        <label htmlFor="mensagem">Atividade, município e pendência (opcional)</label>
+        <label htmlFor="mensagem">{promptKey === 'PGRCC' ? 'Município, etapa da obra e prazo (opcional)' : 'Atividade, município e pendência (opcional)'}</label>
         <textarea
           id="mensagem"
           rows={3}
           maxLength={4000}
-          placeholder={formData.demanda === 'PGRS'
-            ? 'Informe a atividade ou o tipo de obra, o município, se já possui PGRS/PGRCC e o prazo da exigência.'
-            : formData.demanda === 'Licenciamento Ambiental'
-              ? 'Informe a atividade, o município, a situação da licença e o prazo de vencimento ou da notificação.'
-              : 'Informe a atividade ou o tipo de obra, o município, a pendência e o prazo, se houver.'}
+          placeholder={MESSAGE_PROMPTS[promptKey] ?? 'Informe a atividade, o município, a pendência e o prazo, se houver.'}
           value={formData.mensagem}
           onChange={(e) => handleChange('mensagem', e.target.value)}
         ></textarea>
@@ -349,7 +356,7 @@ export default function LeadForm({ defaultDemanda = '', ctaText = 'Enviar Solici
         type="submit"
         fullWidth
         className={styles.submitBtn}
-        disabled={isSubmitting}
+        disabled={!interactive || isSubmitting}
       >
         {isSubmitting ? 'Registrando solicitação...' : ctaText}
       </Button>

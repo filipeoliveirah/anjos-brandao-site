@@ -69,7 +69,7 @@ export const detailedServices: Record<string, ServiceDetail> = {
     id: 'licenciamento',
     slug: 'licenciamento-ambiental',
     title: 'Licenciamento Ambiental',
-    subhead: 'Licença vencida, renovação próxima ou exigência pendente? Avaliamos a situação da sua empresa e os documentos necessários.',
+    subhead: 'Pediram licença ou dispensa para contratar sua empresa? Também avaliamos licenças vencidas e renovações. Informe a atividade, o município e o prazo que recebeu.',
     description:
       'Consultoria para licenciamento, renovação e regularização ambiental de empresas na Bahia. Avaliação de licenças, condicionantes e documentos pendentes.',
     heroImage: '/images/services/hero-licenciamento.jpg',
@@ -79,6 +79,7 @@ export const detailedServices: Record<string, ServiceDetail> = {
       'Licença vencida ou próxima do vencimento, com necessidade de avaliar a renovação.',
       'Ampliação ou modificação de capacidade produtiva e área construída.',
       'Atendimento a notificações e exigências de órgãos como INEMA e IBAMA.',
+      'Cliente pediu licença ou comprovante de dispensa para assinar ou renovar um contrato.',
       'Exigência ambiental relacionada a alvará, financiamento ou continuidade da operação.',
     ],
     comoAtuamos: [
@@ -158,6 +159,35 @@ export const detailedServices: Record<string, ServiceDetail> = {
         answer:
           'Informe a atividade da empresa ou o tipo de obra, o município, se já existe um plano e o prazo informado pelo órgão ou solicitante. Se houver uma notificação ou exigência documental, envie também esse documento à equipe.',
       },
+    ],
+  },
+
+  pgrcc: {
+    id: 'pgrcc',
+    slug: 'pgrcc',
+    title: 'PGRCC para obras na Bahia',
+    subhead: 'A prefeitura ou o contratante pediu o plano de resíduos da sua obra? Elaboramos ou revisamos o PGRCC conforme a etapa do canteiro e a exigência recebida.',
+    description: 'Solicite uma proposta de Plano de Gerenciamento de Resíduos da Construção Civil para obra, reforma ou demolição na Bahia.',
+    heroImage: '/images/services/hero-pgrs.jpg',
+    ctaText: 'Solicitar proposta para minha obra',
+    quandoNecessario: [
+      'A obra precisa apresentar o plano à prefeitura ou ao contratante.',
+      'O canteiro mudou de etapa e o plano existente precisa de revisão.',
+    ],
+    comoAtuamos: [
+      'Analisamos o tipo de obra, a etapa, o município e o documento solicitado.',
+      'Levantamos os resíduos previstos e as condições de armazenamento e retirada no canteiro.',
+      'Elaboramos ou revisamos o plano e orientamos a equipe sobre os registros necessários.',
+    ],
+    entregaveis: [
+      'Plano de gerenciamento de resíduos da construção civil conforme o escopo contratado.',
+      'Orientações sobre segregação, armazenamento, transporte, destinação e registros da obra.',
+    ],
+    setoresAtendidos: ['Construtoras', 'Incorporadoras', 'Empresas de reforma e demolição'],
+    faq: [
+      { question: 'O que preciso informar para receber uma proposta?', answer: 'Informe o município, o tipo e a etapa da obra, quem solicitou o plano e o prazo recebido. Se já houver um PGRCC, indique o que mudou no canteiro.' },
+      { question: 'Posso contratar apenas a revisão do plano?', answer: 'Sim. Avaliamos o documento atual e as mudanças na obra para definir o escopo da revisão.' },
+      { question: 'A proposta inclui caçamba ou retirada de entulho?', answer: 'A proposta cobre o trabalho técnico de elaboração ou revisão do plano. O transporte e a destinação dos resíduos exigem contratação específica.' },
     ],
   },
 

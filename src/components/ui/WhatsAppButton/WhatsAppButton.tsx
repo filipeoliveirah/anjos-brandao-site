@@ -1,8 +1,9 @@
 import styles from './WhatsAppButton.module.css'
 
-export default function WhatsAppButton() {
-  const currentPath = typeof window !== 'undefined' ? window.location.pathname.replace(/\/$/, '') : ''
+export default function WhatsAppButton({ pathname }: { pathname?: string } = {}) {
+  const currentPath = (pathname ?? (typeof window !== 'undefined' ? window.location.pathname : '')).replace(/\/$/, '')
   const messages: Record<string, string> = {
+    '/pgrcc': 'Olá! Preciso de uma proposta de PGRCC.\nMunicípio: \nTipo e etapa da obra: \nQuem solicitou o plano e qual é o prazo? ',
     '/pgrs': 'Olá! Preciso de uma avaliação para elaboração ou atualização de PGRS/PGRCC.\nEmpresa e atividade: \nMunicípio: \nJá possui um plano? \nExigência recebida e prazo: ',
     '/licenciamento-ambiental': 'Olá! Preciso de uma avaliação de licenciamento ambiental.\nEmpresa e atividade: \nMunicípio: \nSituação da licença: \nVencimento ou prazo da notificação: ',
   }

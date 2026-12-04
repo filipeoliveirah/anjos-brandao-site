@@ -17,13 +17,13 @@ const NAV_ITEMS = [
 // Sourced from detailedServices so the menu can't drift out of sync with the real pages.
 const SERVICE_LINKS = Object.values(detailedServices).map((s) => ({ slug: s.slug, title: s.title }))
 
-export default function Header() {
+export default function Header({ pathname }: { pathname?: string } = {}) {
   const [isSticky, setIsSticky] = useState(false)
   const [isOffset, setIsOffset] = useState(false)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const activeId = useScrollSpy(NAV_ITEMS.map((n) => n.id))
 
-  const currentPath = typeof window !== 'undefined' ? window.location.pathname : ''
+  const currentPath = pathname ?? (typeof window !== 'undefined' ? window.location.pathname : '')
   const currentSlug = currentPath.replace(/^\//, '').replace(/\/$/, '')
   const isServicePage = Boolean(detailedServices[currentSlug])
 

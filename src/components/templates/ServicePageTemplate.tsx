@@ -16,6 +16,7 @@ interface ServicePageTemplateProps {
 const DEMANDA_BY_SLUG: Record<string, string> = {
   'licenciamento-ambiental': 'Licenciamento Ambiental',
   pgrs: 'PGRS',
+  pgrcc: 'PGRS',
   'inventario-florestal': 'Inventário Florestal',
   'autorizacao-supressao-vegetal': 'ASV',
   'resgate-fauna-flora': 'Fauna e Flora',
@@ -68,10 +69,11 @@ export default function ServicePageTemplate({ service }: ServicePageTemplateProp
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaFaq) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumbs) }} />
 
-      <Header />
+      <Header pathname={`/${service.slug}`} />
 
       <section id="hero" className={`${styles.hero} h-dark-bg target-section`}>
         <picture>
+          <source media="(max-width: 700px)" type="image/webp" srcSet={heroImageWebp.replace('.webp', '.mobile.webp')} />
           <source type="image/webp" srcSet={heroImageWebp} />
           <img
             className={styles.heroImg}
@@ -92,6 +94,7 @@ export default function ServicePageTemplate({ service }: ServicePageTemplateProp
           {service.scopeNote && <p className={styles.scopeNote}>{service.scopeNote}</p>}
           <div className={styles.ctaRow}>
             <Button variant="primary" href="#formulario" className={styles.heroCtaBtn}>{service.ctaText}</Button>
+            {service.slug === 'pgrs' && <a className={styles.detailsLink} href="/pgrcc">Preciso de PGRCC para uma obra</a>}
             <a className={styles.detailsLink} href="#detalhes">Ver detalhes técnicos ↓</a>
           </div>
         </div>
@@ -199,7 +202,7 @@ export default function ServicePageTemplate({ service }: ServicePageTemplateProp
             <div className={styles.formInner}>
               <p className="subhead">{service.ctaText}</p>
               <h2 className={styles.formTitle}>Solicite uma avaliação técnica</h2>
-              <LeadForm defaultDemanda={DEMANDA_BY_SLUG[service.slug] ?? 'Outra demanda'} ctaText={service.ctaText} />
+              <LeadForm constructionPlan={service.slug === 'pgrcc'} defaultDemanda={DEMANDA_BY_SLUG[service.slug] ?? 'Outra demanda'} ctaText={service.ctaText} />
             </div>
           </div>
         </div>
