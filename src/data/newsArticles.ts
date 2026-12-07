@@ -12,6 +12,9 @@ export const NEWS_ARTICLE_IDS: readonly string[] = [
   'post-43', // acordos de São Tomé de Paripe (MPF, MPBA, DPU, DPE e INEMA)
   'post-44', // levantamento do MapBiomas sobre eólicas e solares na Caatinga
   'post-45', // 2º FIBA e 54ª FPI do São Francisco no Oeste baiano
+  'post-46', // STF, ADI 6.528, dispensa de alvará para baixo risco
+  'post-47', // Portaria SEMAC 006/2026, LAC em Porto Seguro
+  'post-48', // PNSB 2024 do IBGE, lixões
 ]
 
 // O Google Notícias pede só artigos publicados nos últimos dois dias.

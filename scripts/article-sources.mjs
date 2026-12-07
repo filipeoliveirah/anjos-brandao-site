@@ -109,6 +109,15 @@ export const LEGAL_SOURCES = [
   { label: 'Lei Municipal nº 9.069/2016, Plano Diretor de Desenvolvimento Urbano de Salvador (PDDU)', publisher: 'Prefeitura de Salvador, SEDUR', url: 'https://sedur.salvador.ba.gov.br/images/arquivos_processos/2016/07/LEI-n.-9.069-PDDU-2016.pdf', pattern: lei(9069, 2016) },
   { label: 'Lei Municipal nº 9.148/2016, ordenamento do uso e da ocupação do solo de Salvador (LOUOS)', publisher: 'Prefeitura de Salvador, SEDUR', url: 'https://sedur.salvador.ba.gov.br/images/arquivos_processos/2016/09/novalouossancionada.pdf', pattern: lei(9148, 2016) },
 
+  // Lote 12 (7/12/2026)
+  { label: 'Lei nº 13.874/2019, Lei da Liberdade Econômica', publisher: PLANALTO, url: `${PL}_ato2019-2022/2019/lei/l13874.htm`, pattern: lei(13874, 2019) },
+  { label: 'Decreto nº 10.178/2019, classificação de risco de atividade econômica e aprovação tácita', publisher: PLANALTO, url: `${PL}_ato2019-2022/2019/decreto/d10178.htm`, pattern: decreto(10178, 2019) },
+  { label: 'ADI 6.528, Lei da Liberdade Econômica (baixo risco e aprovação tácita)', publisher: 'Supremo Tribunal Federal', url: 'https://portal.stf.jus.br/processos/detalhe.asp?incidente=5972781', pattern: /\bADI\s(?:n[º°o]\.?\s?)?6\.?528\b/ },
+  { label: 'Decreto Municipal nº 32.636/2020, classificação de risco das atividades econômicas em Salvador', publisher: 'Ministério Público do Estado da Bahia (cópia do texto publicado)', url: 'https://www.mpba.mp.br/sites/default/files/biblioteca/saude/coronavirus-material-tecnico/legislacao/decreto_no_32.636_de_30_de_julho_de_2020_-_estabelece_a_classificacao_de_risco_das_atividades_economicas_no_municipio_de_salvador_e_da_outras_providencias.pdf', pattern: decreto(32636, 2020) },
+  { label: 'Portaria SEMAC nº 006/2026, licenciamento ambiental municipal de Porto Seguro e LAC', publisher: 'Diário Oficial do Município de Porto Seguro', url: 'https://doem.org.br/ba/portoseguro/arquivos/download/662631b0816ab292d7f95daa3ea378a2/PORTARIA_SEMAC_006_2026.pdf', pattern: /\bPortaria\sSEMAC\s(?:n[º°o]\.?\s?)?0*6\/2026\b/ },
+  { label: 'Lei Estadual nº 12.932/2014, Política Estadual de Resíduos Sólidos da Bahia', publisher: 'Legisla Bahia', url: 'https://www.legislabahia.ba.gov.br/documentos/lei-no-12932-de-07-de-janeiro-de-2014', pattern: lei(12932, 2014) },
+  { label: 'Lei nº 14.026/2020, novo marco legal do saneamento básico', publisher: PLANALTO, url: `${PL}_ato2019-2022/2020/lei/l14026.htm`, pattern: lei(14026, 2020) },
+
   // Conselho Monetário Nacional
   { label: 'Resolução CMN nº 4.943/2021, gerenciamento de riscos sociais, ambientais e climáticos', publisher: 'Banco Central do Brasil', url: 'https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4943', pattern: /\bCMN\s(?:n[º°o]\.?\s?)?4\.?943\b/ },
   { label: 'Resolução CMN nº 4.945/2021, política de responsabilidade social, ambiental e climática', publisher: 'Banco Central do Brasil', url: 'https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4945', pattern: /\bCMN\s(?:n[º°o]\.?\s?)?4\.?943 e 4\.?945\b|\bCMN\s(?:n[º°o]\.?\s?)?4\.?945\b/ },
@@ -130,6 +139,19 @@ export const EXTRA_SOURCES = {
     { label: 'Novidade da 54ª etapa, FPI do São Francisco cadastra usuários de recursos hídricos em Riachão das Neves (25/11/2026)', publisher: 'Programa de Fiscalização Preventiva Integrada do São Francisco', url: 'https://fpisaofrancisco.inf.br/index.php/2026/11/25/novidade-da-54a-etapa-fpi-do-sao-francisco-cadastra-usuarios-de-recursos-hidricos-em-riachao-das-neves/' },
     { label: 'Agricultura irrigada por pivôs centrais no Brasil em 2024 (Boletim de Pesquisa e Desenvolvimento nº 261)', publisher: 'Embrapa Milho e Sorgo', url: 'https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1167756/1/Agricultura-irrigada-por-pivos-centrais-no-Brasil-em-2024.pdf' },
     { label: 'Novo SEIA: notícias e orientações', publisher: 'INEMA', url: 'https://www.ba.gov.br/inema/novo-seia-noticias-e-orientacoes' },
+  ],
+  'post-46': [
+    { label: 'STF valida regras da Lei de Liberdade Econômica para atividades de baixo risco (02/12/2026)', publisher: 'Supremo Tribunal Federal', url: 'https://noticias.stf.jus.br/postsnoticias/stf-valida-regras-da-lei-de-liberdade-economica-para-atividades-de-baixo-risco/' },
+    { label: 'ADI 6.528, decisão de julgamento de 02/12/2026', publisher: 'Supremo Tribunal Federal', url: 'https://portal.stf.jus.br/processos/downloadTexto.asp?id=7034197&ext=RTF' },
+  ],
+  'post-47': [
+    { label: 'Diário Oficial do Município de Porto Seguro, Edição 11.283 (27/10/2026)', publisher: 'Prefeitura Municipal de Porto Seguro', url: 'https://doem.org.br/ba/portoseguro/diarios/previsualizar/zVXGPAj8' },
+    { label: 'Licença Ambiental por Adesão e Compromisso (LAC): requisitos e documentos', publisher: 'Prefeitura de Porto Seguro, Cidade Online (SEMAC)', url: 'https://cidadeonline.portoseguro.ba.gov.br/servico.jsf?servico=1791' },
+    { label: 'Consulta GAC: nível de licenciamento dos municípios da Bahia', publisher: 'Secretaria do Meio Ambiente da Bahia', url: 'https://gestor.meioambiente.ba.gov.br/Consultas/ConsultaGAC/?PaginaMostrada=0&muni=PORTO%20SEGURO&situacao=&nivel=&juridico=' },
+  ],
+  'post-48': [
+    { label: 'Coleta seletiva avança e atinge 48,1% dos municípios, mas lixões persistem pelo país (25/11/2026)', publisher: 'Agência de Notícias do IBGE', url: 'https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48719-coleta-seletiva-avanca-e-atinge-48-1-dos-municipios-mas-lixoes-persistem-pelo-pais' },
+    { label: 'Pesquisa Nacional de Saneamento Básico 2024: tabelas de resultados de limpeza urbana e manejo de resíduos sólidos (25/11/2026)', publisher: 'IBGE', url: 'https://ftp.ibge.gov.br/Indicadores_Sociais/Saneamento_Basico/2024/Tabelas_de_Resultados/xlsx/MRS.xlsx' },
   ],
 }
 

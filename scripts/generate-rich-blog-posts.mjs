@@ -12,6 +12,7 @@ import { POST_34, POST_35, POST_36 } from './posts-34-to-36.mjs'
 import { POST_37, POST_38, POST_39 } from './posts-37-to-39.mjs'
 import { POST_40, POST_41, POST_42 } from './posts-40-to-42.mjs'
 import { POST_43, POST_44, POST_45 } from './posts-43-to-45.mjs'
+import { POST_46, POST_47, POST_48 } from './posts-46-to-48.mjs'
 import { DEFAULT_AUTHOR } from './enrich-helpers.mjs'
 import { PUBLISHED_AT } from './published-dates.mjs'
 import { withSources } from './article-sources.mjs'
@@ -704,12 +705,18 @@ export const RAW_RICH_POSTS = [
   POST_43,
   POST_44,
   POST_45,
+  POST_46,
+  POST_47,
+  POST_48,
 ]
 
 // ==========================================
 // ORDENAÇÃO ALTERNADA: Cenário / Paisagem ↔ Pessoas em Campo
 // ==========================================
 const ALTERNATING_ORDER = [
+  "post-46", // [Cenário] STF, ADI 6.528, dispensa de alvará para baixo risco e licenciamento
+  "post-47", // [Cenário] LAC em Porto Seguro, Portaria SEMAC 006/2026
+  "post-48", // [Cenário] PNSB 2024 do IBGE, lixões e responsabilidade do gerador
   "post-43", // [Cenário] Acordo de São Tomé de Paripe e gerenciamento de áreas contaminadas
   "post-44", // [Cenário] Eólicas e solares na Caatinga (MapBiomas) e ASV
   "post-45", // [Cenário] Irrigação no Oeste, outorga de água e FPI do São Francisco
@@ -756,7 +763,7 @@ const ALTERNATING_ORDER = [
   "post-6",  // [Pessoas] MTR Online e Resíduos Perigosos
 ]
 
-const baseDate = new Date("2026-11-30T13:00:00Z")
+const baseDate = new Date("2026-12-07T13:00:00Z")
 const rawMap = new Map(RAW_RICH_POSTS.map(p => [p._id, p]))
 
 export const RICH_POSTS = ALTERNATING_ORDER.map((id, index) => {
