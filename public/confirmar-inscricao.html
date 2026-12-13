@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Confirme o boletim | Anjos Brandão Soluções Ambientais</title>
+  <style>
+    body{margin:0;padding:20px;background:#f3f1eb;color:#213c30;font:17px/1.6 system-ui,sans-serif;display:grid;min-height:100svh;place-items:center;box-sizing:border-box}
+    main{padding:clamp(22px,6vw,52px);max-width:520px;border-radius:6px;border-top:4px solid #3b6951;background:white}
+    strong{font-size:13px;letter-spacing:.09em;text-transform:uppercase} h1{font:700 clamp(26px,5vw,36px)/1.2 Georgia,serif}
+    button{border:none;border-radius:6px;background:#23563d;color:white;padding:14px 22px;font:inherit;cursor:pointer}
+    button:disabled{opacity:.7}a{color:#23563d;overflow-wrap:anywhere}nav{margin-top:25px;font-size:15px}
+  </style>
+</head>
+<body>
+  <main>
+    <strong>Anjos Brandão · Soluções Ambientais</strong>
+    <h1>Confirme sua inscrição</h1>
+    <p id="intro">Quer receber por e-mail as novidades do blog sobre licenciamento, prazos e resíduos na Bahia? Você poderá cancelar em qualquer edição.</p>
+    <button hidden type="button">Confirmar inscrição</button>
+    <noscript>Ative o JavaScript para confirmar sua inscrição.</noscript>
+    <p role="status" aria-live="polite"></p>
+    <nav><a id="again" href="/blog#novidades" hidden>Solicitar outro link</a> <a href="/blog">Voltar ao blog</a></nav>
+  </main>
+  <script>
+    // No third-party scripts or tracking on this page. GET alone never subscribes a reader.
+    const token = new URLSearchParams(location.hash.slice(1)).get('confirmar-newsletter')
+    history.replaceState(null, '', location.pathname)
+    const message = document.querySelector('[role=status]')
+    const action = document.querySelector('button')
+    function expired() {
+      message.textContent = 'Este link expirou ou está incompleto. Peça outro para continuar.'
+      action.hidden = true
+      document.getElementById('again').hidden = false
+    }
+    if (!token || !/^[A-Za-z0-9_-]{60,512}$/.test(token)) expired()
+    else action.hidden = false
+    action.addEventListener('click', async () => {
+      if (action.disabled || action.hidden) return
+      action.disabled = true
+      message.textContent = 'Confirmando…'
+      const controller = new AbortController()
+      const timer = setTimeout(() => controller.abort(), 18000)
+      try {
+        const result = await fetch('/api/newsletter', {
+          method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({ token }),
+          signal: controller.signal, redirect: 'error'
+        })
+        if (result.status === 200 && (await result.json()).success === true) {
+          document.querySelector('h1').textContent = 'Inscrição confirmada'
+          document.getElementById('intro').hidden = action.hidden = true
+          message.textContent = 'Você receberá as próximas edições por e-mail. Obrigado por acompanhar a Anjos Brandão.'
+          try { localStorage.setItem('ab-novidades-ocultar-ate', String(Date.now() + 30 * 86400000)) } catch {}
+        } else if (result.status === 400 || result.status === 410) expired()
+        else if (result.status === 409) {
+          action.hidden = true
+          message.textContent = 'Seu descadastro anterior foi mantido. Para voltar a receber o boletim, escreva para contato@anjosbrandao.eco.br.'
+        } else if (result.status === 429) message.textContent = 'Muitas tentativas. Aguarde 10 minutos e tente novamente.'
+        else throw new Error()
+      } catch {
+        message.textContent = 'Não conseguimos confirmar agora. Tente novamente em instantes.'
+      } finally {
+        clearTimeout(timer)
+        action.disabled = false
+      }
+    })
+  </script>
+</body>
+</html>

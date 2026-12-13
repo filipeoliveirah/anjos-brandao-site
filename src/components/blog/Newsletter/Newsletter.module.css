@@ -1,0 +1,49 @@
+.box {
+  max-width: 78rem;
+  margin: 4.8rem auto;
+  padding: clamp(2rem, 4vw, 4rem);
+  background: #e5ece4;
+  border-top: .4rem solid var(--ab-green);
+  border-radius: .5rem;
+  color: #213c30;
+  scroll-margin-top: 11rem;
+  text-align: left;
+  font: 400 1.65rem/1.55 "Gothic A1", sans-serif;
+}
+.box:focus-visible, .box :is(button, a, input, summary):focus-visible { outline: 3px solid #936810; outline-offset: 3px; }
+.eyebrow { text-transform: uppercase; font-size: 1.2rem; letter-spacing: .14em; color: #345a45; font-weight: 700; }
+.box h2 { color: #173426; margin: 1rem 0; font: 700 clamp(2.3rem, 3.4vw, 3.1rem)/1.25 "Martel", serif; letter-spacing: -.025em; }
+.box p { margin: .8rem 0 1.6rem; }
+.box form { margin: 2rem 0 0; }
+.box label { display: flex; margin: 0; color: inherit; letter-spacing: 0; font: 600 1.5rem/1.45 "Gothic A1", sans-serif; text-transform: none; }
+.row { margin: .6rem 0 1.4rem; display: flex; gap: .8rem; flex-wrap: wrap; }
+.row input[type="email"], .box button {
+  min-height: 4.8rem; height: auto; border-radius: .5rem; padding: 1.2rem 1.6rem;
+  margin: 0; letter-spacing: 0; font: 600 1.6rem/1.4 "Gothic A1", sans-serif;
+  text-transform: none; cursor: pointer; border: 0; background: #23563d; color: white;
+}
+.row input[type="email"] { flex: 2 1 24rem; min-width: 0; border: 1px solid #829c8c; background: #fff; color: #172c22; font-weight: 400; cursor: text; }
+.row button { flex: 1 1 auto; }
+.box button:hover { background: #163928; }
+.box button:disabled { opacity: .72; cursor: progress; }
+.box label.consent { font-size: 1.45rem; font-weight: 400; gap: 1rem; align-items: flex-start; cursor: pointer; }
+.consent input[type="checkbox"] { flex: none; height: 1.8rem; width: 1.8rem; margin: .1rem 0; accent-color: #23563d; }
+.box details, .box .rss { font-size: 1.4rem; margin-top: 1.3rem; }
+.box summary { cursor: pointer; }
+.box a { color: #204e36; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .3rem; }
+.box .rss { display: inline-block; }
+.box [role="alert"] { color: #912c1f; font-weight: 700; }
+.invite {
+  display: flex; align-items: center; justify-content: space-between; background: #e5ece4;
+  margin: 3.2rem 0; border-radius: .5rem; border-left: .4rem solid var(--ab-green);
+  font: 600 1.55rem/1.4 "Gothic A1", sans-serif;
+}
+.invite a[href] { display: flex; align-items: center; flex: 1; padding: 1.6rem; gap: 1rem; color: #204e36; text-underline-offset: .3rem; }
+.invite svg { flex: none; }
+.invite button {
+  display: block; padding: 0; margin: 0; border: none; background: transparent;
+  text-align: center; font: 400 2.4rem/1 "Gothic A1", sans-serif; cursor: pointer; color: #204e36;
+  height: 4.8rem; min-width: 4.8rem;
+}
+.invite button:hover { background: #d0e0d0; }
+@media print { .box, .invite { display: none; } }

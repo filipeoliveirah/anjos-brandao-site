@@ -241,3 +241,14 @@
     gap: 2.4rem;
   }
 }
+
+.hero .newsLink {
+  display: inline-block;
+  position: relative;
+  margin-top: 1.8rem;
+  font: 600 1.6rem/1.4 "Gothic A1", sans-serif;
+  color: #cce4cf;
+  text-decoration: underline;
+  text-underline-offset: .4rem;
+}
+.hero .newsLink:hover { color: white; }

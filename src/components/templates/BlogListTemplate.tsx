@@ -1,3 +1,4 @@
+import Newsletter, { newsletterEnabled } from '../blog/Newsletter/Newsletter'
 import { blogPagePath, BLOG_PAGE_SIZE } from '../../lib/blogRoutes'
 import { useState, useMemo, useEffect } from 'react'
 import Header from '../layout/Header/Header'
@@ -103,6 +104,7 @@ export default function BlogListTemplate({ posts, categories, initialCategory = 
             <p className={styles.subtitle}>
               Conteúdos práticos sobre licenciamento, PGRS, inventário florestal e conformidade ambiental para construção civil, infraestrutura e indústria na Bahia.
             </p>
+            {newsletterEnabled && <a href="#novidades" className={styles.newsLink}>Receber o boletim por e-mail ↓</a>}
           </div>
         </div>
       </section>
@@ -204,6 +206,7 @@ export default function BlogListTemplate({ posts, categories, initialCategory = 
                 </button>
               </div>
             )}
+            <Newsletter />
           </div>
         </div>
       </main>
@@ -222,7 +225,6 @@ export default function BlogListTemplate({ posts, categories, initialCategory = 
               </Button>
             </div>
             <div className={styles.footerBottom}>
-              <p><a href="https://www.anjosbrandao.eco.br/rss.xml">Assinar o RSS do blog</a></p>
               <p>© {new Date().getFullYear()} Anjos Brandão · Coordenação Ambiental Integrada</p>
             </div>
           </div>
