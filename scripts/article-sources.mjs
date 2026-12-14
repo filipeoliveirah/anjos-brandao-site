@@ -118,6 +118,9 @@ export const LEGAL_SOURCES = [
   { label: 'Lei Estadual nº 12.932/2014, Política Estadual de Resíduos Sólidos da Bahia', publisher: 'Legisla Bahia', url: 'https://www.legislabahia.ba.gov.br/documentos/lei-no-12932-de-07-de-janeiro-de-2014', pattern: lei(12932, 2014) },
   { label: 'Lei nº 14.026/2020, novo marco legal do saneamento básico', publisher: PLANALTO, url: `${PL}_ato2019-2022/2020/lei/l14026.htm`, pattern: lei(14026, 2020) },
 
+  // Lote 13 (14/12/2026)
+  { label: 'Resolução ANTT nº 5.998/2022, transporte rodoviário de produtos perigosos (perguntas frequentes da agência)', publisher: 'Agência Nacional de Transportes Terrestres (ANTT)', url: 'https://www.gov.br/antt/pt-br/assuntos/cargas/produtos-perigosos/perguntas-frequentes-pp', pattern: /\bResolução ANTT\s(?:n[º°o]\.?\s?)?5\.?998\/2022\b/ },
+
   // Conselho Monetário Nacional
   { label: 'Resolução CMN nº 4.943/2021, gerenciamento de riscos sociais, ambientais e climáticos', publisher: 'Banco Central do Brasil', url: 'https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4943', pattern: /\bCMN\s(?:n[º°o]\.?\s?)?4\.?943\b/ },
   { label: 'Resolução CMN nº 4.945/2021, política de responsabilidade social, ambiental e climática', publisher: 'Banco Central do Brasil', url: 'https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4945', pattern: /\bCMN\s(?:n[º°o]\.?\s?)?4\.?943 e 4\.?945\b|\bCMN\s(?:n[º°o]\.?\s?)?4\.?945\b/ },
@@ -159,6 +162,10 @@ export const EXTRA_SOURCES = {
     { label: 'Minuta de resolução sobre grandes geradores de resíduos, processo 02000.010129/2025-18', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27714' },
     { label: 'Minuta de resolução sobre fiscalização de resíduos pelo Sisnama, processo 02000.001476/2026-31', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27709' },
     { label: 'Minuta de resolução do RETP, processo 02000.001373/2026-71', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27715' },
+  ],
+  'post-50': [
+    { label: 'Operação conjunta fiscaliza transporte de produtos perigosos em Vitória da Conquista (11/12/2026)', publisher: 'Governo do Estado da Bahia, Ascom/Sema', url: 'https://www.ba.gov.br/noticias/386445/operacao-conjunta-fiscaliza-transporte-de-produtos-perigosos-em-vitoria-da-conquista' },
+    { label: 'Autorização ambiental para transporte marítimo e interestadual de produtos perigosos: requisitos e validade', publisher: 'gov.br, IBAMA', url: 'https://www.gov.br/pt-br/servicos/obter-autorizacao-ambiental-para-transporte-maritimo-e-interestadual-de-produtos-perigosos' },
   ],
 }
 

@@ -14,6 +14,7 @@ import { POST_40, POST_41, POST_42 } from './posts-40-to-42.mjs'
 import { POST_43, POST_44, POST_45 } from './posts-43-to-45.mjs'
 import { POST_46, POST_47, POST_48 } from './posts-46-to-48.mjs'
 import { POST_49, POST_51 } from './posts-49-to-51.mjs'
+import { POST_50 } from './post-50.mjs'
 import { DEFAULT_AUTHOR } from './enrich-helpers.mjs'
 import { PUBLISHED_AT } from './published-dates.mjs'
 import { withSources } from './article-sources.mjs'
@@ -710,6 +711,7 @@ export const RAW_RICH_POSTS = [
   POST_47,
   POST_48,
   POST_49,
+  POST_50,
   POST_51,
 ]
 
@@ -718,6 +720,7 @@ export const RAW_RICH_POSTS = [
 // ==========================================
 const ALTERNATING_ORDER = [
   "post-49", // [Cenário] CONAMA de dezembro de 2026, grandes geradores, fiscalização de resíduos e RETP
+  "post-50", // [Cenário] Operação em Vitória da Conquista, transporte de produtos perigosos
   "post-51", // [Cenário] Licença de Alteração (LA) no INEMA
   "post-46", // [Cenário] STF, ADI 6.528, dispensa de alvará para baixo risco e licenciamento
   "post-47", // [Cenário] LAC em Porto Seguro, Portaria SEMAC 006/2026

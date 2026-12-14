@@ -1261,6 +1261,909 @@ export const INITIAL_POSTS: PostDetail[] = [
     },
   },
   {
+    _id: 'post-50',
+    title: "Transporte de produtos perigosos na Bahia: quem licencia e quais documentos acompanham a carga",
+    slug: "transporte-produtos-perigosos-licenca-inema-bahia",
+    excerpt: "Operação do INEMA, Ibama e PRF em Vitória da Conquista autuou veículo sem licença ambiental. Veja qual autorização vale em cada rota e os documentos.",
+    publishedAt: '2026-12-14T18:49:00.000Z',
+    estimatedReadTime: 7,
+    featured: false,
+    mainImageUrl: '/images/blog/post-50-transporte-produtos-perigosos-licenca-inema-bahia.webp',
+    mainImageAlt: "Imagem ilustrativa de caminhão-tanque branco em rodovia de pista simples, entre vegetação de caatinga e serras baixas",
+    mainImageCaption: "A rota define quem autoriza: INEMA no transporte dentro da Bahia, Ibama no interestadual.",
+    author: {
+      name: "Patrícia Brandão",
+      slug: "patricia-brandao",
+      role: "Diretora Técnica · CRBio 122.212/08-D",
+      bio: "Patrícia Brandão é bióloga, gestora ambiental e pós-graduada em Ecologia e Biodiversidade. Na Anjos Brandão Soluções Ambientais, coordena o planejamento e o acompanhamento de projetos ambientais, unindo conhecimento técnico e orientação prática para ajudar empresas a organizar suas demandas e atender às exigências ambientais.",
+      linkedin: "https://www.linkedin.com/in/j%C3%A1rdina-brand%C3%A3o",
+      avatarUrl: "/images/autores/patricia-brandao.webp",
+    },
+    categories: [INITIAL_CATEGORIES[0]],
+    body: [
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "transporte de produtos perigosos",
+                            "marks": [
+                                  "strong"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " depende de licença ou autorização ambiental, e a falta dela gerou autuação em uma operação divulgada em 11 de dezembro de 2026. Em operação conjunta em Vitória da Conquista, o INEMA, o Ibama e a Polícia Rodoviária Federal (PRF) abordaram mais de 63 veículos em três dias de campo. Um deles levava carga perigosa sem a licença ambiental exigida e foi autuado no local."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://www.ba.gov.br/noticias/386445/operacao-conjunta-fiscaliza-transporte-de-produtos-perigosos-em-vitoria-da-conquista"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A informação foi publicada pela "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "assessoria da Secretaria do Meio Ambiente, no portal do Governo da Bahia",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". A seguir, mostramos qual órgão autoriza cada tipo de rota, quais documentos acompanham a carga e o que cabe a quem contrata o frete."
+                      }
+                ]
+          },
+          {
+                "_type": "callout",
+                "type": "info",
+                "title": "Dados da operação",
+                "text": "Local: Vitória da Conquista. Órgãos: INEMA, Ibama e PRF. Veículos abordados: mais de 63, em três dias. Cargas encontradas: líquidos inflamáveis, amônia anidra, cianeto em solução, ácido sulfúrico, GLP, álcool etílico, dióxido de carbono líquido refrigerado, estireno, enxofre e resíduos de serviços de saúde. Fonte: Ascom/Sema, 11 de dezembro de 2026."
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que a operação encontrou"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Segundo a nota oficial, as cargas circulavam entre a Bahia e os estados de Minas Gerais, São Paulo, Espírito Santo e Pernambuco, e também em trajetos dentro do estado, com passagem por Jequié, Vitória da Conquista e Condeúba. Jequié, Vitória da Conquista e Candeias aparecem entre os municípios de origem ou destino."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "João Alcântara, especialista do INEMA e coordenador do Plantão de Emergência, descreveu na mesma nota o Instituto como \"órgão responsável pelo controle e fiscalização dessa atividade\" e associou as fiscalizações rotineiras a um transporte rodoviário mais seguro. A conferência da licença na rodovia, portanto, faz parte da rotina do órgão. Convém manter cópia do documento válido no veículo em todas as rotas."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quem autoriza: INEMA ou Ibama"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A Lei Complementar nº 140/2011 divide a competência pela rota. Cabe à União o controle ambiental do transporte interestadual de produtos perigosos, por via terrestre ou fluvial, e do transporte marítimo (art. 7º, XXIV e XXV). Cabe ao estado o controle do transporte dentro do seu território (art. 8º, XXI)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Origem e destino na Bahia, sem cruzar a divisa: licenciamento no órgão estadual, o INEMA."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Carga que entra, sai ou atravessa a Bahia: autorização ambiental do Ibama para transporte interestadual."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Empresa que faz os dois tipos de rota: precisa das duas situações regulares."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://www.gov.br/pt-br/servicos/obter-autorizacao-ambiental-para-transporte-maritimo-e-interestadual-de-produtos-perigosos"
+                      },
+                      {
+                            "_key": "link_1",
+                            "_type": "link",
+                            "href": "/blog/tcfa-ctf-rapp-ibama-obrigacoes-federais-bahia"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "serviço oficial do Ibama",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " informa que a autorização interestadual tem validade de três meses, com possibilidade de renovação, e depende de inscrição no Cadastro Técnico Federal na categoria de transporte (código 18). A norma que criou o documento, a Instrução Normativa Ibama nº 5/2012, exige cópia em cada veículo ou composição e condiciona a emissão aos requisitos do Certificado de Regularidade. Pendência no cadastro federal, portanto, impede a autorização. Detalhamos essas obrigações no artigo sobre "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "TCFA, CTF e RAPP",
+                            "marks": [
+                                  "link_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Como é o licenciamento da transportadora na Bahia"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O Anexo IV do Decreto Estadual nº 14.024/2012 lista a atividade \"Transportadora de Resíduos e/ou Produtos Perigosos e de Serviços de Saúde\" no código D3.1. O porte é medido pela capacidade de carga mensal, e o potencial poluidor geral é pequeno. Com a tabela do art. 109, o resultado é este:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Menos de 5.000 toneladas por mês: pequeno porte, Classe 1."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "De 5.000 a menos de 10.000 toneladas por mês: médio porte, Classe 2."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A partir de 10.000 toneladas por mês: grande porte, Classe 4."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/licenca-unificada-lu-rap-inema-bahia-prazos"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "As classes 1 e 2 seguem por "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Licença Unificada (LU)",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ", com Estudo Ambiental para Atividades de Pequeno Impacto. A Classe 4 passa por Licença Prévia, de Instalação e de Operação, com estudo de médio impacto (art. 110)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/guia-licenciamento-ambiental-inema-bahia"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A base operacional com lavagem interna ou externa de veículos tem código próprio, D2.1, com porte medido pela área total e potencial poluidor médio. Quem tem garagem com lavagem de tanques deve verificar os dois enquadramentos, porque o art. 111 manda adotar a maior classe quando há mais de uma tipologia. O passo a passo do pedido está no nosso "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "guia de licenciamento no INEMA",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resíduo perigoso tem uma exigência a mais"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quando a carga é resíduo perigoso e cruza municípios dentro da Bahia, o art. 156 do Decreto Estadual nº 14.024/2012 exige a Declaração de Transporte de Resíduos Perigosos (DTRP), encaminhada ao INEMA com:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Licença de Operação da empresa geradora, quando couber."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Licença de Operação da empresa receptora."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Anuência da instalação que vai receber o resíduo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Roteiro programado para o transporte."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Ficha de Emergência."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/mtr-online-gestao-residuos-perigosos-classe-1"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O condutor leva cópia da DTRP durante o percurso, e a troca de transportador ou o acréscimo de resíduo pede novo requerimento. O "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Manifesto de Transporte de Resíduos",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " continua necessário: são documentos com finalidades diferentes."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Os arts. 84 e 85 do mesmo decreto completam o quadro. O transportador responde solidariamente com o gerador pelos danos durante o transporte, só pode entregar em local licenciado, deve comunicar de imediato qualquer acidente e devolve o resíduo ao gerador se a entrega não for possível."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que a ANTT exige no veículo"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://www.gov.br/antt/pt-br/assuntos/cargas/produtos-perigosos/perguntas-frequentes-pp"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A regra de segurança do transporte terrestre é a Resolução ANTT nº 5.998/2022, em vigor desde junho de 2023 e alterada depois. Ela é cumulativa com a licença ambiental. As "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "perguntas frequentes da ANTT",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " esclarecem que a agência não emite licença específica para produto perigoso, mas o transporte remunerado exige registro do transportador (RNTRC). Entre os itens conferidos estão:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Condutor com curso específico para produtos perigosos (art. 20)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Documento de transporte com as informações do produto (art. 23)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Certificados de inspeção do equipamento e do veículo, no transporte a granel (art. 23)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Sinalização, equipamentos de emergência e condições do veículo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Um ponto gera dúvida frequente. Pela regra federal, a Ficha de Emergência e o envelope deixaram de ser obrigatórios no transporte terrestre. A norma estadual de resíduos, porém, ainda lista a Ficha de Emergência entre os documentos da DTRP. Para resíduo perigoso em rota intermunicipal na Bahia, ela continua no processo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A responsabilidade de quem contrata o frete"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A indústria que vende, compra ou descarta produto perigoso também responde. A Resolução ANTT nº 5.998/2022 atribui deveres ao contratante e ao expedidor, como usar veículo adequado, verificar a habilitação do condutor, exigir a documentação e fornecer os documentos da carga (arts. 29 e 34)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Para resíduos, o art. 32 da Lei Estadual nº 10.431/2006 estabelece responsabilidade independente de culpa pelos danos do transporte e da destinação, mesmo após a transferência a terceiros, sem afastar a do transportador e a do receptor. Em qualquer contrato de carga perigosa, a medida de controle é conferir a licença antes do carregamento e guardar a prova da conferência."
+                      }
+                ]
+          },
+          {
+                "_type": "callout",
+                "type": "alert",
+                "title": "Multa e crime ambiental",
+                "text": "O Decreto nº 6.514/2008 prevê multa de R$ 500 a R$ 2 milhões para quem transporta produto perigoso em desacordo com as exigências legais (art. 64) e de R$ 500 a R$ 10 milhões para atividade sem licença (art. 66). A Lei nº 9.605/1998, art. 56, trata o transporte irregular de substância perigosa como crime, com reclusão de um a quatro anos e multa."
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lista de conferência antes de liberar a carga"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Identificar a rota: dentro da Bahia, interestadual ou as duas."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Conferir licença estadual ou autorização do Ibama, com validade e produtos abrangidos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Confirmar a inscrição da transportadora no Cadastro Técnico Federal e no RNTRC."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Verificar curso do condutor e certificados do veículo e do equipamento."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Para resíduo perigoso, juntar MTR, DTRP e licença do destinador."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Manter plano de atendimento a emergência com contatos atualizados."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Arquivar cópia de tudo por viagem."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/plano-emergencia-individual-pei-pae-bahia-inema"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O plano de resposta a acidentes deve conversar com o plano da unidade que carrega e da que descarrega. Explicamos a estrutura em "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "plano de emergência individual e plano de ação de emergência",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h3",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Como a Anjos Brandão atua"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/#contato"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A Anjos Brandão enquadra a transportadora no Anexo IV, prepara o pedido de licença no INEMA, regulariza o cadastro federal e monta a rotina de conferência para quem contrata o frete. "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Fale com a nossa equipe técnica",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " antes da próxima viagem com carga perigosa."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.ba.gov.br/noticias/386445/operacao-conjunta-fiscaliza-transporte-de-produtos-perigosos-em-vitoria-da-conquista"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Operação conjunta fiscaliza transporte de produtos perigosos em Vitória da Conquista (11/12/2026)",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Governo do Estado da Bahia, Ascom/Sema)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.gov.br/pt-br/servicos/obter-autorizacao-ambiental-para-transporte-maritimo-e-interestadual-de-produtos-perigosos"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Autorização ambiental para transporte marítimo e interestadual de produtos perigosos: requisitos e validade",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (gov.br, IBAMA)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Complementar nº 140/2011, competências no licenciamento ambiental",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://www.gov.br/antt/pt-br/assuntos/cargas/produtos-perigosos/perguntas-frequentes-pp"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Resolução ANTT nº 5.998/2022, transporte rodoviário de produtos perigosos (perguntas frequentes da agência)",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Agência Nacional de Transportes Terrestres (ANTT))."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          }
+    ],
+    seo: {
+      metaTitle: "Transporte de produtos perigosos na Bahia: qual licença",
+      metaDescription: "INEMA ou Ibama? Veja qual licença o transporte de produtos perigosos exige na Bahia, os documentos no veículo, a DTRP e as multas por falta de licença.",
+      keywords: ["transporte de produtos perigosos","licença ambiental transportadora Bahia","INEMA transporte","autorização Ibama transporte interestadual","DTRP Bahia","Resolução ANTT 5.998/2022","Vitória da Conquista fiscalização"],
+    },
+  },
+  {
     _id: 'post-51',
     title: "Licença de Alteração no INEMA: quando a ampliação da empresa exige nova análise",
     slug: "licenca-alteracao-la-ampliacao-inema-bahia",
