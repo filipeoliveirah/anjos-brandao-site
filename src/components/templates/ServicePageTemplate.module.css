@@ -353,3 +353,7 @@
   .phaseNum { font-size: 3.2rem; width: 5rem; }
   .ctaRow { gap: 2rem; }
 }
+
+.body, .formSection {
+  scroll-margin-top: 8rem;
+}

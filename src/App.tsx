@@ -163,8 +163,9 @@ export default function App({ initialData }: { initialData?: BlogSnapshot }) {
 
       // 3. Full pathname routes (e.g. /, /blog, /licenciamento-ambiental)
       if (href.startsWith('/')) {
-        e.preventDefault()
         const url = new URL(href, window.location.origin)
+        if (Object.prototype.hasOwnProperty.call(detailedServices, url.pathname.replace(/^\/|\/$/g, ''))) return
+        e.preventDefault()
         window.history.pushState({}, '', href)
         setPathname(url.pathname)
 

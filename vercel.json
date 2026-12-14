@@ -5,7 +5,7 @@
       "destination": "/api/news-sitemap"
     },
     {
-      "source": "/((?!assets/|images/|api/|.*\\..*).*)",
+      "source": "/((?!(?:pgrcc|pgrs|licenciamento-ambiental|inventario-florestal|autorizacao-supressao-vegetal|resgate-fauna-flora)/?$|assets/|images/|api/|.*\\..*).*)",
       "destination": "/"
     }
   ],
