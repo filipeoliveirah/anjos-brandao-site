@@ -153,6 +153,13 @@ export const EXTRA_SOURCES = {
     { label: 'Coleta seletiva avança e atinge 48,1% dos municípios, mas lixões persistem pelo país (25/11/2026)', publisher: 'Agência de Notícias do IBGE', url: 'https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48719-coleta-seletiva-avanca-e-atinge-48-1-dos-municipios-mas-lixoes-persistem-pelo-pais' },
     { label: 'Pesquisa Nacional de Saneamento Básico 2024: tabelas de resultados de limpeza urbana e manejo de resíduos sólidos (25/11/2026)', publisher: 'IBGE', url: 'https://ftp.ibge.gov.br/Indicadores_Sociais/Saneamento_Basico/2024/Tabelas_de_Resultados/xlsx/MRS.xlsx' },
   ],
+  'post-49': [
+    { label: '152ª Reunião Ordinária do CONAMA, pauta e documentos (2 e 3/12/2026)', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&view=reuniao&id=2715' },
+    { label: '152ª Reunião Ordinária do CONAMA, resultado das deliberações', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27743' },
+    { label: 'Minuta de resolução sobre grandes geradores de resíduos, processo 02000.010129/2025-18', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27714' },
+    { label: 'Minuta de resolução sobre fiscalização de resíduos pelo Sisnama, processo 02000.001476/2026-31', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27709' },
+    { label: 'Minuta de resolução do RETP, processo 02000.001373/2026-71', publisher: 'Conselho Nacional do Meio Ambiente', url: 'https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27715' },
+  ],
 }
 
 function bodyText(body) {

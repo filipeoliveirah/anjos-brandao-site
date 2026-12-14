@@ -158,7 +158,7 @@ export const POST_32 = {
       { text: ' como descumprimento de condicionante.' },
     ]),
     pLink([
-      { text: 'A Resolução CONAMA nº 357/2005, em seu art. 46, exige que o responsável por fonte poluidora de recursos hídricos apresente ao órgão ambiental, até 31 de março de cada ano, a declaração de carga poluidora referente ao ano anterior, com a caracterização qualitativa e quantitativa do efluente. Os dados devem ser coerentes com o automonitoramento, com o ' },
+      { text: 'A Resolução CONAMA nº 430/2011, em seu art. 28, exige que o responsável por fonte poluidora de recursos hídricos apresente ao órgão ambiental, até 31 de março de cada ano, a declaração de carga poluidora referente ao ano anterior, com a caracterização qualitativa e quantitativa do efluente. Os dados devem ser coerentes com o automonitoramento, com o ' },
       { text: 'Relatório Anual de Atividades do IBAMA', link: '/blog/tcfa-ctf-rapp-ibama-obrigacoes-federais-bahia' },
       { text: ' e com o inventário de resíduos, porque o lodo da estação de tratamento é resíduo sólido e segue o ' },
       { text: 'Plano de Gerenciamento de Resíduos Sólidos', link: '/blog/economia-circular-pgrs-industria-pesada-quimica' },

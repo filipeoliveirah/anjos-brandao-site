@@ -13,6 +13,7 @@ import { POST_37, POST_38, POST_39 } from './posts-37-to-39.mjs'
 import { POST_40, POST_41, POST_42 } from './posts-40-to-42.mjs'
 import { POST_43, POST_44, POST_45 } from './posts-43-to-45.mjs'
 import { POST_46, POST_47, POST_48 } from './posts-46-to-48.mjs'
+import { POST_49, POST_51 } from './posts-49-to-51.mjs'
 import { DEFAULT_AUTHOR } from './enrich-helpers.mjs'
 import { PUBLISHED_AT } from './published-dates.mjs'
 import { withSources } from './article-sources.mjs'
@@ -708,12 +709,16 @@ export const RAW_RICH_POSTS = [
   POST_46,
   POST_47,
   POST_48,
+  POST_49,
+  POST_51,
 ]
 
 // ==========================================
 // ORDENAÇÃO ALTERNADA: Cenário / Paisagem ↔ Pessoas em Campo
 // ==========================================
 const ALTERNATING_ORDER = [
+  "post-49", // [Cenário] CONAMA de dezembro de 2026, grandes geradores, fiscalização de resíduos e RETP
+  "post-51", // [Cenário] Licença de Alteração (LA) no INEMA
   "post-46", // [Cenário] STF, ADI 6.528, dispensa de alvará para baixo risco e licenciamento
   "post-47", // [Cenário] LAC em Porto Seguro, Portaria SEMAC 006/2026
   "post-48", // [Cenário] PNSB 2024 do IBGE, lixões e responsabilidade do gerador
@@ -763,7 +768,7 @@ const ALTERNATING_ORDER = [
   "post-6",  // [Pessoas] MTR Online e Resíduos Perigosos
 ]
 
-const baseDate = new Date("2026-12-07T13:00:00Z")
+const baseDate = new Date("2026-12-14T13:00:00Z")
 const rawMap = new Map(RAW_RICH_POSTS.map(p => [p._id, p]))
 
 export const RICH_POSTS = ALTERNATING_ORDER.map((id, index) => {

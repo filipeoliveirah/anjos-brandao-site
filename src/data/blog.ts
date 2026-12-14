@@ -146,13 +146,2021 @@ export const INITIAL_CATEGORIES: Category[] = [
 
 export const INITIAL_POSTS: PostDetail[] = [
   {
+    _id: 'post-49',
+    title: "CONAMA aprova regras para grandes geradores de resíduos e registro público de emissões",
+    slug: "conama-grandes-geradores-residuos-retp-empresas-bahia",
+    excerpt: "Plenário do CONAMA aprovou em dezembro de 2026 textos sobre grandes geradores, fiscalização de resíduos e RETP. Veja o que já vale e o que preparar.",
+    publishedAt: '2026-12-14T18:39:00.000Z',
+    estimatedReadTime: 8,
+    featured: true,
+    mainImageUrl: '/images/blog/post-49-conama-grandes-geradores-residuos-retp-empresas-bahia.webp',
+    mainImageAlt: "Imagem ilustrativa de doca coberta com contentores azuis, verdes e cinza-escuros sobre rodas, separados em três grupos",
+    mainImageCaption: "O texto aprovado separa os resíduos do grande gerador em recicláveis secos, orgânicos e rejeitos.",
+    author: {
+      name: "Patrícia Brandão",
+      slug: "patricia-brandao",
+      role: "Diretora Técnica · CRBio 122.212/08-D",
+      bio: "Patrícia Brandão é bióloga, gestora ambiental e pós-graduada em Ecologia e Biodiversidade. Na Anjos Brandão Soluções Ambientais, coordena o planejamento e o acompanhamento de projetos ambientais, unindo conhecimento técnico e orientação prática para ajudar empresas a organizar suas demandas e atender às exigências ambientais.",
+      linkedin: "https://www.linkedin.com/in/j%C3%A1rdina-brand%C3%A3o",
+      avatarUrl: "/images/autores/patricia-brandao.webp",
+    },
+    categories: [INITIAL_CATEGORIES[1]],
+    body: [
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Em 2 e 3 de dezembro de 2026, o Conselho Nacional do Meio Ambiente (CONAMA) aprovou em plenário três propostas que atingem diretamente a gestão de resíduos das empresas: a que define critérios para "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "grandes geradores de resíduos",
+                            "marks": [
+                                  "strong"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ", a que organiza a fiscalização de resíduos entre União, estados e municípios e a que cria o Registro de Emissões e Transferência de Poluentes (RETP). As três passaram com emendas e, até 14 de dezembro, não haviam sido publicadas no Diário Oficial da União."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://oeco.org.br/analises/grandes-geradores-de-residuos-o-que-muda-apos-a-plenaria-do-conama-de-2-e-3-de-dezembro/"
+                      },
+                      {
+                            "_key": "link_1",
+                            "_type": "link",
+                            "href": "https://agendadopoder.com.br/resolucoes-conama-protecao-ambiental/"
+                      },
+                      {
+                            "_key": "link_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27743"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A reunião foi noticiada pelo Instituto Arayara em 3 de dezembro e, em 9 de dezembro, pelo "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "portal ((o))eco",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " e pela "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Agenda do Poder",
+                            "marks": [
+                                  "link_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". Este artigo parte do "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "resultado oficial da 152ª Reunião Ordinária",
+                            "marks": [
+                                  "link_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " e das minutas levadas ao plenário, e separa o que a lei já exige hoje do que depende de publicação."
+                      }
+                ]
+          },
+          {
+                "_type": "callout",
+                "type": "info",
+                "title": "O que foi aprovado",
+                "text": "152ª Reunião Ordinária do CONAMA, 2 e 3 de dezembro de 2026, Brasília. Processos 02000.010129/2025-18 (grandes geradores), 02000.001476/2026-31 (fiscalização de resíduos) e 02000.001373/2026-71 (RETP). Resultado dos três: matéria aprovada, com emendas de plenário. Ainda sem número de resolução e sem publicação no Diário Oficial da União até 14 de dezembro de 2026."
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que o CONAMA decidiu na reunião de dezembro"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/gerenciamento-areas-contaminadas-gac-inema-bahia"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O documento de resultado registra seis matérias aprovadas com emendas. Além das três que tratam deste artigo, o plenário alterou a resolução sobre "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "qualidade do solo e áreas contaminadas",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (nº 420, de 2009), criou nova fase de limites de emissão para máquinas agrícolas e rodoviárias e mudou a resolução sobre Áreas de Preservação Permanente (nº 303, de 2002)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Emenda de plenário significa que o texto final pode ser diferente da minuta disponível no site do conselho. Por isso, os artigos e prazos citados a seguir como \"minuta\" servem para planejamento. A obrigação nasce com a publicação, e a leitura deve ser refeita sobre o texto publicado."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quem é grande gerador de resíduos"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27714"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "minuta sobre grandes geradores",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " trata das pessoas físicas ou jurídicas, de direito público ou privado, cujos resíduos não perigosos, pela natureza, composição ou volume, não são equiparados aos resíduos domiciliares. O anexo traz uma lista exemplificativa:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Indústrias, centros de distribuição, supermercados e atacadistas."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Shoppings, hotéis, restaurantes e condomínios não residenciais ou mistos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Postos de combustíveis, concessionárias e oficinas."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Estabelecimentos de saúde, quanto aos resíduos comuns (Grupo D)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Instituições de ensino, órgãos públicos, academias, cinemas e centros de convenções."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Organizadores de eventos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O volume que separa o pequeno do grande gerador é definido em norma municipal. Onde o município não tem regra, a minuta adota 200 litros por empreendimento por dia, a mesma referência que o Decreto nº 10.936/2022 já usa, no art. 63, para dispensar microempresas e empresas de pequeno porte do plano de gerenciamento quando elas geram apenas resíduos domiciliares ou equiparados. A empresa com unidades em vários municípios baianos precisa, portanto, conferir a regra de cada um."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que a Lei nº 12.305/2010 já exige hoje"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Boa parte do conteúdo aprovado detalha deveres que estão na Política Nacional de Resíduos Sólidos desde 2010. A empresa que ainda não cumpre estes pontos está irregular agora, independentemente da nova resolução:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Plano de Gerenciamento de Resíduos Sólidos (PGRS) para indústrias, serviços de saúde, construção civil e para comércio e serviços que gerem resíduos perigosos ou resíduos não equiparados aos domiciliares pelo poder público municipal (art. 20)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Responsável técnico habilitado para elaborar, implantar e monitorar o plano (art. 22)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Informações completas e atualizadas à disposição do município e do órgão licenciador, com sistema declaratório no mínimo anual (art. 23)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "PGRS como parte do licenciamento ambiental. Quando a atividade não é licenciada, a aprovação cabe ao município (art. 24)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Responsabilidade mantida mesmo com a contratação de coleta, transporte, tratamento ou destinação por terceiros (art. 27, § 1º)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/economia-circular-pgrs-industria-pesada-quimica"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Na Bahia, o art. 86 do Decreto Estadual nº 14.024/2012 repete a lógica: o PGRS integra o processo de licenciamento e precisa trazer inventário, segregação, ações preventivas, minimização e responsável técnico. A Lei Estadual nº 12.932/2014 institui a política estadual de resíduos. Para setores com resíduo industrial complexo, vale ler também o nosso artigo sobre "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "PGRS na indústria pesada e química",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "callout",
+                "type": "alert",
+                "title": "A contratação de terceiro não transfere a responsabilidade",
+                "text": "O art. 27, § 1º, da Lei nº 12.305/2010 mantém o gerador responsável por danos provocados pelo gerenciamento inadequado, ainda que a coleta, o transporte ou a destinação sejam contratados. Contrato, licença do prestador e certificado de destinação precisam estar arquivados e conferidos."
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que a minuta acrescenta ao grande gerador"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quando a resolução for publicada, caberá ao município regulamentar o tema no seu território. A minuta dá até 18 meses, contados da publicação, para essa regulamentação, e só depois os geradores adequam os planos. O cadastro municipal deve pedir:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Alvará de funcionamento, CNPJ e documento do responsável legal."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "PGRS com Anotação ou Registro de Responsabilidade Técnica (ART ou RRT)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Contrato com cooperativa de catadores ou empresa habilitada."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Informações sobre os resíduos gerados e licença ambiental da unidade de destinação."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Atualização a cada 12 meses ou quando houver alteração."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A separação mínima passa a ter três frações: recicláveis secos, orgânicos e rejeitos. O PGRS deve identificar as cooperativas contratadas ou justificar a ausência delas. Também entram as provas de destinação: quantidade em quilos e litros, Manifesto de Transporte de Resíduos (MTR) por viagem, Certificado de Destinação Final (CDF) e identificação do responsável técnico."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/mtr-online-gestao-residuos-perigosos-classe-1"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Há ainda duas previsões úteis. Geradores do mesmo condomínio ou de área contígua podem apresentar plano coletivo, com instrumento formal entre eles. E condomínios e loteamentos fechados enquadrados como grandes geradores devem manter os documentos por no mínimo cinco anos. Quem já emite "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "MTR para resíduos perigosos",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " tem metade da rotina montada e precisa estender o controle aos resíduos comuns."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quem fiscaliza os resíduos da empresa"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A segunda proposta distribui tarefas entre os órgãos do Sistema Nacional do Meio Ambiente (Sisnama). Na prática, a mesma empresa pode receber pedidos de informação de três esferas:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Ibama: cumprimento da Lei nº 12.305/2010 e dos sistemas de logística reversa de âmbito nacional, inclusive importadores."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Estado: licenciamento e fiscalização de unidades de transbordo, reciclagem, tratamento, coprocessamento e disposição final, uso do MTR e logística reversa estadual."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Município: aprovação e fiscalização do PGRS no âmbito do licenciamento municipal e das atividades não licenciadas, além de descarte irregular em lotes vagos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/logistica-reversa-dmr-sinir-residuos-bahia"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A minuta autoriza estados e municípios a pedir, no licenciamento, a prova do atendimento à "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "logística reversa",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". Para fabricantes, importadores, distribuidores e comerciantes de produtos com sistema obrigatório, convém deixar essa comprovação pronta no dossiê de renovação da licença."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "RETP: emissões declaradas por estabelecimento"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27715"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O RETP é um registro nacional de emissões e transferências de poluentes com acesso público. Pela "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "minuta do RETP",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ", declara o estabelecimento que, ao mesmo tempo, exerce atividade listada e sujeita a licenciamento ou outra autorização ambiental e emite ou transfere poluente da lista. As duas listas serão publicadas pelo Ministério do Meio Ambiente em até 180 dias, com consulta pública de pelo menos 30 dias."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Declaração por estabelecimento, com responsável técnico."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Dados pré-preenchidos a partir de bases como CTF/APP, RAPP e SINIR, cuja conferência cabe à empresa."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Envio de 1º de maio a 30 de junho, com dados do ano anterior. Nos três primeiros anos, o prazo vai até 31 de agosto."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Documentos de apoio guardados por cinco anos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Entrada escalonada a partir da disponibilização do sistema: dois anos para grande porte, três para médio e quatro para microempresas e empresas de pequeno porte."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A minuta afirma que o registro, por si, não cria obrigação nova de monitoramento. O efeito está no cruzamento de informações: o número declarado no RETP poderá ser comparado com o Relatório Anual de Atividades (RAPP), com os MTRs e com as condicionantes da licença. Divergência entre essas bases é o ponto a corrigir antes da primeira declaração."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Penalidades previstas na legislação em vigor"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O descumprimento da Lei nº 12.305/2010 sujeita o infrator às sanções da Lei nº 9.605/1998 e do seu regulamento, o Decreto nº 6.514/2008, e o dever de reparar o dano independe de culpa. A minuta do RETP remete ao mesmo decreto nos casos de informação falsa ou enganosa. Há ainda um ponto pouco observado: manter informações completas e atualizadas sobre o plano (art. 23) é obrigação de relevante interesse ambiental, e o descumprimento pode levar ao crime do art. 68 da Lei nº 9.605/1998 (art. 52)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que a empresa pode fazer agora"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Medir a geração diária por unidade, em litros e em quilos, em semanas representativas da operação."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Verificar a norma do município sobre grandes geradores e registrar a consulta."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Atualizar o PGRS e conferir se há responsável técnico com ART ou RRT válida."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Conferir licença, contrato e CDF de cada transportador e destinador."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Comparar os números do PGRS, dos MTRs, do RAPP e da licença e corrigir diferenças."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Acompanhar a publicação das três resoluções no Diário Oficial da União."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&view=reuniao&id=2715"
+                      },
+                      {
+                            "_key": "link_1",
+                            "_type": "link",
+                            "href": "/blog/pnsb-2024-lixoes-bahia-responsabilidade-gerador-residuos"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A pauta, os documentos e as minutas estão na "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "página oficial da reunião",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". Sobre a destinação nos municípios baianos, veja "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "a responsabilidade do gerador onde ainda há lixão",
+                            "marks": [
+                                  "link_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h3",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Como a Anjos Brandão atua"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/#contato"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A Anjos Brandão elabora e atualiza PGRS, confere a documentação de transportadores e destinadores e organiza os dados de resíduos e emissões para o licenciamento no INEMA e nos municípios. "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Fale com a nossa equipe técnica",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " para verificar em que enquadramento a sua unidade está e o que falta no plano atual."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&view=reuniao&id=2715"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "152ª Reunião Ordinária do CONAMA, pauta e documentos (2 e 3/12/2026)",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27743"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "152ª Reunião Ordinária do CONAMA, resultado das deliberações",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27714"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Minuta de resolução sobre grandes geradores de resíduos, processo 02000.010129/2025-18",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27709"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Minuta de resolução sobre fiscalização de resíduos pelo Sisnama, processo 02000.001476/2026-31",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://conama.mma.gov.br/index.php?option=com_sisconama&task=documento.download&id=27715"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Minuta de resolução do RETP, processo 02000.001373/2026-71",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Conselho Nacional do Meio Ambiente)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10936.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 10.936/2022, regulamento da Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 12.305/2010, Política Nacional de Resíduos Sólidos",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_8",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-12932-de-07-de-janeiro-de-2014"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 12.932/2014, Política Estadual de Resíduos Sólidos da Bahia",
+                            "marks": [
+                                  "fonte_8"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_9",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_9"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_10",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_10"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          }
+    ],
+    seo: {
+      metaTitle: "Grandes geradores de resíduos: o que o CONAMA aprovou",
+      metaDescription: "Veja o que o CONAMA aprovou em dezembro de 2026 sobre grandes geradores, fiscalização de resíduos e RETP, e o que a lei já exige das empresas na Bahia.",
+      keywords: ["grandes geradores de resíduos","CONAMA dezembro 2026","RETP","PGRS Bahia","Lei 12.305/2010","fiscalização de resíduos sólidos","cadastro de grande gerador"],
+    },
+  },
+  {
+    _id: 'post-51',
+    title: "Licença de Alteração no INEMA: quando a ampliação da empresa exige nova análise",
+    slug: "licenca-alteracao-la-ampliacao-inema-bahia",
+    excerpt: "Ampliar área, trocar equipamento ou mudar o processo pode exigir Licença de Alteração na Bahia. Veja quando pedir, quando basta comunicar e os prazos.",
+    publishedAt: '2026-12-14T18:38:00.000Z',
+    estimatedReadTime: 7,
+    featured: false,
+    mainImageUrl: '/images/blog/post-51-licenca-alteracao-la-ampliacao-inema-bahia.webp',
+    mainImageAlt: "Imagem ilustrativa de planta industrial com tanques metálicos ao lado de terreno em obra, com fundação de concreto e estrutura metálica de galpão",
+    mainImageCaption: "A ampliação com agravamento de impacto passa pelo órgão ambiental antes da obra.",
+    author: {
+      name: "Patrícia Brandão",
+      slug: "patricia-brandao",
+      role: "Diretora Técnica · CRBio 122.212/08-D",
+      bio: "Patrícia Brandão é bióloga, gestora ambiental e pós-graduada em Ecologia e Biodiversidade. Na Anjos Brandão Soluções Ambientais, coordena o planejamento e o acompanhamento de projetos ambientais, unindo conhecimento técnico e orientação prática para ajudar empresas a organizar suas demandas e atender às exigências ambientais.",
+      linkedin: "https://www.linkedin.com/in/j%C3%A1rdina-brand%C3%A3o",
+      avatarUrl: "/images/autores/patricia-brandao.webp",
+    },
+    categories: [INITIAL_CATEGORIES[0]],
+    body: [
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Licença de Alteração (LA)",
+                            "marks": [
+                                  "strong"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " é o documento que autoriza ampliar ou modificar, na Bahia, um empreendimento que já tem licença ambiental. A Lei Estadual nº 10.431/2006 coloca a alteração no mesmo nível da localização, da implantação e da operação: as quatro dependem de licenciamento prévio (art. 42). A licença em vigor cobre o que foi descrito no processo, e a mudança capaz de agravar o impacto precisa de análise antes de ser executada."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/lei-geral-licenciamento-15190-stf-adi-empresas-bahia"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O assunto costuma aparecer no fim do ano, quando a empresa fecha o orçamento e define obras, novas linhas e troca de equipamentos. Este guia mostra quando a LA é exigida, quando basta comunicar o órgão, como o pedido é analisado e o que mudou com a "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "callout",
+                "type": "info",
+                "title": "Base legal",
+                "text": "Lei Estadual nº 10.431/2006, arts. 42 a 46 (alteração depende de licença e previsão da LA). Decreto Estadual nº 14.024/2012, arts. 109 a 116, 151, 154, 158 e 159 (enquadramento, regras da LA e prazos). Lei nº 15.190/2025, arts. 5º e 56 (alterações na operação e no projeto licenciado)."
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que a lei considera alteração"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O art. 45, inciso V, da Lei Estadual nº 10.431/2006 prevê a LA para ampliação ou modificação de empreendimento, atividade ou processo regularmente existente. O art. 116, § 1º, do Decreto Estadual nº 14.024/2012 detalha duas situações:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Modificação ou ampliação capaz de agravar os impactos ambientais, dentro do mesmo objeto da atividade já licenciada."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Mudança no processo produtivo ou substituição de equipamento que altere características da operação e aumente a carga poluidora ou as emissões líquidas, sólidas ou gasosas previstas no processo de licenciamento."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O critério é o impacto adicional, e não o valor do investimento. Uma obra cara pode não agravar nada, e a troca de um único equipamento pode elevar emissões. A redação original do decreto trabalhava com um aumento de até 20% da carga poluidora. Esse percentual saiu do texto em 2012, com o Decreto nº 14.032, e não serve mais de referência para decidir se cabe LA."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Exemplos de mudanças que pedem análise"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A lista abaixo é ilustrativa. O enquadramento depende do que está descrito na licença e nos estudos de cada empreendimento."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Nova linha de produção ou aumento da capacidade instalada."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Troca de combustível ou instalação de caldeira, forno ou gerador com novas emissões."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Aumento do volume de efluente ou mudança na estação de tratamento."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Uso de nova matéria-prima perigosa ou aumento da tancagem."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Ampliação da área construída ou do pátio, com terraplenagem ou nova drenagem."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Aumento da frota ou da capacidade de carga em transportadora de produtos perigosos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/outorga-recursos-hidricos-inema-bahia-captacao"
+                      },
+                      {
+                            "_key": "link_1",
+                            "_type": "link",
+                            "href": "/blog/inventario-florestal-asv-supressao-vegetal-segura"
+                      },
+                      {
+                            "_key": "link_2",
+                            "_type": "link",
+                            "href": "/blog/lancamento-efluentes-conama-430-outorga-inema-bahia"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Alguns casos puxam outros atos. Captar mais água pede revisão da "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "outorga",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". Suprimir vegetação para ampliar exige "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "inventário florestal e autorização de supressão",
+                            "marks": [
+                                  "link_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". Lançar mais efluente obriga a rever os "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "limites de lançamento",
+                            "marks": [
+                                  "link_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ". Esses processos devem andar juntos com a LA."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quando a mudança não precisa de licença"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O art. 116, § 2º, do decreto estadual afirma que a alteração incapaz de causar impacto ambiental adicional não é passível de licenciamento. O § 3º acrescenta uma obrigação que costuma ser esquecida: essa alteração deve ser informada ao órgão licenciador, na forma definida em portaria do INEMA."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A Lei nº 15.190/2025 traz regra parecida em âmbito nacional. Pelo art. 5º, § 5º, alterações na operação que não aumentem os impactos negativos avaliados antes, a ponto de mudar o enquadramento, independem de manifestação do órgão, desde que comunicadas com antecedência mínima de 30 dias."
+                      }
+                ]
+          },
+          {
+                "_type": "callout",
+                "type": "alert",
+                "title": "Comunicar com antecedência e guardar o protocolo",
+                "text": "A dispensa de licença não dispensa a comunicação. Antes de executar a mudança, a empresa deve ter um parecer técnico que demonstre a ausência de impacto adicional e o protocolo da comunicação ao órgão. Sem esses dois documentos, a fiscalização pode tratar a mudança como ampliação sem licença."
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Como o INEMA enquadra a ampliação"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O art. 116 manda licenciar a modificação de acordo com o Anexo IV do decreto, considerando os impactos produzidos pela adicionalidade. O porte e o potencial poluidor definem a classe, de 1 a 6, pela tabela do art. 109. Três regras evitam erro no pedido:"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quando há mais de uma tipologia no mesmo empreendimento, vale a maior classe. Se o conjunto puder causar significativo impacto ambiental, o enquadramento vai para a Classe 6 (art. 111)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Dividir a ampliação em partes menores para reduzir a classe é vedado pelo art. 115."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O empreendedor pode pedir revisão do enquadramento, com requerimento fundamentado e direito a recurso (arts. 111 e 112)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/eia-rima-audiencia-publica-inema-bahia-licenca-previa"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A ampliação enquadrada como de significativo impacto segue o rito do "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "EIA/RIMA com audiência pública",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": ", o que muda prazo e custo do projeto. Por isso, o enquadramento deve ser feito antes de fechar o contrato da obra."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Passo a passo do pedido"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Reunir a licença vigente, as condicionantes e o relatório de cumprimento de cada uma."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Descrever a mudança com situação atual e futura: área, capacidade, matérias-primas, água, energia, efluentes, emissões e resíduos."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Calcular o impacto adicional e fazer o enquadramento pelo Anexo IV."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Obter o Termo de Referência, em que o órgão lista laudos, estudos e documentos (art. 151, § 2º)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Providenciar os atos ligados, como outorga, supressão de vegetação e anuência municipal."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Protocolar o requerimento e acompanhar as notificações."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Executar a obra somente depois da licença emitida."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/seia-suspenso-novo-seia-prazos-licencas-inema"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Os prazos de processos no INEMA estão suspensos desde 7 de dezembro por causa da troca de sistema e voltam a correr em 4 de janeiro de 2027, conforme a Portaria INEMA nº 35.647/2026. O período serve para preparar estudos e documentos. Os detalhes estão no artigo sobre "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "a parada do SEIA",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Prazo de validade e renovação"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A LA pode ser pedida em qualquer fase do licenciamento, dentro do prazo de validade da licença que será alterada. O prazo dela acompanha o da licença principal, e o conteúdo é incorporado à licença seguinte (arts. 151 e 158, inciso V). Se a Licença de Operação estiver perto do fim, convém avaliar os dois pedidos em conjunto."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/blog/renovacao-licenca-operacao-lo-prazos-documentos-inema"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A renovação precisa ser requerida com pelo menos 120 dias de antecedência do vencimento (art. 159). O pedido de alteração não substitui o de renovação, e vice-versa. Veja o roteiro em "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "renovação da Licença de Operação",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": "."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Quem opera com Licença por Adesão e Compromisso (LAC) tem regra própria: o art. 154, § 7º, do decreto não admite Licença de Alteração nesse caso. A ampliação exige nova licença."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "O que muda com a Lei nº 15.190/2025"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A lei federal não incluiu a LA na lista de licenças do art. 5º, mas permite que os entes federativos definam licenças específicas por ato próprio (§ 2º), o que dá espaço à modalidade baiana. O art. 56 determina que alterações no projeto já licenciado, não previstas na licença que autorizou a operação, sejam analisadas no processo existente e, se viáveis, autorizadas por retificação."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Na prática, o pedido deve indicar o processo original e explicar por que a mudança cabe nele. Como a lei é questionada no Supremo Tribunal Federal na ADI 7.919 e na ADI 8.007, ainda pode haver ajuste de interpretação. A orientação segura é confirmar com o INEMA o procedimento aplicável na data do protocolo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Riscos de ampliar sem licença"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Multa de R$ 500 a R$ 10 milhões para quem constrói, amplia ou opera sem licença ou em desacordo com ela (Decreto nº 6.514/2008, art. 66)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Crime previsto no art. 60 da Lei nº 9.605/1998, com detenção de seis meses a dois anos, multa ou ambas, e pena maior quando a atividade exige EIA."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Embargo da obra ou da atividade, previsto no art. 3º do mesmo decreto."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Dificuldade na renovação da licença principal, porque a vistoria pode comparar o que existe com o que foi licenciado."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A divergência entre a planta real e a licença também pesa em auditoria, financiamento e venda da empresa. Por isso, a conferência periódica entre licença e instalação deve entrar na rotina de gestão ambiental."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h3",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Como a Anjos Brandão atua"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                      {
+                            "_key": "link_0",
+                            "_type": "link",
+                            "href": "/#contato"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "A Anjos Brandão compara o projeto de ampliação com a licença vigente, faz o enquadramento, prepara o parecer ou os estudos e conduz o pedido no INEMA ou no município. "
+                      },
+                      {
+                            "_type": "span",
+                            "text": "Fale com a nossa equipe técnica",
+                            "marks": [
+                                  "link_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " antes de contratar a obra."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "h2",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Fontes consultadas"
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Textos oficiais das normas e dos documentos citados neste artigo."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_0",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/lei-no-10431-de-20-de-dezembro-de-2006"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei Estadual nº 10.431/2006, Política de Meio Ambiente da Bahia",
+                            "marks": [
+                                  "fonte_0"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_1",
+                            "_type": "link",
+                            "href": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-14024-de-06-de-junho-de-2012"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto Estadual nº 14.024/2012, regulamento da Lei nº 10.431/2006 e da Lei nº 11.612/2009",
+                            "marks": [
+                                  "fonte_1"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Legisla Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_2",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 15.190/2025, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_2"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_3",
+                            "_type": "link",
+                            "href": "https://www.ba.gov.br/inema/sites/site-inema/files/2026-11/doe_2026-11-10_pag_27.pdf"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Portaria INEMA nº 35.647/2026, parada do SEIA e suspensão de prazos",
+                            "marks": [
+                                  "fonte_3"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Diário Oficial do Estado da Bahia)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_4",
+                            "_type": "link",
+                            "href": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7474918"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "ADI 7.919, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_4"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Supremo Tribunal Federal)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_5",
+                            "_type": "link",
+                            "href": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7666066"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "ADI 8.007, Lei Geral do Licenciamento Ambiental",
+                            "marks": [
+                                  "fonte_5"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Supremo Tribunal Federal)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_6",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Decreto nº 6.514/2008, infrações e sanções administrativas ambientais",
+                            "marks": [
+                                  "fonte_6"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          },
+          {
+                "_type": "block",
+                "style": "bullet",
+                "markDefs": [
+                      {
+                            "_key": "fonte_7",
+                            "_type": "link",
+                            "href": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+                      }
+                ],
+                "children": [
+                      {
+                            "_type": "span",
+                            "text": "Lei nº 9.605/1998, Lei de Crimes Ambientais",
+                            "marks": [
+                                  "fonte_7"
+                            ]
+                      },
+                      {
+                            "_type": "span",
+                            "text": " (Presidência da República)."
+                      }
+                ]
+          }
+    ],
+    seo: {
+      metaTitle: "Licença de Alteração (LA) no INEMA: quando é exigida",
+      metaDescription: "Saiba quando ampliar ou modificar a empresa exige Licença de Alteração no INEMA, quando basta comunicar, como é o enquadramento e quais são os prazos.",
+      keywords: ["Licença de Alteração","LA INEMA","ampliação de empresa licença ambiental","licenciamento ambiental Bahia","Decreto 14.024/2012","Lei 15.190/2025","enquadramento Anexo IV"],
+    },
+  },
+  {
     _id: 'post-46',
     title: "STF mantém dispensa de alvará para atividade de baixo risco, e a licença ambiental segue exigida no INEMA e nos municípios",
     slug: "stf-adi-6528-dispensa-alvara-baixo-risco-licenciamento-ambiental-bahia",
     excerpt: "Na ADI 6.528, o STF validou a dispensa de alvará da Lei 13.874/2019 para baixo risco. Veja por que a licença ambiental continua exigida na Bahia.",
     publishedAt: '2026-12-07T14:57:00.000Z',
     estimatedReadTime: 11,
-    featured: true,
+    featured: false,
     mainImageUrl: '/images/blog/post-46-stf-adi-6528-dispensa-alvara-baixo-risco-licenciamento-ambiental-bahia.webp',
     mainImageAlt: "Imagem ilustrativa de pequeno imóvel comercial de esquina com portas de enrolar, numa rua arborizada, com galpões industriais ao fundo",
     mainImageCaption: "A dispensa de alvará depende da classificação de risco por CNAE, e a licença ambiental depende do enquadramento por tipologia, porte e potencial poluidor.",
@@ -12348,7 +14356,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "A Resolução CONAMA nº 357/2005, em seu art. 46, exige que o responsável por fonte poluidora de recursos hídricos apresente ao órgão ambiental, até 31 de março de cada ano, a declaração de carga poluidora referente ao ano anterior, com a caracterização qualitativa e quantitativa do efluente. Os dados devem ser coerentes com o automonitoramento, com o "
+                            "text": "A Resolução CONAMA nº 430/2011, em seu art. 28, exige que o responsável por fonte poluidora de recursos hídricos apresente ao órgão ambiental, até 31 de março de cada ano, a declaração de carga poluidora referente ao ano anterior, com a caracterização qualitativa e quantitativa do efluente. Os dados devem ser coerentes com o automonitoramento, com o "
                       },
                       {
                             "_type": "span",
@@ -13924,7 +15932,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " é a declaração anual das atividades exercidas no ano anterior, entregue entre 1º de janeiro e 31 de março. O conteúdo varia com a atividade: consumo de matérias-primas e combustíveis, geração e destinação de resíduos sólidos, emissões atmosféricas, efluentes líquidos, produtos químicos utilizados e, para transportadores, cargas perigosas movimentadas. Os dados precisam coincidir com os registros do "
+                            "text": " é a declaração anual das atividades exercidas no ano anterior, entregue entre 1º de fevereiro e 31 de março. O conteúdo varia com a atividade: consumo de matérias-primas e combustíveis, geração e destinação de resíduos sólidos, emissões atmosféricas, efluentes líquidos, produtos químicos utilizados e, para transportadores, cargas perigosas movimentadas. Os dados precisam coincidir com os registros do "
                       },
                       {
                             "_type": "span",

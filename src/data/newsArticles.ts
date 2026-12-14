@@ -15,6 +15,7 @@ export const NEWS_ARTICLE_IDS: readonly string[] = [
   'post-46', // STF, ADI 6.528, dispensa de alvará para baixo risco
   'post-47', // Portaria SEMAC 006/2026, LAC em Porto Seguro
   'post-48', // PNSB 2024 do IBGE, lixões
+  'post-49', // CONAMA, 152ª reunião, grandes geradores e RETP
 ]
 
 // O Google Notícias pede só artigos publicados nos últimos dois dias.

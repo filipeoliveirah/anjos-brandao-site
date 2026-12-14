@@ -126,7 +126,7 @@ export const POST_27 = {
     pLink([
       { text: 'O ' },
       { text: 'RAPP do IBAMA', strong: true },
-      { text: ' é a declaração anual das atividades exercidas no ano anterior, entregue entre 1º de janeiro e 31 de março. O conteúdo varia com a atividade: consumo de matérias-primas e combustíveis, geração e destinação de resíduos sólidos, emissões atmosféricas, efluentes líquidos, produtos químicos utilizados e, para transportadores, cargas perigosas movimentadas. Os dados precisam coincidir com os registros do ' },
+      { text: ' é a declaração anual das atividades exercidas no ano anterior, entregue entre 1º de fevereiro e 31 de março. O conteúdo varia com a atividade: consumo de matérias-primas e combustíveis, geração e destinação de resíduos sólidos, emissões atmosféricas, efluentes líquidos, produtos químicos utilizados e, para transportadores, cargas perigosas movimentadas. Os dados precisam coincidir com os registros do ' },
       { text: 'SINIR e da DMR estadual', link: '/blog/logistica-reversa-dmr-sinir-residuos-bahia' },
       { text: ' e com os laudos entregues ao INEMA, porque os órgãos cruzam informações.' },
     ]),
