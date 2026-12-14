@@ -138,13 +138,21 @@ test('malformed or ambiguous articles stop before creating an issue', async () =
 })
 
 test('changed audience, HTML, unsubscribe URL, state or parallel creation block sending', async () => {
-  for (const change of [{ segment_id: randomUUID() }, { html: '' }, { text: 'sem link' }, { status: 'scheduled' }, { scheduled_at: START }, { race: true }]) {
+  for (const change of [{ segment_id: randomUUID() }, { html: '' }, { text: 'sem link' }, { status: 'scheduled' },
+    { reply_to: 'outro@example.com' }, { reply_to: ['contato@anjosbrandao.eco.br', 'outro@example.com'] },
+    { scheduled_at: START }, { race: true }]) {
     const f = fixture()
     f.changeDraft = entry => ({ ...entry, ...change })
     f.race = change.race
     await assert.rejects(f.run())
     assert.deepEqual(f.writes, ['/broadcasts'])
   }
+})
+
+test('accepts the verified reply address returned as a single-element list', async () => {
+  const f = fixture()
+  f.changeDraft = entry => ({ ...entry, reply_to: [entry.reply_to] })
+  assert.equal((await f.run()).artigos, 1)
 })
 
 test('unknown provider result leaves draft for review and never retries a write', async () => {

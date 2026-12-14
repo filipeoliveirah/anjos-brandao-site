@@ -158,7 +158,9 @@ export async function runDigest({ now = Date.now(), startAt, apiKey, send = fals
   if (!UUID.test(created?.id)) throw Error('Rascunho não confirmado.')
   const path = '/broadcasts/' + created.id
   const draft = await api(path)
+  const replies = Array.isArray(draft?.reply_to) ? draft.reply_to : [draft?.reply_to]
   if (draft?.id !== created.id || !correctSegment(draft) || draft.status !== 'draft' || draft.scheduled_at ||
+      replies.length !== 1 || replies[0] !== edition.reply_to ||
       draft.name !== edition.name || draft.subject !== edition.subject || draft.from !== edition.from ||
       draft.html !== edition.html || draft.text !== edition.text || !draft.html.includes('href="' + UNSUBSCRIBE + '"') ||
       !draft.text.includes(UNSUBSCRIBE)) throw Error('Edição divergente. Revisar no Resend.')
