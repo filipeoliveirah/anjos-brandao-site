@@ -1,3 +1,4 @@
+import Newsletter, { NewsletterInvite, newsletterEnabled } from '../blog/Newsletter/Newsletter'
 import { useState, useMemo } from 'react'
 import Header from '../layout/Header/Header'
 import LeadForm from '../ui/LeadForm/LeadForm'
@@ -36,6 +37,13 @@ export default function BlogPostTemplate({ post }: BlogPostTemplateProps) {
   const readTime = post.estimatedReadTime || 5
 
   const tocItems = useMemo(() => extractHeadingsFromPortableText(post.body), [post.body])
+
+  // Place the invitation between sections, never over text or inside a list.
+  const split = newsletterEnabled && post.body.length >= 8
+    ? post.body.findIndex((block, index) => index >= Math.floor(post.body.length * 0.55)
+      && index < post.body.length - 2 && block._type === 'block' && !block.listItem
+      && ['normal', 'h2', 'h3'].includes(block.style))
+    : -1
 
   let imageUrl = post.mainImageUrl || '/images/hero-bg-3000.webp'
   if (post.mainImage && !post.mainImageUrl) {
@@ -189,7 +197,13 @@ export default function BlogPostTemplate({ post }: BlogPostTemplateProps) {
             <div className={styles.articleContainer}>
               <TableOfContents items={tocItems} />
 
-              <PortableTextRenderer value={post.body} />
+              {split > 0 ? (
+                <>
+                  <PortableTextRenderer value={post.body.slice(0, split)} />
+                  <NewsletterInvite />
+                  <PortableTextRenderer value={post.body.slice(split)} />
+                </>
+              ) : <PortableTextRenderer value={post.body} />}
 
               <div className={styles.shareBar}>
                 <span className={styles.shareLabel}>Compartilhar artigo:</span>
@@ -221,6 +235,8 @@ export default function BlogPostTemplate({ post }: BlogPostTemplateProps) {
                   </button>
                 </div>
               </div>
+
+              <Newsletter />
 
               {post.author && <AuthorBio author={post.author} />}
             </div>

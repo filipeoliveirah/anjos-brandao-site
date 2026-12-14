@@ -163,3 +163,34 @@ test('an internal test uses a separate event, excluded from production conversio
   assert.equal(window.dataLayer[0].is_test, true)
   assert.equal(window.dataLayer.filter((item) => item.event === 'ambiental_form_success').length, 0)
 })
+
+test('untagged blog entry keeps only the source origin, then yields to a new campaign', (t) => {
+  const base = 'https://www.anjosbrandao.eco.br'
+  browserEnvironment(t, base + '/blog/renovacao?private=hidden#intro')
+  document.referrer = 'https://www.google.com/search?q=hidden'
+  const first = captureLeadAttribution()
+  assert.equal(first.landing_page, base + '/blog/renovacao')
+  assert.equal(first.referrer, 'https://www.google.com')
+  assert.equal(first.utm_medium, undefined)
+  assert.doesNotMatch(JSON.stringify(first), /hidden|intro/)
+  window.location = new URL(base + '/licenciamento-ambiental')
+  assert.deepEqual(captureLeadAttribution(), first)
+  window.location = new URL(base + '/pgrs?gclid=Ab123')
+  assert.equal(captureLeadAttribution().gclid, 'Ab123')
+  window.location = new URL(base + '/blog')
+  assert.equal(captureLeadAttribution().gclid, 'Ab123')
+})
+
+test('a blog entry without an external referrer never guesses a source', (t) => {
+  browserEnvironment(t, 'https://www.anjosbrandao.eco.br/blog')
+  document.referrer = ''
+  const entry = captureLeadAttribution()
+  assert.equal(entry.referrer, '')
+  assert.equal(entry.utm_source, undefined)
+})
+
+test('an internal referral is not a new blog landing', (t) => {
+  browserEnvironment(t, 'https://www.anjosbrandao.eco.br/blog/licenciamento')
+  document.referrer = 'https://anjosbrandao.eco.br/'
+  assert.equal(captureLeadAttribution().landing_page, undefined)
+})

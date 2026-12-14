@@ -47,10 +47,23 @@ export function captureLeadAttribution(): LeadAttribution {
     if (value && value.length <= 1024 && !/[\u0000-\u001f]/.test(value)) current[key] = value
   }
   // A new campaign replaces the previous campaign rather than mixing their IDs.
-  const attribution = Object.keys(current).length ? {
+  // A blog visit without ad tags still has a landing page. Keep only the
+  // external origin, never a search query or an assumed traffic category.
+  const tagged = Object.keys(current).length > 0
+  const blogEntry = /^\/blog(?:\/|$)/.test(window.location.pathname)
+  let source = ''
+  let internal = false
+  if (!tagged && blogEntry && document.referrer) {
+    try {
+      const ref = new URL(document.referrer)
+      internal = ref.hostname.replace(/^www\./, '') === window.location.hostname.replace(/^www\./, '')
+      if (/^https?:$/.test(ref.protocol) && !internal) source = ref.origin
+    } catch { /* Missing source is not proof of direct traffic. */ }
+  }
+  const attribution = tagged || (blogEntry && !internal && !saved.landing_page) ? {
     ...current,
     landing_page: pageWithoutQuery(window.location.href),
-    referrer: pageWithoutQuery(document.referrer),
+    referrer: tagged ? pageWithoutQuery(document.referrer) : source,
     captured_at: new Date().toISOString(),
   } : saved
   memoryAttribution = attribution
