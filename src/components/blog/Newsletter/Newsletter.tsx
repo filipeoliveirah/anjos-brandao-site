@@ -3,7 +3,6 @@ import type { FormEvent } from 'react'
 import styles from './Newsletter.module.css'
 
 const HIDE_UNTIL = 'ab-novidades-ocultar-ate'
-const FEED = 'https://www.anjosbrandao.eco.br/rss.xml'
 export const newsletterEnabled = import.meta.env.VITE_NEWSLETTER_ENABLED === 'true'
 
 function rememberDismissal() {
@@ -105,7 +104,6 @@ export default function Newsletter() {
           </details>
         </form>
       )}
-      <a className={styles.rss} href={FEED}>Acompanhar pelo RSS</a>
     </aside>
   )
 }

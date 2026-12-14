@@ -28,10 +28,9 @@
 .box button:disabled { opacity: .72; cursor: progress; }
 .box label.consent { font-size: 1.45rem; font-weight: 400; gap: 1rem; align-items: flex-start; cursor: pointer; }
 .consent input[type="checkbox"] { flex: none; height: 1.8rem; width: 1.8rem; margin: .1rem 0; accent-color: #23563d; }
-.box details, .box .rss { font-size: 1.4rem; margin-top: 1.3rem; }
+.box details { font-size: 1.4rem; margin-top: 1.3rem; }
 .box summary { cursor: pointer; }
 .box a { color: #204e36; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .3rem; }
-.box .rss { display: inline-block; }
 .box [role="alert"] { color: #912c1f; font-weight: 700; }
 .invite {
   display: flex; align-items: center; justify-content: space-between; background: #e5ece4;
