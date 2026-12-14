@@ -1,6 +1,7 @@
 import { createCipheriv, createDecipheriv, createHmac, randomBytes } from 'node:crypto'
 
 const SITE = 'https://www.anjosbrandao.eco.br'
+const PRODUCTION_SEGMENT = '8e98ce1f-b822-47ff-afe3-dabceea14147'
 const CONFIRM_PATH = '/confirmar-inscricao#confirmar-newsletter='
 const TTL = 24 * 60 * 60 * 1000
 const RESEND_WINDOW = 30 * 60 * 1000
@@ -108,6 +109,8 @@ export default async function handler(req: any, res: any) {
   const secret = process.env.NEWSLETTER_SECRET?.trim()
   const segment = process.env.NEWSLETTER_SEGMENT_ID?.trim()
   if (process.env.VITE_NEWSLETTER_ENABLED !== 'true' || !apiKey || !secret || secret.length < 32 || !segment || !UUID.test(segment)) return reply(503)
+  // Fail closed if the preview and live lists are accidentally swapped.
+  if ((process.env.VERCEL_ENV === 'production') !== (segment === PRODUCTION_SEGMENT)) return reply(503)
   const ip = req.headers['x-real-ip'] || req.socket?.remoteAddress || 'unknown'
   if (!allow(secret, String(ip), confirming)) {
     res.setHeader('Retry-After', '600')
@@ -132,9 +135,9 @@ export default async function handler(req: any, res: any) {
       from: 'Anjos Brandão Soluções Ambientais <contato@anjosbrandao.eco.br>',
       to: [email],
       subject: 'Confirme sua inscrição nas novidades da Anjos Brandão',
-      text: 'Para receber novidades do blog ambiental, abra o link e confirme sua inscrição em até 24 horas.\n\n' + link +
+      text: 'Para receber o resumo semanal quando houver novidades do blog ambiental, abra o link e confirme sua inscrição em até 24 horas.\n\n' + link +
         '\n\nVocê poderá cancelar a inscrição em cada edição. Se não fez este pedido, ignore esta mensagem.',
-      html: '<p>Para receber novidades do blog ambiental da Anjos Brandão, abra o link e confirme sua inscrição em até 24 horas.</p>' +
+      html: '<p>Para receber o resumo semanal quando houver novidades do blog ambiental da Anjos Brandão, abra o link e confirme sua inscrição em até 24 horas.</p>' +
         '<p><a href="' + link + '">Revisar e confirmar inscrição</a></p>' +
         '<p>Você poderá cancelar a inscrição em cada edição. Se não fez este pedido, ignore esta mensagem.</p>',
     }, idempotencyKey)

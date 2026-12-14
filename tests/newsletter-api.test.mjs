@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import handler from '../api/newsletter.ts'
 
 const origin = 'https://www.anjosbrandao.eco.br'
-const segment = 'a123bbf1-ca35-498f-b9b6-5907cf80ba76'
+const segment = '8e98ce1f-b822-47ff-afe3-dabceea14147'
 const contact = '8717f92a-55dd-4db6-9308-122033eb6368'
 const email = 'leitor+blog@example.com'
 const signup = { email, consent: true, website: '' }
@@ -120,7 +120,9 @@ test('malformed, modified, expired and cross-segment tokens have no effect', asy
     assert.equal((await invoke({ token: bad })).status, 400)
   }
   process.env.NEWSLETTER_SEGMENT_ID = contact
+  process.env.VERCEL_ENV = 'preview'
   assert.equal((await invoke({ token })).status, 400)
+  process.env.VERCEL_ENV = 'production'
   process.env.NEWSLETTER_SEGMENT_ID = segment
   const tomorrow = Date.now() + 86_400_001
   t.mock.method(Date, 'now', () => tomorrow)
@@ -194,6 +196,11 @@ test('disabled signups do not contact Resend and preview links stay on the trust
   process.env.VITE_NEWSLETTER_ENABLED = 'true'
   process.env.VERCEL_ENV = 'preview'
   const preview = 'https://' + process.env.VERCEL_URL
+  assert.equal((await invoke(signup, { origin: preview })).status, 503)
+  process.env.NEWSLETTER_SEGMENT_ID = 'a123bbf1-ca35-498f-b9b6-5907cf80ba76'
   assert.equal((await invoke(signup, { origin: preview })).status, 202)
   assert.ok(calls.at(-1).payload.text.includes(preview + '/confirmar-inscricao#confirmar-newsletter='))
+  process.env.VERCEL_ENV = 'production'
+  assert.equal((await invoke(signup)).status, 503)
+  assert.equal(calls.length, 1)
 })

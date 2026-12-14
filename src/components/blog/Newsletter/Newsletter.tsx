@@ -94,7 +94,7 @@ export default function Newsletter() {
           </div>
           <label className={styles.consent}>
             <input type="checkbox" name="consent" required />
-            <span>Quero receber o boletim por e-mail. Posso cancelar em qualquer edição.</span>
+            <span>Quero receber por e-mail um resumo semanal, só quando houver novidades. Posso cancelar em qualquer edição.</span>
           </label>
           {error && <p role="alert">{error}</p>}
           <details>

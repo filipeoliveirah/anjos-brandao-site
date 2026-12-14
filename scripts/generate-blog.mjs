@@ -42,6 +42,12 @@ try {
   const staticRoutes = ['/', '/licenciamento-ambiental', '/pgrs', '/inventario-florestal', '/autorizacao-supressao-vegetal', '/resgate-fauna-flora']
   await fs.writeFile('dist/sitemap.xml', generateSitemap(posts, [...staticRoutes, ...routes]))
   await fs.writeFile('dist/rss.xml', generateRss(posts))
+  // Public metadata for the same published routes; no reader or tracking data.
+  await fs.writeFile('dist/boletim.json', JSON.stringify({
+    version: 1,
+    enabled: process.env.VITE_NEWSLETTER_ENABLED === 'true',
+    posts: posts.map(({ _id, slug, title, publishedAt }) => ({ id: _id, slug, title, publishedAt })),
+  }))
   console.log(`Blog: ${posts.length} articles, ${routes.length} HTML pages, sitemap and RSS generated.`)
 } finally {
   await server.close()
