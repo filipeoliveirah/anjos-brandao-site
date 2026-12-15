@@ -377,7 +377,7 @@ export default function App({ initialData }: { initialData?: BlogSnapshot }) {
           <BlogPostTemplate key={currentPost.slug} post={currentPost} />
         ) : (
           <div style={{ minHeight: '100vh', background: 'var(--ab-offwhite)' }}>
-            <Header />
+            <Header solid />
             <div style={{ paddingTop: '20rem', textAlign: 'center', fontFamily: 'Gothic A1, sans-serif' }}>
               <h2>{blogLoading ? 'Carregando publicação...' : 'Artigo não encontrado'}</h2>
               {!blogLoading && (
@@ -403,7 +403,7 @@ export default function App({ initialData }: { initialData?: BlogSnapshot }) {
           />
         ) : (
           <div style={{ minHeight: '100vh', background: 'var(--ab-offwhite)' }}>
-            <Header />
+            <Header solid />
             <div style={{ paddingTop: '20rem', textAlign: 'center', fontFamily: 'Gothic A1, sans-serif' }}>
               <h2>{blogLoading ? 'Carregando categoria...' : 'Categoria não encontrada'}</h2>
               {!blogLoading && (
@@ -423,7 +423,7 @@ export default function App({ initialData }: { initialData?: BlogSnapshot }) {
           <AuthorPageTemplate key={pathname} initialPage={blogPage} author={currentAuthor} posts={blogPosts} loading={blogLoading} />
         ) : (
           <div style={{ minHeight: '100vh', background: 'var(--ab-offwhite)' }}>
-            <Header />
+            <Header solid />
             <div style={{ paddingTop: '20rem', textAlign: 'center', fontFamily: 'Gothic A1, sans-serif' }}>
               <h2>Autor não encontrado</h2>
               <p style={{ marginTop: '2rem' }}>

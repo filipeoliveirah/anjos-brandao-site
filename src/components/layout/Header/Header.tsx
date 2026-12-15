@@ -17,7 +17,8 @@ const NAV_ITEMS = [
 // Sourced from detailedServices so the menu can't drift out of sync with the real pages.
 const SERVICE_LINKS = Object.values(detailedServices).map((s) => ({ slug: s.slug, title: s.title }))
 
-export default function Header({ pathname }: { pathname?: string } = {}) {
+// solid: fundo escuro desde o topo, para páginas sem hero escuro (texto do menu é claro).
+export default function Header({ pathname, solid = false }: { pathname?: string; solid?: boolean } = {}) {
   const [isSticky, setIsSticky] = useState(false)
   const [isOffset, setIsOffset] = useState(false)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -57,7 +58,7 @@ export default function Header({ pathname }: { pathname?: string } = {}) {
     return () => window.removeEventListener('resize', close)
   }, [])
 
-  const headerCls = [styles.header, isSticky && styles.sticky, isOffset && styles.offset]
+  const headerCls = [styles.header, (isSticky || solid) && styles.sticky, isOffset && styles.offset]
     .filter(Boolean).join(' ')
 
   const contentCls = [styles.content, isMenuOpen && styles.open].filter(Boolean).join(' ')
