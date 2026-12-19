@@ -27,7 +27,7 @@ export default async function handler(req: any, res: any) {
 
   try {
     const body = req.body || {}
-    const { nome, empresa, telefone, demanda, mensagem, request_id, submitted_at, attribution, page_path } = body
+    const { nome, empresa = '', telefone, demanda, mensagem, request_id, submitted_at, attribution, page_path } = body
     if (typeof nome !== 'string' || typeof empresa !== 'string' || typeof telefone !== 'string' ||
         nome.length > 150 || empresa.length > 200 || telefone.length > 30 ||
         (mensagem !== undefined && (typeof mensagem !== 'string' || mensagem.length > 4000)) ||
@@ -35,15 +35,23 @@ export default async function handler(req: any, res: any) {
       return res.status(400).json({ error: 'Dados de contato inválidos.' })
     }
 
+    // Client-provided path selects the form layout only, not verified attribution.
+    const shortForm = page_path === '/licenciamento-ambiental' || page_path === '/licenciamento-ambiental/'
     const plainNome = nome.replace(/<[^>]*>?/gm, '').trim()
-    const plainEmpresa = empresa.replace(/<[^>]*>?/gm, '').trim()
+    const company = empresa.replace(/<[^>]*>?/gm, '').trim()
+    const invalidName = shortForm
+      ? !/^[\p{L}\p{M} .’'-]+$/u.test(nome.trim()) || (nome.match(/\p{L}/gu)?.length ?? 0) < 2
+      : plainNome.split(/\s+/).filter((part: string) => part.length >= 2).length < 2
+    const invalidCompany = company.length < 2 && !(shortForm && !empresa.trim())
     const waCleanNumber = telefone.replace(/\D/g, '')
-    if (plainNome.split(/\s+/).filter((part: string) => part.length >= 2).length < 2 ||
-        plainEmpresa.length < 2 || !/^\d{10,11}$/.test(waCleanNumber) ||
+    if (invalidName || invalidCompany || (shortForm && !/^[\d\s().-]+$/.test(telefone)) ||
+        !/^\d{10,11}$/.test(waCleanNumber) ||
         Number(waCleanNumber.slice(0, 2)) < 11 ||
+        (shortForm && waCleanNumber.length === 10 && !/^[2-6]$/.test(waCleanNumber[2])) ||
         (waCleanNumber.length === 11 && waCleanNumber[2] !== '9')) {
-      return res.status(400).json({ error: 'Informe nome completo, empresa e telefone com DDD.' })
+      return res.status(400).json({ error: shortForm ? 'Informe nome e telefone com DDD.' : 'Informe nome completo, empresa e telefone com DDD.' })
     }
+    const plainEmpresa = company || 'Empresa não informada — confirmar na triagem'
     if (request_id !== undefined && (typeof request_id !== 'string' || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(request_id))) {
       return res.status(400).json({ error: 'Identificador de solicitação inválido.' })
     }

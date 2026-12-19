@@ -5,6 +5,22 @@
   text-align: left;
 }
 
+.compact .field {
+  margin-bottom: 1.8rem;
+}
+
+.compact input {
+  scroll-margin-top: 12rem;
+}
+
+.compact .emailFallbackLink {
+  display: block;
+  text-align: center;
+  margin: 1.2rem auto;
+  padding: 1rem;
+  font-size: 1.5rem;
+}
+
 .fieldRow {
   display: flex;
   gap: 3.2rem;

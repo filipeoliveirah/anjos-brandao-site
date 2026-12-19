@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, FormEvent, ChangeEvent } from 'react'
 import { captureLeadAttribution, recordLeadSuccess } from '../../../lib/leadAttribution'
+import { measurementTest, trackLeadStep, trackTestReceipt } from '../../../lib/leadFunnel'
 import Button from '../Button/Button'
 import styles from './LeadForm.module.css'
 
@@ -10,6 +11,7 @@ const MESSAGE_PROMPTS: Record<string, string> = {
 }
 
 interface LeadFormProps {
+  compactLicensing?: boolean
   constructionPlan?: boolean
   defaultDemanda?: string
   ctaText?: string
@@ -102,7 +104,17 @@ export function validatePhone(phone: string): string | null {
   return null
 }
 
-export default function LeadForm({ constructionPlan = false, defaultDemanda = '', ctaText = 'Enviar Solicitação' }: LeadFormProps) {
+function validateShortName(value: string) {
+  const name = value.trim()
+  return name.length <= 150 && /^[\p{L}\p{M} .’'-]+$/u.test(name) && (name.match(/\p{L}/gu)?.length ?? 0) >= 2
+    ? null : 'Informe seu nome com pelo menos duas letras.'
+}
+
+export default function LeadForm({ compactLicensing = false, constructionPlan = false, defaultDemanda = '', ctaText = 'Enviar Solicitação' }: LeadFormProps) {
+  const validateName = compactLicensing ? validateShortName : validateNomeCompleto
+  const formRef = useRef<HTMLFormElement>(null)
+  const viewed = useRef(false)
+  const started = useRef(false)
   const [submitted, setSubmitted] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState('')
@@ -121,6 +133,30 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
   const [touched, setTouched] = useState<{ [key: string]: boolean }>({})
   const [errors, setErrors] = useState<{ [key: string]: string | null }>({})
 
+  const markView = () => {
+    if (!compactLicensing || viewed.current) return
+    viewed.current = true
+    trackLeadStep('lead_form_view')
+  }
+  const markStart = () => {
+    if (!compactLicensing || started.current) return
+    markView()
+    started.current = true
+    trackLeadStep('lead_form_start')
+  }
+
+  useEffect(() => {
+    if (!compactLicensing || submitted || !formRef.current || typeof IntersectionObserver === 'undefined') return
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= 0.2)) {
+        markView()
+        observer.disconnect()
+      }
+    }, { threshold: 0.2 })
+    observer.observe(formRef.current)
+    return () => observer.disconnect()
+  }, [compactLicensing, submitted])
+
   useEffect(() => {
     if (defaultDemanda) {
       setFormData((prev) => ({ ...prev, demanda: defaultDemanda }))
@@ -136,7 +172,7 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
 
   const validateField = (field: string, value: string) => {
     let error: string | null = null
-    if (field === 'nome') error = validateNomeCompleto(value)
+    if (field === 'nome') error = validateName(value)
     if (field === 'empresa') error = validateEmpresa(value)
     if (field === 'telefone') error = validatePhone(value)
 
@@ -145,6 +181,7 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
   }
 
   const handlePhoneChange = (e: ChangeEvent<HTMLInputElement>) => {
+    markStart()
     const formatted = formatBRPhone(e.target.value)
     setFormData((prev) => ({ ...prev, telefone: formatted }))
     if (touched.telefone) {
@@ -153,6 +190,7 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
   }
 
   const handleChange = (field: string, value: string) => {
+    markStart()
     setFormData((prev) => ({ ...prev, [field]: value }))
     if (touched[field]) {
       validateField(field, value)
@@ -193,14 +231,19 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
     e.preventDefault()
     if (submitting.current || submitted) return
 
-    const errNome = validateNomeCompleto(formData.nome)
-    const errEmpresa = validateEmpresa(formData.empresa)
+    const errNome = validateName(formData.nome)
+    const errEmpresa = compactLicensing ? null : validateEmpresa(formData.empresa)
     const errPhone = validatePhone(formData.telefone)
 
     setTouched({ nome: true, empresa: true, telefone: true })
     setErrors({ nome: errNome, empresa: errEmpresa, telefone: errPhone })
 
     if (errNome || errEmpresa || errPhone) {
+      if (compactLicensing) {
+        const field = errNome ? 'nome' : 'telefone'
+        trackLeadStep('lead_form_blocked', { field, reason: formData[field].trim() ? 'invalid' : 'missing' })
+        formRef.current?.querySelector<HTMLInputElement>('#' + field)?.focus()
+      }
       return
     }
 
@@ -208,25 +251,31 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
     setIsSubmitting(true)
     setSubmitError('')
 
-    const fingerprint = JSON.stringify(formData)
-    if (!pendingRequest.current || pendingRequest.current.fingerprint !== fingerprint) {
-      pendingRequest.current = {
-        fingerprint,
-        body: {
-          ...formData,
-          // The API already expects DDD + number, without the optional country code.
-          telefone: formatBRPhone(splitBRPhone(formData.telefone)!.digits),
-          request_id: crypto.randomUUID(),
-          submitted_at: new Date().toISOString(),
-          attribution: captureLeadAttribution(),
-          page_path: window.location.pathname,
-          registroTeste: new URLSearchParams(window.location.search).get('measurement_test') === '1',
-        },
-      }
+    if (compactLicensing) {
+      markStart()
+      trackLeadStep('lead_form_attempt')
     }
-    // Reuse the whole snapshot on retry: Resend checks both the key and payload.
-    const request = pendingRequest.current.body
+    let failure: 'network' | 'rejected' | 'server' | 'unconfirmed' = 'network'
     try {
+      const fingerprint = JSON.stringify(formData)
+      if (!pendingRequest.current || pendingRequest.current.fingerprint !== fingerprint) {
+        pendingRequest.current = {
+          fingerprint,
+          body: {
+            ...formData,
+            ...(compactLicensing && formData.mensagem.trim() ? { mensagem: 'Município: ' + formData.mensagem.trim() } : {}),
+            // The API already expects DDD + number, without the optional country code.
+            telefone: formatBRPhone(splitBRPhone(formData.telefone)!.digits),
+            request_id: crypto.randomUUID(),
+            submitted_at: new Date().toISOString(),
+            attribution: captureLeadAttribution(),
+            page_path: window.location.pathname,
+            registroTeste: measurementTest(),
+          },
+        }
+      }
+      // Reuse the whole snapshot on retry: Resend checks both the key and payload.
+      const request = pendingRequest.current.body
       const response = await fetch('/api/send-lead', {
         method: 'POST',
         headers: {
@@ -235,19 +284,44 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
         body: JSON.stringify(request),
         signal: AbortSignal.timeout(15000),
       })
+      failure = response.ok ? 'unconfirmed' : response.status >= 500 ? 'server' : 'rejected'
       const result = await response.json()
       if (!response.ok || result.success !== true || typeof result.id !== 'string' || !result.id) {
         throw new Error('Solicitação não confirmada pelo servidor')
       }
       setSubmitted(true)
       // GTM owns the Ads/GA4/Meta tags; only this accepted-request event feeds them.
-      recordLeadSuccess(result.id, String(request.demanda), String(request.page_path), result.registroTeste === true || request.registroTeste === true)
-    } catch {
+      const test = result.registroTeste === true || request.registroTeste === true
+      try {
+        recordLeadSuccess(result.id, String(request.demanda), String(request.page_path), test)
+        if (compactLicensing && test) trackTestReceipt()
+      } catch {
+        // An unavailable tag must never invite a duplicate submission.
+      }
+    } catch (error) {
+      if (compactLicensing) trackLeadStep('lead_form_error', { reason: error instanceof Error && error.name === 'TimeoutError' ? 'timeout' : failure })
       setSubmitError('Não conseguimos confirmar o envio. Tente novamente ou fale conosco pelo WhatsApp.')
     } finally {
       submitting.current = false
       setIsSubmitting(false)
     }
+  }
+
+  const shortWhatsApp = (
+    <a className={styles.emailFallbackLink} target="_blank" rel="noopener noreferrer"
+      href="https://wa.me/5571996150067?text=Ol%C3%A1%21%20Preciso%20de%20ajuda%20com%20licenciamento%20ambiental."
+      onClick={() => trackLeadStep('lead_whatsapp_click', { placement: 'form' })}>
+      Falar pelo WhatsApp
+    </a>
+  )
+
+  if (submitted && compactLicensing) {
+    return (
+      <div className={styles.success} role="status">
+        <h4>Pedido de avaliação recebido!</h4>
+        <p>Nossa equipe entrará em contato pelo número informado. Não é preciso enviar outra mensagem.</p>
+      </div>
+    )
   }
 
   if (submitted) {
@@ -294,89 +368,106 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
   }
 
   return (
-    <form className={styles.form} onSubmit={handleSubmit} noValidate>
+    <form ref={formRef} className={`${styles.form} ${compactLicensing ? styles.compact : ''}`} onSubmit={handleSubmit} noValidate>
       <div className={`${styles.field} ${touched.nome && errors.nome ? styles.hasError : ''}`}>
-        <label htmlFor="nome">Nome completo</label>
+        <label htmlFor="nome">{compactLicensing ? 'Nome' : 'Nome completo'}</label>
         <input
           type="text"
           id="nome"
           required
           autoComplete="name"
           maxLength={150}
-          placeholder="Ex: João da Silva"
+          placeholder={compactLicensing ? 'Seu nome' : 'Ex: João da Silva'}
+          aria-invalid={!!(touched.nome && errors.nome)}
+          aria-describedby={touched.nome && errors.nome ? 'erro-nome' : undefined}
           value={formData.nome}
           onChange={(e) => handleChange('nome', e.target.value)}
           onBlur={() => handleBlur('nome')}
         />
         {touched.nome && errors.nome && (
-          <span className={styles.errorText}>{errors.nome}</span>
+          <span id="erro-nome" role="alert" className={styles.errorText}>{errors.nome}</span>
         )}
       </div>
 
-      <div className={styles.fieldRow}>
-        <div className={`${styles.field} ${touched.empresa && errors.empresa ? styles.hasError : ''}`}>
-          <label htmlFor="empresa">Empresa / Empreendimento</label>
-          <input
-            type="text"
-            id="empresa"
-            required
-            autoComplete="organization"
-            maxLength={200}
-            placeholder="Ex: Construtora Exemplo"
-            value={formData.empresa}
-            onChange={(e) => handleChange('empresa', e.target.value)}
-            onBlur={() => handleBlur('empresa')}
-          />
-          {touched.empresa && errors.empresa && (
-            <span className={styles.errorText}>{errors.empresa}</span>
-          )}
-        </div>
+      <div className={compactLicensing ? undefined : styles.fieldRow}>
+        {!compactLicensing && (
+          <div className={`${styles.field} ${touched.empresa && errors.empresa ? styles.hasError : ''}`}>
+            <label htmlFor="empresa">Empresa / Empreendimento</label>
+            <input
+              type="text"
+              id="empresa"
+              required
+              autoComplete="organization"
+              maxLength={200}
+              placeholder="Ex: Construtora Exemplo"
+              value={formData.empresa}
+              onChange={(e) => handleChange('empresa', e.target.value)}
+              onBlur={() => handleBlur('empresa')}
+            />
+            {touched.empresa && errors.empresa && (
+              <span className={styles.errorText}>{errors.empresa}</span>
+            )}
+          </div>
+        )}
 
         <div className={`${styles.field} ${touched.telefone && errors.telefone ? styles.hasError : ''}`}>
-          <label htmlFor="telefone">WhatsApp / Telefone</label>
+          <label htmlFor="telefone">{compactLicensing ? 'WhatsApp ou telefone com DDD' : 'WhatsApp / Telefone'}</label>
           <input
             type="tel"
             id="telefone"
             required
             autoComplete="tel"
+            aria-invalid={!!(touched.telefone && errors.telefone)}
+            aria-describedby={touched.telefone && errors.telefone ? 'erro-telefone' : undefined}
             placeholder="(71) 99999-9999"
             value={formData.telefone}
             onChange={handlePhoneChange}
             onBlur={() => handleBlur('telefone')}
           />
           {touched.telefone && errors.telefone && (
-            <span className={styles.errorText}>{errors.telefone}</span>
+            <span id="erro-telefone" role="alert" className={styles.errorText}>{errors.telefone}</span>
           )}
         </div>
       </div>
 
-      <div className={styles.field}>
-        <label htmlFor="demanda">Tipo de demanda</label>
-        <select
-          id="demanda"
-          value={formData.demanda}
-          onChange={(e) => handleChange('demanda', e.target.value)}
-        >
-          <option value="Licenciamento Ambiental">Licenciamento Ambiental (LP, LI, LO)</option>
-          <option value="PGRS">{constructionPlan ? 'PGRCC — Plano de resíduos da obra' : 'PGRS / PGRCC — Elaboração ou atualização do plano'}</option>
-          <option value="Inventário Florestal">Inventário Florestal</option>
-          <option value="ASV">ASV — Autorização de Supressão Vegetal</option>
-          <option value="Fauna e Flora">Resgate e Monitoramento de Fauna e Flora</option>
-          <option value="Outra demanda">Outra demanda / consultoria técnica</option>
-        </select>
-      </div>
+      {compactLicensing ? (
+        <div className={styles.field}>
+          <label htmlFor="municipio">Município (opcional)</label>
+          <input id="municipio" type="text" autoComplete="address-level2" maxLength={120}
+            placeholder="Ex: Salvador" value={formData.mensagem}
+            onChange={(e) => handleChange('mensagem', e.target.value)} />
+        </div>
+      ) : (
+        <>
+          <div className={styles.field}>
+            <label htmlFor="demanda">Tipo de demanda</label>
+            <select
+              id="demanda"
+              value={formData.demanda}
+              onChange={(e) => handleChange('demanda', e.target.value)}
+            >
+              <option value="Licenciamento Ambiental">Licenciamento Ambiental (LP, LI, LO)</option>
+              <option value="PGRS">{constructionPlan ? 'PGRCC — Plano de resíduos da obra' : 'PGRS / PGRCC — Elaboração ou atualização do plano'}</option>
+              <option value="Inventário Florestal">Inventário Florestal</option>
+              <option value="ASV">ASV — Autorização de Supressão Vegetal</option>
+              <option value="Fauna e Flora">Resgate e Monitoramento de Fauna e Flora</option>
+              <option value="Outra demanda">Outra demanda / consultoria técnica</option>
+            </select>
+          </div>
 
-      <div className={styles.field}>
-        <label htmlFor="mensagem">{promptKey === 'PGRCC' ? 'Município, etapa da obra e prazo (opcional)' : 'Atividade, município e pendência (opcional)'}</label>
-        <textarea
-          id="mensagem"
-          rows={3}
-          maxLength={4000}
-          placeholder={MESSAGE_PROMPTS[promptKey] ?? 'Informe a atividade, o município, a pendência e o prazo, se houver.'}
-          value={formData.mensagem}
-          onChange={(e) => handleChange('mensagem', e.target.value)}
-        ></textarea>
-      </div>
+          <div className={styles.field}>
+            <label htmlFor="mensagem">{promptKey === 'PGRCC' ? 'Município, etapa da obra e prazo (opcional)' : 'Atividade, município e pendência (opcional)'}</label>
+            <textarea
+              id="mensagem"
+              rows={3}
+              maxLength={4000}
+              placeholder={MESSAGE_PROMPTS[promptKey] ?? 'Informe a atividade, o município, a pendência e o prazo, se houver.'}
+              value={formData.mensagem}
+              onChange={(e) => handleChange('mensagem', e.target.value)}
+            ></textarea>
+          </div>
+        </>
+      )}
 
       <Button
         variant="primary"
@@ -385,16 +476,21 @@ export default function LeadForm({ constructionPlan = false, defaultDemanda = ''
         className={styles.submitBtn}
         disabled={!interactive || isSubmitting}
       >
-        {isSubmitting ? 'Registrando solicitação...' : ctaText}
+        {isSubmitting ? 'Registrando solicitação...' : compactLicensing ? 'Enviar pedido de avaliação' : ctaText}
       </Button>
       {submitError && (
         <div role="alert" className={styles.errorText}>
           <p>{submitError}</p>
-          <a href={getWhatsAppUrl()} target="_blank" rel="noopener noreferrer" className={styles.emailFallbackLink}>
-            Conversar pelo WhatsApp
-          </a>
+          {compactLicensing ? (
+            <a href="mailto:contato@anjosbrandao.eco.br" className={styles.emailFallbackLink}>Enviar por e-mail</a>
+          ) : (
+            <a href={getWhatsAppUrl()} target="_blank" rel="noopener noreferrer" className={styles.emailFallbackLink}>
+              Conversar pelo WhatsApp
+            </a>
+          )}
         </div>
       )}
+      {compactLicensing && shortWhatsApp}
     </form>
   )
 }

@@ -318,6 +318,25 @@
   margin: 0 0 4rem;
 }
 
+.formSection.licensing {
+  padding-top: 4rem;
+}
+
+.licensing .formTitle {
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  margin: 0 auto 1.2rem;
+  max-width: 56rem;
+  line-height: 1.25;
+}
+
+.nextStep {
+  margin: 0 auto 2.4rem;
+  max-width: 56rem;
+  color: var(--ab-offwhite);
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
 .bottom {
   padding: 4rem 0 3.2rem;
   margin-top: 6rem;
