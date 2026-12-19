@@ -69,7 +69,7 @@ export const detailedServices: Record<string, ServiceDetail> = {
     id: 'licenciamento',
     slug: 'licenciamento-ambiental',
     title: 'Licenciamento Ambiental',
-    subhead: 'Pediram licença ou dispensa para contratar sua empresa? Também avaliamos licenças vencidas e renovações. Informe a atividade, o município e o prazo que recebeu.',
+    subhead: 'Pediram licença ou dispensa para contratar sua empresa? Também avaliamos licenças vencidas e renovações. Deixe seu nome e telefone para conversarmos sobre o seu caso.',
     description:
       'Consultoria para licenciamento, renovação e regularização ambiental de empresas na Bahia. Avaliação de licenças, condicionantes e documentos pendentes.',
     heroImage: '/images/services/hero-licenciamento.jpg',
