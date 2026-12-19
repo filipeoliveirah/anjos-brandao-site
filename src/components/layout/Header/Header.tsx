@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useScrollSpy } from '../../../hooks/useScrollSpy'
 import Button from '../../ui/Button/Button'
 import { detailedServices } from '../../../data/services'
+import { trackLeadStep } from '../../../lib/leadFunnel'
 import styles from './Header.module.css'
 
 const NAV_ITEMS = [
@@ -27,6 +28,8 @@ export default function Header({ pathname, solid = false }: { pathname?: string;
   const currentPath = pathname ?? (typeof window !== 'undefined' ? window.location.pathname : '')
   const currentSlug = currentPath.replace(/^\//, '').replace(/\/$/, '')
   const isServicePage = Boolean(detailedServices[currentSlug])
+  const licensing = currentSlug === 'licenciamento-ambiental'
+  const contactHref = licensing ? '#formulario' : '/#contato'
 
   useEffect(() => {
     const handleScroll = () => {
@@ -66,6 +69,10 @@ export default function Header({ pathname, solid = false }: { pathname?: string;
   const closeMenu = () => {
     setIsMenuOpen(false)
   }
+  const contact = () => {
+    closeMenu()
+    if (licensing) trackLeadStep('lead_cta_click', { placement: 'header' })
+  }
 
   return (
     <header className={headerCls}>
@@ -87,7 +94,7 @@ export default function Header({ pathname, solid = false }: { pathname?: string;
                 ? currentPath.startsWith('/blog')
                 : (activeId === id)
 
-              const itemHref = isBlog ? '/blog' : `/#${id}`
+              const itemHref = isBlog ? '/blog' : id === 'contato' ? contactHref : `/#${id}`
 
               if (isCapacidades) {
                 return (
@@ -162,7 +169,7 @@ export default function Header({ pathname, solid = false }: { pathname?: string;
                   <a
                     href={itemHref}
                     className={`${styles.navLink} ${isParentActive ? styles.active : ''}`}
-                    onClick={closeMenu}
+                    onClick={id === 'contato' ? contact : closeMenu}
                   >
                     {label}
                   </a>
@@ -172,7 +179,7 @@ export default function Header({ pathname, solid = false }: { pathname?: string;
           </ul>
         </nav>
         <div className={styles.cta}>
-          <Button variant="stroke" href="/#contato" onClick={closeMenu}>Contato</Button>
+          <Button variant="stroke" href={contactHref} onClick={contact}>Contato</Button>
         </div>
       </div>
 

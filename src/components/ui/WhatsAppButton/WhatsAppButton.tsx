@@ -1,4 +1,5 @@
 import styles from './WhatsAppButton.module.css'
+import { measurementTest, trackLeadStep } from '../../../lib/leadFunnel'
 
 export default function WhatsAppButton({ pathname }: { pathname?: string } = {}) {
   const currentPath = (pathname ?? (typeof window !== 'undefined' ? window.location.pathname : '')).replace(/\/$/, '')
@@ -11,6 +12,10 @@ export default function WhatsAppButton({ pathname }: { pathname?: string } = {})
   const whatsappUrl = `https://wa.me/5571996150067${message ? `?text=${encodeURIComponent(message)}` : ''}`
 
   const handleWhatsAppClick = () => {
+    if (currentPath === '/licenciamento-ambiental') {
+      trackLeadStep('lead_whatsapp_click', { placement: 'float' })
+      if (measurementTest()) return
+    }
     if (typeof (window as any).gtag === 'function') {
       (window as any).gtag('event', 'conversion', {
         send_to: 'AW-17024846270/mPfECNeE2OsaEL6TirY_',

@@ -3,6 +3,7 @@ import Header from '../layout/Header/Header'
 import Button from '../ui/Button/Button'
 import LeadForm from '../ui/LeadForm/LeadForm'
 import { ServiceDetail } from '../../data/services'
+import { trackLeadStep } from '../../lib/leadFunnel'
 import styles from './ServicePageTemplate.module.css'
 
 interface ServicePageTemplateProps {
@@ -23,6 +24,7 @@ const DEMANDA_BY_SLUG: Record<string, string> = {
 }
 
 export default function ServicePageTemplate({ service }: ServicePageTemplateProps) {
+  const licensing = service.slug === 'licenciamento-ambiental'
   const [openFaq, setOpenFaq] = useState<number | null>(0)
 
   const toggleFaq = (index: number) => setOpenFaq(openFaq === index ? null : index)
@@ -93,7 +95,10 @@ export default function ServicePageTemplate({ service }: ServicePageTemplateProp
           <p className={styles.heroSubhead}>{service.subhead}</p>
           {service.scopeNote && <p className={styles.scopeNote}>{service.scopeNote}</p>}
           <div className={styles.ctaRow}>
-            <Button variant="primary" href="#formulario" className={styles.heroCtaBtn}>{service.ctaText}</Button>
+            <Button variant="primary" href="#formulario" className={styles.heroCtaBtn}
+              onClick={licensing ? () => trackLeadStep('lead_cta_click', { placement: 'hero' }) : undefined}>
+              {licensing ? 'Solicitar avaliação' : service.ctaText}
+            </Button>
             {service.slug === 'pgrs' && <a className={styles.detailsLink} href="/pgrcc">Preciso de PGRCC para uma obra</a>}
             <a className={styles.detailsLink} href="#detalhes">Ver detalhes técnicos ↓</a>
           </div>
@@ -196,13 +201,22 @@ export default function ServicePageTemplate({ service }: ServicePageTemplateProp
         </div>
       </main>
 
-      <footer id="formulario" className={`${styles.formSection} h-dark-bg`}>
+      <footer id="formulario" className={`${styles.formSection} h-dark-bg ${licensing ? styles.licensing : ''}`}>
         <div className="row">
           <div className="column large-full">
             <div className={styles.formInner}>
-              <p className="subhead">{service.ctaText}</p>
-              <h2 className={styles.formTitle}>Solicite uma avaliação técnica</h2>
-              <LeadForm constructionPlan={service.slug === 'pgrcc'} defaultDemanda={DEMANDA_BY_SLUG[service.slug] ?? 'Outra demanda'} ctaText={service.ctaText} />
+              {licensing ? (
+                <>
+                  <h2 className={styles.formTitle}>Precisa regularizar sua licença ambiental?</h2>
+                  <p className={styles.nextStep}>Nossa equipe entra em contato para entender sua situação e orientar os próximos passos.</p>
+                </>
+              ) : (
+                <>
+                  <p className="subhead">{service.ctaText}</p>
+                  <h2 className={styles.formTitle}>Solicite uma avaliação técnica</h2>
+                </>
+              )}
+              <LeadForm key={service.slug} compactLicensing={licensing} constructionPlan={service.slug === 'pgrcc'} defaultDemanda={DEMANDA_BY_SLUG[service.slug] ?? 'Outra demanda'} ctaText={service.ctaText} />
             </div>
           </div>
         </div>

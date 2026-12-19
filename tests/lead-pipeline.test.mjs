@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import handler from '../api/send-lead.ts'
 import { captureLeadAttribution, recordLeadSuccess } from '../src/lib/leadAttribution.ts'
+import { trackLeadStep, trackTestReceipt } from '../src/lib/leadFunnel.ts'
 
 const REQUEST_ID = '31f79772-c91a-49e3-89e5-38df79a55c11'
 const validLead = () => ({
@@ -34,6 +35,36 @@ function env(t) {
     }
   })
 }
+
+test('licensing accepts a first name without company, preserving test separation and other forms', async (t) => {
+  env(t)
+  const provider = t.mock.method(globalThis, 'fetch', async () =>
+    new Response(JSON.stringify({ id: 'accepted-lic' }), { status: 200 }))
+  const lead = { ...validLead(), nome: 'Ana', empresa: '', demanda: 'Licenciamento Ambiental',
+    mensagem: 'Município: Salvador', page_path: '/licenciamento-ambiental', registroTeste: true }
+  for (const change of [{ nome: '1' }, { telefone: '71' }, { page_path: '/' }, { page_path: '/pgrs' }]) {
+    assert.equal((await invoke({ ...lead, ...change })).status, 400)
+  }
+  const result = await invoke(lead)
+  assert.equal(result.status, 200)
+  assert.equal(result.body.registroTeste, true)
+  assert.equal(provider.mock.callCount(), 1)
+  assert.match(provider.mock.calls[0].arguments[1].body, /Salvador/)
+})
+
+test('funnel diagnostics use GA4 only and never send form values or an additional conversion', (t) => {
+  const saved = globalThis.window
+  t.after(() => { if (saved === undefined) delete globalThis.window; else globalThis.window = saved })
+  const calls = []
+  globalThis.window = { location: { search: '' }, gtag: (...args) => calls.push(args) }
+  trackLeadStep('lead_form_blocked', { field: 'telefone', reason: 'invalid', nome: 'Valor privado' })
+  window.location.search = '?measurement_test=1'
+  trackLeadStep('lead_form_attempt')
+  trackTestReceipt()
+  assert.deepEqual(calls.map(c => c[1]), ['lead_form_blocked', 'qa_lead_form_attempt', 'qa_lead_form_received'])
+  assert.ok(calls.every(c => c[2].send_to === 'G-PQ41WY0E8D'))
+  assert.ok(!JSON.stringify(calls).includes('Valor privado'))
+})
 
 test('invalid or missing contact fields never reach the email provider', async (t) => {
   env(t)
