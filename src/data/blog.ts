@@ -14081,7 +14081,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes (revogada pela Resolução CONAMA nº 520/2026)",
+                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes",
                             "marks": [
                                   "fonte_5"
                             ]
@@ -18381,7 +18381,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes (revogada pela Resolução CONAMA nº 520/2026)",
+                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes",
                             "marks": [
                                   "fonte_0"
                             ]
@@ -24166,7 +24166,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                 "children": [
                       {
                             "_type": "span",
-                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes (revogada pela Resolução CONAMA nº 520/2026)",
+                            "text": "Resolução CONAMA nº 430/2011, lançamento de efluentes",
                             "marks": [
                                   "fonte_2"
                             ]

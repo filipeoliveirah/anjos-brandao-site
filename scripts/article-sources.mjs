@@ -77,7 +77,7 @@ export const LEGAL_SOURCES = [
   { label: 'Resolução CONAMA nº 418/2009, inspeção de emissões de veículos', publisher: CONAMA, url: CN(599), pattern: conama(418, 2009) },
   { label: 'Resolução CONAMA nº 420/2009, qualidade do solo e áreas contaminadas', publisher: CONAMA, url: CN(601), pattern: conama(420, 2009) },
   { label: 'Resolução CONAMA nº 428/2010, licenciamento que afeta unidade de conservação', publisher: CONAMA, url: CN(622), pattern: conama(428, 2010) },
-  { label: 'Resolução CONAMA nº 430/2011, lançamento de efluentes (revogada pela Resolução CONAMA nº 520/2026)', publisher: CONAMA, url: CN(627), pattern: conama(430, 2011) },
+  { label: 'Resolução CONAMA nº 430/2011, lançamento de efluentes', publisher: CONAMA, url: CN(627), pattern: conama(430, 2011), notes: { 'post-52': ' (revogada pela Resolução CONAMA nº 520/2026)' } },
   { label: 'Resolução CONAMA nº 436/2011, emissões de fontes fixas existentes', publisher: CONAMA, url: CN(640), pattern: conama(436, 2011) },
   { label: 'Resolução CONAMA nº 454/2012, material a ser dragado', publisher: CONAMA, url: CN(667), pattern: conama(454, 2012) },
   { label: 'Resolução CONAMA nº 462/2014, licenciamento de energia eólica', publisher: CONAMA, url: CN(677), pattern: conama(462, 2014) },
@@ -194,7 +194,8 @@ export function sourcesFor(post) {
     .map((source) => ({ source, at: text.search(source.pattern) }))
     .filter(({ at }) => at >= 0)
     .sort((a, b) => a.at - b.at)
-    .map(({ source }) => source)
+    // notes: complemento do rótulo só no artigo indicado, sem mudar as fontes dos artigos já publicados.
+    .map(({ source }) => source.notes?.[post._id] ? { ...source, label: source.label + source.notes[post._id] } : source)
   return [...(EXTRA_SOURCES[post._id] || []), ...legal]
 }
 

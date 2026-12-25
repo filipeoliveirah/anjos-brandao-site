@@ -48,3 +48,9 @@ test('an article without citations is left unchanged', () => {
   const post = { _id: 'x', body: [block('Texto sem norma citada.')] }
   assert.equal(withSources(post), post)
 })
+
+test('a source note changes the label only in the article it names', () => {
+  const body = [block('Resolução CONAMA nº 430/2011.')]
+  assert.match(sourcesFor({ _id: 'post-52', body })[0].label, /revogada pela Resolução CONAMA nº 520\/2026/)
+  assert.doesNotMatch(sourcesFor({ _id: 'post-32', body })[0].label, /revogada/)
+})
