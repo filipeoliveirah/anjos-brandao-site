@@ -77,7 +77,7 @@ export const LEGAL_SOURCES = [
   { label: 'Resolução CONAMA nº 418/2009, inspeção de emissões de veículos', publisher: CONAMA, url: CN(599), pattern: conama(418, 2009) },
   { label: 'Resolução CONAMA nº 420/2009, qualidade do solo e áreas contaminadas', publisher: CONAMA, url: CN(601), pattern: conama(420, 2009) },
   { label: 'Resolução CONAMA nº 428/2010, licenciamento que afeta unidade de conservação', publisher: CONAMA, url: CN(622), pattern: conama(428, 2010) },
-  { label: 'Resolução CONAMA nº 430/2011, lançamento de efluentes', publisher: CONAMA, url: CN(627), pattern: conama(430, 2011) },
+  { label: 'Resolução CONAMA nº 430/2011, lançamento de efluentes (revogada pela Resolução CONAMA nº 520/2026)', publisher: CONAMA, url: CN(627), pattern: conama(430, 2011) },
   { label: 'Resolução CONAMA nº 436/2011, emissões de fontes fixas existentes', publisher: CONAMA, url: CN(640), pattern: conama(436, 2011) },
   { label: 'Resolução CONAMA nº 454/2012, material a ser dragado', publisher: CONAMA, url: CN(667), pattern: conama(454, 2012) },
   { label: 'Resolução CONAMA nº 462/2014, licenciamento de energia eólica', publisher: CONAMA, url: CN(677), pattern: conama(462, 2014) },
@@ -117,6 +117,12 @@ export const LEGAL_SOURCES = [
   { label: 'Portaria SEMAC nº 006/2026, licenciamento ambiental municipal de Porto Seguro e LAC', publisher: 'Diário Oficial do Município de Porto Seguro', url: 'https://doem.org.br/ba/portoseguro/arquivos/download/662631b0816ab292d7f95daa3ea378a2/PORTARIA_SEMAC_006_2026.pdf', pattern: /\bPortaria\sSEMAC\s(?:n[º°o]\.?\s?)?0*6\/2026\b/ },
   { label: 'Lei Estadual nº 12.932/2014, Política Estadual de Resíduos Sólidos da Bahia', publisher: 'Legisla Bahia', url: 'https://www.legislabahia.ba.gov.br/documentos/lei-no-12932-de-07-de-janeiro-de-2014', pattern: lei(12932, 2014) },
   { label: 'Lei nº 14.026/2020, novo marco legal do saneamento básico', publisher: PLANALTO, url: `${PL}_ato2019-2022/2020/lei/l14026.htm`, pattern: lei(14026, 2020) },
+
+  // Lote 14 (21/12/2026)
+  { label: 'Lei nº 15.587/2026, crime de tráfico de animais silvestres', publisher: PLANALTO, url: `${PL}_ato2023-2026/2026/lei/l15587.htm`, pattern: lei(15587, 2026) },
+  { label: 'Lei nº 15.269/2025, marco do setor elétrico e diretrizes do armazenamento de energia', publisher: PLANALTO, url: `${PL}_ato2023-2026/2025/lei/l15269.htm`, pattern: lei(15269, 2025) },
+  { label: 'Resolução CONAMA nº 520/2026, lançamento de efluentes (DOU, Seção 1, Edição Extra 237-D, 17/12/2026, p. 70 a 72)', publisher: 'Diário Oficial da União, Imprensa Nacional', url: 'https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=603&pagina=70', pattern: conama(520, 2026) },
+  { label: 'Decreto Estadual nº 24.306/2026, armazenamento de energia no Anexo IV do regulamento ambiental', publisher: 'Legisla Bahia', url: 'https://www.legislabahia.ba.gov.br/documentos/decreto-no-24306-de-02-de-fevereiro-de-2026', pattern: decreto(24306, 2026) },
 
   // Lote 13 (14/12/2026)
   { label: 'Resolução ANTT nº 5.998/2022, transporte rodoviário de produtos perigosos (perguntas frequentes da agência)', publisher: 'Agência Nacional de Transportes Terrestres (ANTT)', url: 'https://www.gov.br/antt/pt-br/assuntos/cargas/produtos-perigosos/perguntas-frequentes-pp', pattern: /\bResolução ANTT\s(?:n[º°o]\.?\s?)?5\.?998\/2022\b/ },
@@ -166,6 +172,13 @@ export const EXTRA_SOURCES = {
   'post-50': [
     { label: 'Operação conjunta fiscaliza transporte de produtos perigosos em Vitória da Conquista (11/12/2026)', publisher: 'Governo do Estado da Bahia, Ascom/Sema', url: 'https://www.ba.gov.br/noticias/386445/operacao-conjunta-fiscaliza-transporte-de-produtos-perigosos-em-vitoria-da-conquista' },
     { label: 'Autorização ambiental para transporte marítimo e interestadual de produtos perigosos: requisitos e validade', publisher: 'gov.br, IBAMA', url: 'https://www.gov.br/pt-br/servicos/obter-autorizacao-ambiental-para-transporte-maritimo-e-interestadual-de-produtos-perigosos' },
+  ],
+  'post-53': [
+    { label: 'Operação Fauna III recolhe 95 animais silvestres e apreende armas e madeira (21/12/2026)', publisher: 'INEMA', url: 'https://www.ba.gov.br/inema/noticias/2026-12/94136/operacao-fauna-iii-recolhe-95-animais-silvestres-e-apreende-armas-e-madeira' },
+    { label: 'SISPASS será integrado ao novo SEIA e terá parada programada a partir desta terça-feira (22) (21/12/2026)', publisher: 'INEMA', url: 'https://www.ba.gov.br/inema/noticias/2026-12/94130/sispass-sera-integrado-ao-novo-seia-e-tera-parada-programada-partir-desta' },
+  ],
+  'post-54': [
+    { label: 'Nota Técnica EPE-DEA-SMA-005/2026, sistemas de armazenamento de energia em baterias: questões socioambientais e tendências no licenciamento ambiental', publisher: 'Empresa de Pesquisa Energética (EPE)', url: 'https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental' },
   ],
 }
 

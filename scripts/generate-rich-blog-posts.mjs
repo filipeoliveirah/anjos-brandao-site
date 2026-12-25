@@ -15,6 +15,7 @@ import { POST_43, POST_44, POST_45 } from './posts-43-to-45.mjs'
 import { POST_46, POST_47, POST_48 } from './posts-46-to-48.mjs'
 import { POST_49, POST_51 } from './posts-49-to-51.mjs'
 import { POST_50 } from './post-50.mjs'
+import { POST_52, POST_53, POST_54 } from './posts-52-to-54.mjs'
 import { DEFAULT_AUTHOR } from './enrich-helpers.mjs'
 import { PUBLISHED_AT } from './published-dates.mjs'
 import { withSources } from './article-sources.mjs'
@@ -713,12 +714,18 @@ export const RAW_RICH_POSTS = [
   POST_49,
   POST_50,
   POST_51,
+  POST_52,
+  POST_53,
+  POST_54,
 ]
 
 // ==========================================
 // ORDENAÇÃO ALTERNADA: Cenário / Paisagem ↔ Pessoas em Campo
 // ==========================================
 const ALTERNATING_ORDER = [
+  "post-52", // [Cenário] Resolução CONAMA 520/2026, lançamento de efluentes, revoga a 430
+  "post-53", // [Cenário] Lei 15.587/2026, tráfico de fauna, e Operação Fauna III do INEMA
+  "post-54", // [Cenário] Armazenamento de energia em baterias, Decreto 24.306/2026 e nota técnica da EPE
   "post-49", // [Cenário] CONAMA de dezembro de 2026, grandes geradores, fiscalização de resíduos e RETP
   "post-50", // [Cenário] Operação em Vitória da Conquista, transporte de produtos perigosos
   "post-51", // [Cenário] Licença de Alteração (LA) no INEMA
@@ -771,7 +778,7 @@ const ALTERNATING_ORDER = [
   "post-6",  // [Pessoas] MTR Online e Resíduos Perigosos
 ]
 
-const baseDate = new Date("2026-12-14T13:00:00Z")
+const baseDate = new Date("2026-12-21T13:00:00Z")
 const rawMap = new Map(RAW_RICH_POSTS.map(p => [p._id, p]))
 
 export const RICH_POSTS = ALTERNATING_ORDER.map((id, index) => {

@@ -17,6 +17,8 @@ export const NEWS_ARTICLE_IDS: readonly string[] = [
   'post-48', // PNSB 2024 do IBGE, lixões
   'post-49', // CONAMA, 152ª reunião, grandes geradores e RETP
   'post-50', // Operação em Vitória da Conquista, produtos perigosos
+  'post-52', // Resolução CONAMA 520/2026, lançamento de efluentes
+  'post-53', // Lei 15.587/2026 e Operação Fauna III do INEMA
 ]
 
 // O Google Notícias pede só artigos publicados nos últimos dois dias.
