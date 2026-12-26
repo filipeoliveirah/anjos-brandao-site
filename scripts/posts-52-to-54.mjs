@@ -197,7 +197,7 @@ export const POST_53 = {
     pLink([
       { text: 'A lei altera quatro artigos da ' },
       { text: 'Lei nº 9.605/1998', link: L9605 },
-      { text: ' e cria um quinto. Em todos os casos a pena passa a ser de reclusão, e não mais de detenção, nas condutas contra a fauna silvestre:' },
+      { text: ' e cria um quinto. No art. 29, a pena passa de detenção para reclusão; no art. 30, a reclusão aumenta:' },
     ]),
     bullet('Art. 29 (matar, perseguir, caçar, apanhar ou utilizar espécimes da fauna silvestre sem autorização): a pena, que era de detenção de seis meses a um ano, passa a reclusão de 2 a 5 anos e multa. O novo § 7º exclui do artigo o manejo e o controle da fauna exótica invasora nociva feitos conforme a legislação.'),
     bullet('Art. 29-A (novo): tráfico de fauna silvestre ou exótica, com reclusão de 2 a 5 anos e multa, e de 3 a 8 anos nas qualificadoras do § 2º.'),

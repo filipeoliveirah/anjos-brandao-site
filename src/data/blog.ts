@@ -1292,7 +1292,7 @@ export const INITIAL_POSTS: PostDetail[] = [
                       },
                       {
                             "_type": "span",
-                            "text": " e cria um quinto. Em todos os casos a pena passa a ser de reclusão, e não mais de detenção, nas condutas contra a fauna silvestre:"
+                            "text": " e cria um quinto. No art. 29, a pena passa de detenção para reclusão; no art. 30, a reclusão aumenta:"
                       }
                 ]
           },
